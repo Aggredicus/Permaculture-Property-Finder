@@ -42,6 +42,10 @@ def validate(r,q,prior=None):
         require(p['status'] in ('active','pending','history','unknown','sold','withdrawn') and p['type'] in ('strict','rivercreek','creeks','fallback'),'Invalid status/type')
         require(type(p['acres']) in (int,float) and math.isfinite(p['acres']) and p['acres']>0,'Invalid acres')
         require(p['price'] is None or type(p['price']) in (int,float) and math.isfinite(p['price']) and p['price']>=0,'Invalid price')
+        if any(k in p for k in ('lat','lon','location_precision','location_source')):
+            require(type(p.get('lat')) in (int,float) and math.isfinite(p['lat']) and abs(p['lat'])<=85 and type(p.get('lon')) in (int,float) and math.isfinite(p['lon']) and abs(p['lon'])<=180,'Invalid geographic coordinate')
+            require(p.get('location_precision') in ('parcel','locality'),'Location precision required')
+            url(p.get('location_source'))
         for k in ('x','y'):
             if k in p: require(type(p[k]) in (int,float) and math.isfinite(p[k]),'Invalid coordinate')
         url(p['url'])
@@ -60,7 +64,7 @@ def render(d):
     for p in d['properties']:
         url(p['url'])
         if p.get('extra'): url(p['extra'])
-        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y')})
+        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y','lat','lon','location_precision','location_source')})
     payload=json.dumps(rows,ensure_ascii=True,separators=(',',':'),allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     label='Imported research snapshot — refresh required' if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
     return (ROOT/'templates/atlas.html').read_text(encoding='utf-8').replace('__PROPERTY_DATA__',payload).replace('__SNAPSHOT_LABEL__',html.escape(label))
