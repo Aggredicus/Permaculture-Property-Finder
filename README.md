@@ -1,6 +1,6 @@
 # Permaculture Property Finder
 
-**[Open the Two Waters atlas](index.html)** — download and open in a browser, or enable GitHub Pages from main.
+**[Open the Two Waters atlas](index.html)** — download and open in a browser, or publish it using the custom GitHub Actions workflow.
 
 An open, agent-driven land research project, starting with Michigan ecovillage candidates. Eight imported historical leads are not live verified. No strict two-river match or development approval is implied.
 
@@ -13,6 +13,11 @@ Use All properties, strict dual rivers, starter village (20+ acres, up to $500k)
 Fork, edit queries/ecovillage.json, and ask an authorized research agent to read AGENTS.md. Run python tools/atlas.py plan, conduct genuine research, ingest a JSON evidence report, regenerate the atlas and open a PR. See AGENTS.md for the report format. Do not store credentials, private owner data or copied listing descriptions. Existing LICENSE applies.
 
 ## Actions and required checks
+
+### GitHub Pages deployment
+
+In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. The `Build and deploy atlas` workflow tests and regenerates the HTML, checks that the committed snapshot is reproducible, stages only `index.html`, and deploys from the default branch. It can also be run manually from Actions after merging. Pull requests and other branches build without deployment credentials. Restrict the `github-pages` environment to the default branch. Forks can enable Pages independently; no external API key is needed for publication. Research freshness remains a separate required pre-merge check; an unverified seed remains visibly unverified.
+
 
 The validation workflow runs on pull requests and merge groups. Bootstrap is explicitly separate from evidence freshness: an imported seed is not verified. After the first merge configure main branch rules to require maintainer review and the property-freshness check; the gate deliberately fails for stale or missing evidence. A passing ordinary PR check can age; enable merge queue where supported or rerun immediately before merging.
 
