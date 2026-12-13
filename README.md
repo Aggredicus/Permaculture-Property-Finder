@@ -34,3 +34,7 @@ Map tiles and the pinned Leaflet CDN assets load on explicit user request. Brows
 ### Current Michigan research target
 
 Below $1 million, at least one flowing watercourse, with permaculture potential. Two rivers are a bonus. The December 13 partial research snapshot rechecks eight earlier leads and adds six. Full GIS validation and all-strategy freshness remain outstanding; the gate deliberately rejects this partial snapshot. Select the flowing-water preset for advertised active candidates below the limit. Verify creek permanence, buildable acreage, soils and zoning separately.
+
+### Landscape discovery
+
+28 records, including 14 new diverse candidates. Select a vision tile or combine vision, infrastructure, water evidence, evidence level, budget and location. Cards or compact review, filter chips, saved custom searches, CSV export of filtered results. Flowing-water preset excludes seasonal and pond-only/undocumented alternatives. Tags describe advertised features or potential uses, not certified suitability. Research remains partial.

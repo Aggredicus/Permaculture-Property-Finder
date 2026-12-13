@@ -30,7 +30,15 @@
           "url": "https://upmls.com/land.php?view=50222931",
           "finding": "MLS shows active, $160,000, 80 acres, river and Gleason Creek."
         }
-      ]
+      ],
+      "site_types": [
+        "woodland",
+        "habitat",
+        "raw"
+      ],
+      "features": [],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "evart",
@@ -58,7 +66,19 @@
           "url": "https://www.realtor.com/realestateandhomes-detail/8558-Monterey-Dr_Evart_MI_49631_M42301-66497",
           "finding": "Advertised $375,000, 39.95 acres, Muskegon River and creek; different price from prior snapshot."
         }
-      ]
+      ],
+      "site_types": [
+        "woodland",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "well",
+        "septic"
+      ],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "morley",
@@ -87,7 +107,17 @@
           "url": "https://www.coldwellbanker.com/city/mi/morley",
           "finding": "Broker city inventory labels the 120-acre $749,900 offering pending."
         }
-      ]
+      ],
+      "site_types": [
+        "woodland",
+        "habitat"
+      ],
+      "features": [
+        "barn",
+        "well"
+      ],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "mountmorris",
@@ -115,7 +145,17 @@
           "url": "https://www.zillow.com/homedetails/7369-N-Webster-Rd-Mount-Morris-MI-48458/2055357875_zpid/",
           "finding": "Advertised $300,000, 20 acres with two creeks; adjoining 20 acres described separately."
         }
-      ]
+      ],
+      "site_types": [
+        "farm",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "barn"
+      ],
+      "flow_class": "creek-unknown",
+      "evidence_level": "listing"
     },
     {
       "id": "twinlake",
@@ -147,7 +187,18 @@
           "url": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
           "finding": "Advertised active 37.5 acres, $664,900, two creeks, residence."
         }
-      ]
+      ],
+      "site_types": [
+        "homestead",
+        "woodland"
+      ],
+      "features": [
+        "house",
+        "well",
+        "septic"
+      ],
+      "flow_class": "creek-unknown",
+      "evidence_level": "listing"
     },
     {
       "id": "eaton",
@@ -175,7 +226,16 @@
           "url": "https://www.realestateone.com/home-for-sale/print/0-Barnes-Highway-Eaton-Rapid-MI-48827/295903-MILANSING",
           "finding": "Broker shows active $550,000; 61.5 acres, approximately 46 tillable, Grand River frontage."
         }
-      ]
+      ],
+      "site_types": [
+        "farm",
+        "raw"
+      ],
+      "features": [
+        "fields"
+      ],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "scottville",
@@ -203,7 +263,17 @@
           "url": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
           "finding": "Pending at $230,000; Costello Creek described as year-round; potential solar lease needs review."
         }
-      ]
+      ],
+      "site_types": [
+        "farm",
+        "habitat"
+      ],
+      "features": [
+        "fields",
+        "pond"
+      ],
+      "flow_class": "perennial-claim",
+      "evidence_level": "listing"
     },
     {
       "id": "covington",
@@ -231,7 +301,15 @@
           "url": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
           "finding": "Off-market historical listing; 1,184 acres, historical price $1,895,000."
         }
-      ]
+      ],
+      "site_types": [
+        "woodland",
+        "habitat",
+        "raw"
+      ],
+      "features": [],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "grand-junction",
@@ -261,7 +339,21 @@
           "url": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
           "finding": "Listing reports a creek and pond on tract. Advertised 40 acres at $311,000; listing claims not survey verified."
         }
-      ]
+      ],
+      "site_types": [
+        "farm",
+        "orchard",
+        "nursery"
+      ],
+      "features": [
+        "fields",
+        "fruit",
+        "well",
+        "irrigation",
+        "pond"
+      ],
+      "flow_class": "creek-unknown",
+      "evidence_level": "listing"
     },
     {
       "id": "saranac",
@@ -287,7 +379,18 @@
           "url": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
           "finding": "Advertised over 900 feet of Grand River frontage. Advertised 45.07 acres at $494,900; listing claims not survey verified."
         }
-      ]
+      ],
+      "site_types": [
+        "livestock",
+        "woodland",
+        "raw"
+      ],
+      "features": [
+        "pasture",
+        "pond"
+      ],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "sand-creek",
@@ -313,7 +416,17 @@
           "url": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
           "finding": "Broker describes Black Creek crossing the tract; separate second watercourse not established. Advertised 80 acres at $999,000; listing claims not survey verified."
         }
-      ]
+      ],
+      "site_types": [
+        "farm",
+        "woodland",
+        "raw"
+      ],
+      "features": [
+        "fields"
+      ],
+      "flow_class": "creek-unknown",
+      "evidence_level": "listing"
     },
     {
       "id": "coleman",
@@ -343,7 +456,15 @@
           "url": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
           "finding": "Advertised approximately one-quarter mile of Salt River frontage. Advertised 88 acres at $352,000; listing claims not survey verified."
         }
-      ]
+      ],
+      "site_types": [
+        "woodland",
+        "restoration",
+        "raw"
+      ],
+      "features": [],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "republic",
@@ -369,7 +490,18 @@
           "url": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
           "finding": "Listing describes substantial river frontage, a creek joining the river and three ponds. Advertised 280 acres at $398,000; listing claims not survey verified."
         }
-      ]
+      ],
+      "site_types": [
+        "woodland",
+        "habitat",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "pond"
+      ],
+      "flow_class": "river",
+      "evidence_level": "listing"
     },
     {
       "id": "delton",
@@ -399,19 +531,622 @@
           "url": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
           "finding": "Listing says Augusta Creek crosses acreage and about 15 acres are protected wetlands. Advertised 40 acres at $850,000; listing claims not survey verified."
         }
-      ]
+      ],
+      "site_types": [
+        "farm",
+        "homestead",
+        "energy",
+        "habitat"
+      ],
+      "features": [
+        "house",
+        "fields",
+        "barn"
+      ],
+      "flow_class": "creek-unknown",
+      "evidence_level": "listing"
+    },
+    {
+      "id": "laingsburg",
+      "name": "9741 E Cutler Road",
+      "town": "Laingsburg",
+      "county": "Clinton",
+      "area": "Central",
+      "acres": 80,
+      "price": 899000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Vermillion Creek",
+      "evidence": "Listing describes spring-fed or year-round creek water; not independently confirmed.",
+      "assets": "Farm fields, conservation acreage, small orchard, house and barns.",
+      "risk": "Check conservation contract restrictions, pipeline easement, wetland and farm income.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
+          "finding": "Listing describes spring-fed or year-round creek water; not independently confirmed. Advertised 80 acres and $899,000; Farm fields, conservation acreage, small orchard, house and barns."
+        }
+      ],
+      "flow_class": "perennial-claim",
+      "site_types": [
+        "farm",
+        "orchard",
+        "homestead",
+        "habitat"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "well",
+        "septic",
+        "fields",
+        "fruit"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.8607,
+      "lon": -84.3669,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240"
+    },
+    {
+      "id": "jonesville",
+      "name": "4250 Genesee Road",
+      "town": "Jonesville",
+      "county": "Hillsdale",
+      "area": "South Central",
+      "acres": 37.04,
+      "price": 750000,
+      "status": "active",
+      "type": "fallback",
+      "water": "St. Joseph River",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "House, three outbuildings, fencing and two livestock drinkers.",
+      "risk": "Check river flood exposure, pasture condition and multiple dwelling rules.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 37.04 acres and $750,000; House, three outbuildings, fencing and two livestock drinkers."
+        }
+      ],
+      "flow_class": "river",
+      "site_types": [
+        "livestock",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "pasture"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.0018,
+      "lon": -84.6953,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040"
+    },
+    {
+      "id": "harrison",
+      "name": "5419 N Rodgers Avenue",
+      "town": "Harrison",
+      "county": "Clare",
+      "area": "Central",
+      "acres": 20,
+      "price": 330000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Seasonal creek",
+      "evidence": "Listing explicitly describes seasonal flow.",
+      "assets": "House with solar battery backup, garden, workshop and pole barn.",
+      "risk": "Seasonal flow is not reliable; assess water supply and solar capacity.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
+          "finding": "Listing explicitly describes seasonal flow. Advertised 20 acres and $330,000; House with solar battery backup, garden, workshop and pole barn."
+        }
+      ],
+      "flow_class": "seasonal",
+      "site_types": [
+        "homestead",
+        "energy",
+        "woodland"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "solar"
+      ],
+      "evidence_level": "listing",
+      "lat": 44.0658,
+      "lon": -84.7085,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989"
+    },
+    {
+      "id": "marshall",
+      "name": "12400 16 Mile Road",
+      "town": "Marshall",
+      "county": "Calhoun",
+      "area": "Southwest",
+      "acres": 19.47,
+      "price": 699900,
+      "status": "active",
+      "type": "fallback",
+      "water": "Unnamed creek",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "House, horse stalls, chicken coop, gardens and apple trees; potential tillable land.",
+      "risk": "Fen wetland is sensitive; verify buffers, creek flow and allowed land use.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 19.47 acres and $699,900; House, horse stalls, chicken coop, gardens and apple trees; potential tillable land."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "livestock",
+        "orchard",
+        "homestead",
+        "habitat"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "fruit"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.2517,
+      "lon": -84.9842,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208"
+    },
+    {
+      "id": "pinckney",
+      "name": "5858 Spearswood Drive",
+      "town": "Pinckney",
+      "county": "Livingston",
+      "area": "Southeast",
+      "acres": 10.18,
+      "price": 634000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Unnamed creek + stocked pond",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "House, four pastures and newer horse barn with water and electricity.",
+      "risk": "Check carrying capacity, manure handling, creek permanence and zoning.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 10.18 acres and $634,000; House, four pastures and newer horse barn with water and electricity."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "livestock",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "pasture",
+        "pond"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.478,
+      "lon": -84.0253,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483"
+    },
+    {
+      "id": "hart",
+      "name": "1442 W Tyler Road",
+      "town": "Hart",
+      "county": "Oceana",
+      "area": "West Central",
+      "acres": 30.65,
+      "price": 560000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Spring-fed creek",
+      "evidence": "Listing describes spring-fed or year-round creek water; not independently confirmed.",
+      "assets": "Log home, horse facilities, hayfields, shop and backup solar at workshop.",
+      "risk": "Confirm spring flow, easements, powerline crossing and septic.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
+          "finding": "Listing describes spring-fed or year-round creek water; not independently confirmed. Advertised 30.65 acres and $560,000; Log home, horse facilities, hayfields, shop and backup solar at workshop."
+        }
+      ],
+      "flow_class": "perennial-claim",
+      "site_types": [
+        "livestock",
+        "homestead",
+        "energy"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "pasture",
+        "fields",
+        "solar"
+      ],
+      "evidence_level": "listing",
+      "lat": 43.7049,
+      "lon": -86.3142,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814"
+    },
+    {
+      "id": "allen",
+      "name": "6051 W Chicago Road",
+      "town": "Allen",
+      "county": "Hillsdale",
+      "area": "South Central",
+      "acres": 10,
+      "price": 825000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Flowing water not documented",
+      "evidence": "Listing does not establish a flowing watercourse.",
+      "assets": "Two houses, greenhouses with climate controls and retail facility.",
+      "risk": "Alternative only: confirm water supply, greenhouse condition and permitted commercial use.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
+          "finding": "Listing does not establish a flowing watercourse. Advertised 10 acres and $825,000; Two houses, greenhouses with climate controls and retail facility."
+        }
+      ],
+      "flow_class": "undocumented",
+      "site_types": [
+        "nursery",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "greenhouse",
+        "retail"
+      ],
+      "evidence_level": "listing",
+      "lat": 41.9634,
+      "lon": -84.7307,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429"
+    },
+    {
+      "id": "hillman",
+      "name": "20095 County Road 451",
+      "town": "Hillman",
+      "county": "Montmorency",
+      "area": "Northeast",
+      "acres": 19,
+      "price": 384900,
+      "status": "active",
+      "type": "fallback",
+      "water": "Pond; flowing water not documented",
+      "evidence": "Listing does not establish a flowing watercourse.",
+      "assets": "Approx. 10 tillable acres, fenced pasture, coop, barn and workshops.",
+      "risk": "Alternative only: pond is not flowing water; assess irrigation and short growing season.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891",
+          "finding": "Listing does not establish a flowing watercourse. Advertised 19 acres and $384,900; Approx. 10 tillable acres, fenced pasture, coop, barn and workshops."
+        }
+      ],
+      "flow_class": "pond-only",
+      "site_types": [
+        "farm",
+        "livestock",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "fields",
+        "pasture",
+        "pond"
+      ],
+      "evidence_level": "listing",
+      "lat": 45.1319,
+      "lon": -83.8907,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891"
+    },
+    {
+      "id": "grant",
+      "name": "805 W Moore Road",
+      "town": "Grant",
+      "county": "Newaygo",
+      "area": "West Central",
+      "acres": 19.23,
+      "price": 674900,
+      "status": "pending",
+      "type": "fallback",
+      "water": "Koi pond; flowing water not documented",
+      "evidence": "Listing does not establish a flowing watercourse.",
+      "assets": "64 solar panels, generator, greenhouse, workshop and partly fenced grounds.",
+      "risk": "Pending backup only; verify solar system, water supply and permitted uses.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
+          "finding": "Listing does not establish a flowing watercourse. Advertised 19.23 acres and $674,900; 64 solar panels, generator, greenhouse, workshop and partly fenced grounds."
+        }
+      ],
+      "flow_class": "pond-only",
+      "site_types": [
+        "energy",
+        "nursery",
+        "homestead"
+      ],
+      "features": [
+        "house",
+        "barn",
+        "greenhouse",
+        "solar",
+        "pond"
+      ],
+      "evidence_level": "listing",
+      "lat": 43.2952,
+      "lon": -85.8221,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128"
+    },
+    {
+      "id": "heart-pond",
+      "name": "S Parker Road",
+      "town": "Ann Arbor",
+      "county": "Washtenaw",
+      "area": "Southeast",
+      "acres": 16,
+      "price": 585000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Unnamed creek + spring-fed pond",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "Mature diverse tree planting, meadow, forest, pond and conservation neighbors.",
+      "risk": "Proposed splits and private road not finally approved; verify orchard productivity and creek flow.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 16 acres and $585,000; Mature diverse tree planting, meadow, forest, pond and conservation neighbors."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "orchard",
+        "habitat",
+        "raw"
+      ],
+      "features": [
+        "fruit",
+        "pond"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.2856,
+      "lon": -83.897,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484"
+    },
+    {
+      "id": "clio",
+      "name": "N Webster Road",
+      "town": "Clio",
+      "county": "Genesee",
+      "area": "East Central",
+      "acres": 13.76,
+      "price": 99000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Unnamed creek + wildlife pond",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "Open field, upland hardwoods, lowland and wildlife pond.",
+      "risk": "Verify wetlands, potential habitat agreement, building site and creek flow.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 13.76 acres and $99,000; Open field, upland hardwoods, lowland and wildlife pond."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "raw",
+        "habitat"
+      ],
+      "features": [
+        "pond"
+      ],
+      "evidence_level": "listing",
+      "lat": 43.1978,
+      "lon": -83.7901,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375"
+    },
+    {
+      "id": "kalamazoo",
+      "name": "6225 E ML Avenue",
+      "town": "Kalamazoo",
+      "county": "Kalamazoo",
+      "area": "Southwest",
+      "acres": 14,
+      "price": 185000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Comstock Creek",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "Existing house needing extensive work, outbuildings, stalls and former pasture.",
+      "risk": "Renovation costs, structural condition, flood exposure and creek flow.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 14 acres and $185,000; Existing house needing extensive work, outbuildings, stalls and former pasture."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "homestead",
+        "livestock",
+        "restoration"
+      ],
+      "features": [
+        "house",
+        "barn"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.2679,
+      "lon": -85.5076,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314"
+    },
+    {
+      "id": "ypsilanti",
+      "name": "9625 Geddes Road",
+      "town": "Ypsilanti",
+      "county": "Washtenaw",
+      "area": "Southeast",
+      "acres": 30,
+      "price": 750000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Fowler Creek",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "Approx. 20 acres of advertised prime farmland under lease, existing house.",
+      "risk": "Approximate acreage; lease, creek crossing, wetland, failing drain field and engineered septic need review.",
+      "source": "Public listing",
+      "url": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 30 acres and $750,000; Approx. 20 acres of advertised prime farmland under lease, existing house."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "farm",
+        "homestead",
+        "restoration"
+      ],
+      "features": [
+        "house",
+        "fields",
+        "well",
+        "septic"
+      ],
+      "evidence_level": "listing"
+    },
+    {
+      "id": "burlington",
+      "name": "8 1/2 Mile Road",
+      "town": "Burlington",
+      "county": "Calhoun",
+      "area": "Southwest",
+      "acres": 24,
+      "price": 249000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Nottawa Creek; Alder Creek nearby/confluence claimed",
+      "evidence": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification.",
+      "assets": "Approx. 10 farmed acres, 6 grassland acres, 8 woodland acres.",
+      "risk": "Verify both watercourse intersections, year-round flow, access and buildable land.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853",
+      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
+      "checked_at": "2026-12-13T21:35:11+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853",
+          "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 24 acres and $249,000; Approx. 10 farmed acres, 6 grassland acres, 8 woodland acres."
+        }
+      ],
+      "flow_class": "creek-unknown",
+      "site_types": [
+        "farm",
+        "raw",
+        "habitat"
+      ],
+      "features": [
+        "fields"
+      ],
+      "evidence_level": "listing",
+      "lat": 42.156,
+      "lon": -85.1334,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853"
     }
   ],
   "partial_research": {
-    "observed_at": "2026-12-13T21:32:24+00:00",
+    "observed_at": "2026-12-13T21:35:11+00:00",
     "strategies": [
       {
         "id": "listings",
         "outcome": "partial",
-        "summary": "Rechecked all eight existing listing records; added six advertised candidates. Search is not exhaustive.",
+        "summary": "Earlier pass revisited eight leads and added six; expanded pass adds fourteen diverse sites. No complete GIS verification.",
         "sources": [
           "https://www.land.com/Michigan/riverfront-property/for-sale/",
-          "https://www.landandfarm.com/search/michigan/riverfront-for-sale/for-sale/"
+          "https://www.landandfarm.com/search/michigan/riverfront-for-sale/for-sale/",
+          "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
+          "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
+          "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484"
         ]
       },
       {
@@ -452,14 +1187,15 @@
       {
         "id": "campuses",
         "outcome": "partial",
-        "summary": "Existing farms and retreats searched; Grand Junction blueberry farm and Delton homestead shortlisted; not exhaustive.",
+        "summary": "Expanded to orchards, working farms, livestock facilities, greenhouse retail, homesteads and energy-equipped sites.",
         "sources": [
-          "https://www.land.com/Michigan/farms/for-sale/",
-          "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
-          "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248"
+          "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
+          "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
+          "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
+          "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484"
         ]
       }
     ],
-    "limitations": "Listing-source observations only; no complete GIS intersection or development feasibility verification. This is not a complete validated research run."
+    "limitations": "Partial evidence update; prior observations retained; no complete parcel intersection, zoning, soils or year-round flow analysis. Availability is as advertised, not broker confirmation."
   }
 }

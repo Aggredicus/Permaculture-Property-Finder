@@ -22,3 +22,6 @@ Each property is a full replacement observation with these fields:
 - `checked_at` actual observation time; `check_outcome` = `checked`; `verification_sources` array of `{ "url": "https://...", "finding": "Specific factual observation and limitations" }`. Preserve historic price context in `date` and use null for unknown current price. Extra metadata such as parcel IDs, MLS identifiers, evidence level and lat/lon may be included in the database; the existing UI only renders its supported fields.
 
 A JSON example is intentionally not provided with fake live evidence. `plan` supplies the exact existing records and hashes. The test fixture uses synthetic data only and is never written to the production database.
+## Permaculture discovery facets
+
+Optional `site_types`, `features`, `flow_class`, `evidence_level` fields follow the allowed sets in tools/atlas.py. Use explicit listing facts, distinguish potential use from existing infrastructure, never infer year-round water from a creek name. Seasonal, pond-only and undocumented alternatives must be separately labeled. Preserve prior observations and never pretend a partial scan passed the gate.
