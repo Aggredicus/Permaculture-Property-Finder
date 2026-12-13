@@ -25,3 +25,7 @@ A JSON example is intentionally not provided with fake live evidence. `plan` sup
 ## Permaculture discovery facets
 
 Optional `site_types`, `features`, `flow_class`, `evidence_level` fields follow the allowed sets in tools/atlas.py. Use explicit listing facts, distinguish potential use from existing infrastructure, never infer year-round water from a creek name. Seasonal, pond-only and undocumented alternatives must be separately labeled. Preserve prior observations and never pretend a partial scan passed the gate.
+
+## Runtime maintenance
+
+For CI and dependency updates, consult the owner-wide [runtime maintenance policy](https://github.com/Aggredicus/Aggredicus/blob/main/RUNTIME_MAINTENANCE.md) once adopted. Use latest stable Node for syntax checks, reviewed release SHAs for Actions, and Dependabot updates. Do not waive local research freshness, test, or approval requirements.
