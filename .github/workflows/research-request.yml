@@ -1,5 +1,6 @@
-name: Request scheduled property research
+name: Request property research on merge or schedule
 on:
+  push:
   schedule:
     - cron: '17 12 * * *'
   workflow_dispatch:
@@ -9,16 +10,45 @@ permissions:
 concurrency: property-research-request
 jobs:
   request:
+    if: github.event_name != 'push' || github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
-      GH_REPO: ${{ github.repository }}
     steps:
-      - name: Open a research request if none is open
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Determine which observations need research
+        run: |
+          python tools/atlas.py review-plan > "$RUNNER_TEMP/property-review.json"
+          python -c "import json; d=json.load(open('$RUNNER_TEMP/property-review.json')); print('Same-day observations reused:',d['reused'],'; due:',len(d['due']))"
+      - name: Request outstanding research
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         shell: bash
         run: |
+          plan="$RUNNER_TEMP/property-review.json"
+          due="$(python -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["due"]))' "$plan")"
+          complete="$(python -c 'import json,sys; print(str(json.load(open(sys.argv[1]))["full_research_complete"]).lower())' "$plan")"
+          if [ "$due" = 0 ] && [ "$complete" = true ]; then
+            echo 'All listing observations checked today; no duplicate checks requested.'
+            exit 0
+          fi
           title='Property database refresh requested'
-          existing="$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title == "Property database refresh requested") | .number')"
+          existing="$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title == "Property database refresh requested") | .number' | head -n1)"
+          body="$RUNNER_TEMP/property-request.md"
+          {
+            echo 'Authorized research agents: read AGENTS.md and queries/ecovillage.json. Check due properties, preserve same-day observations unchanged, search for additional candidates, ingest genuine evidence and open a reviewed PR. No automated listing access is implied.'
+            echo
+            echo 'Current review plan (Michigan calendar day):'
+            echo '~~~json'
+            cat "$plan"
+            echo '~~~'
+          } > "$body"
           if [ -z "$existing" ]; then
-            gh issue create --title "$title" --body 'Authorized agents: read AGENTS.md, execute the query in queries/ecovillage.json, recheck existing properties, ingest evidence, and open a review PR. Do not fabricate results. This issue is a research request, not a completed research run.'
+            gh issue create --title "$title" --body-file "$body"
+          else
+            gh issue edit "$existing" --body-file "$body"
           fi

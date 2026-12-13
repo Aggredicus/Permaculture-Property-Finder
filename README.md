@@ -58,3 +58,9 @@ The top Export PDF control downloads a single combined document (one page per pr
 ## Buyer-journey UX review
 
 A simulated inventory-based walkthrough found hidden multiple-waterway restrictions in starter community, large community and West Michigan presets. Removed those restrictions, surfaced project shortcuts and availability, added multi-word search across feature tags, one-tap saved view and empty-state recovery. Existing saved search criteria remain intact, including any explicitly selected water preferences. The Michigan database is unchanged; the broadened query requires fresh research. Browser regression tests exercise the buyer journeys. No human eye-tracking or field research was performed.
+
+## Daily listing freshness and merge workflow
+
+Each property is checked once per Michigan calendar day. `python tools/atlas.py review-plan` reports reusable observations and due records. The complete research gate accepts unchanged same-day observations and rejects stale/modified reused evidence. A push to main (including a merge), daily schedule, or manual trigger recalculates the review plan and opens/updates a research request for outstanding work. The workflow does not scrape MLS sites or impersonate an evidence provider. An authorized agent or licensed data provider is required to actually fetch and update listings; configure required status checks in repository settings to enforce the gate before merge. No provider integration is configured yet.
+
+December 13 broader search adds 24 listing-backed candidates (23 advertised active, one pending), retains the earlier 28 same-day observations, and remains a partial evidence snapshot. The data is not live broker verification; GIS and full strategy research remain outstanding.

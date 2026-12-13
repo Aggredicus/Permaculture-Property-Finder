@@ -4,14 +4,15 @@ function assert(ok,label){if(!ok)throw Error(label)}
 frame.addEventListener('load',async()=>{
  try{
  const w=frame.contentWindow,d=frame.contentDocument;
- assert(d.querySelectorAll('#cards .property').length===28,'28 rendered cards');
- assert(d.querySelectorAll('[data-pdf]').length===28,'PDF action on every card');
+ const total=JSON.parse(d.getElementById('property-data').textContent).length;
+ assert(d.querySelectorAll('#cards .property').length===total,'all rendered cards');
+ assert(d.querySelectorAll('[data-pdf]').length===total,'PDF action on every card');
  for(const card of d.querySelectorAll('#cards .property')){
   const map=card.querySelector('[data-map]'),pdf=card.querySelector('[data-pdf]');
   assert(map.nextElementSibling===pdf,'PDF directly beside map');
   assert(map.dataset.map===pdf.dataset.pdf,'PDF targets same property');
  }
- assert(d.querySelectorAll('[data-map]:not([disabled])').length>=28,'All map actions enabled');
+ assert(d.querySelectorAll('[data-map]:not([disabled])').length>=total,'All map actions enabled');
  assert(!d.getElementById('advanced-filters').open,'Advanced filters collapsed');
  const choosePreset=k=>{const el=d.getElementById('preset');el.value=k;el.dispatchEvent(new w.Event('change',{bubbles:true}));};
  const countCards=()=>d.querySelectorAll('#cards .property').length;
@@ -46,8 +47,8 @@ frame.addEventListener('load',async()=>{
  assert(downloadName==='property-brief-'+second.id.slice(2)+'.pdf','Second property downloads its own PDF');
  const readPDF=async b=>await b.text();
  d.getElementById('export-inventory-pdf').click();
- assert(downloadName==='property-finder-all-28-properties.pdf','All inventory download filename');
- assert((await readPDF(blob)).includes('/Count 28'),'All inventory PDF page count');
+ assert(downloadName==='property-finder-all-'+total+'-properties.pdf','All inventory download filename');
+ assert((await readPDF(blob)).includes('/Count '+total),'All inventory PDF page count');
  query.value='Grand Junction';query.dispatchEvent(new w.Event('input',{bubbles:true}));
  const scope=d.getElementById('pdf-scope');scope.value='filtered';scope.dispatchEvent(new w.Event('change',{bubbles:true}));
  d.getElementById('export-inventory-pdf').click();
