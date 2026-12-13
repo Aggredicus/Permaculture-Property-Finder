@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "query_id": "michigan-ecovillage",
+  "geography": {
+    "country": "US",
+    "state": "Michigan",
+    "counties": [],
+    "priority_origin": "Grand Rapids"
+  },
+  "criteria": {
+    "minimum_acres": 20,
+    "maximum_price_usd": null,
+    "target": "two distinct named perennial rivers crossing or bordering the same sale tract",
+    "alternatives": [
+      "river plus creek",
+      "two creeks",
+      "adjoining parcel assembly",
+      "existing retreat campus"
+    ],
+    "retain_off_market": true
+  },
+  "freshness_hours": 24,
+  "strategies": [
+    {
+      "id": "listings",
+      "task": "Search public broker listings and licensed portals for dual river frontage, confluences and alternatives."
+    },
+    {
+      "id": "hydrography",
+      "task": "Find public parcel and hydrography data, run real parcel intersections where available; report blocked work, never invent GIS results."
+    },
+    {
+      "id": "off_market",
+      "task": "Review historical listings and public parcel records without contacting owners."
+    },
+    {
+      "id": "assembly",
+      "task": "Find potentially contiguous separately advertised tracts."
+    },
+    {
+      "id": "auctions",
+      "task": "Search government and authorized auction sources."
+    },
+    {
+      "id": "campuses",
+      "task": "Search camps, retreat centers and farms with multiple waterways."
+    }
+  ]
+}

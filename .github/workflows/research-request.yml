@@ -1,0 +1,24 @@
+name: Request scheduled property research
+on:
+  schedule:
+    - cron: '17 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: property-research-request
+jobs:
+  request:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Open a research request if none is open
+        shell: bash
+        run: |
+          title='Property database refresh requested'
+          existing="$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title == "Property database refresh requested") | .number')"
+          if [ -z "$existing" ]; then
+            gh issue create --title "$title" --body 'Authorized agents: read AGENTS.md, execute the query in queries/ecovillage.json, recheck existing properties, ingest evidence, and open a review PR. Do not fabricate results. This issue is a research request, not a completed research run.'
+          fi
