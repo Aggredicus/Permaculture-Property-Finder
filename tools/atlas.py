@@ -25,7 +25,19 @@ def fresh_observation(p, instant):
 def review_plan(d, instant=None):
     instant=instant or now()
     due=[dict(id=p['id'],url=p['url'],checked_at=p.get('checked_at')) for p in d['properties'] if not fresh_observation(p,instant)]
-    return dict(research_day=str(research_day(instant)),timezone='America/Detroit',total=len(d['properties']),reused=len(d['properties'])-len(due),due=due,full_research_complete=bool(d.get('run')))
+    complete=False
+    r=d.get('run')
+    if r and not due:
+        try:
+            q=query()
+            complete=(research_day(stamp(r['completed_at']))==research_day(instant)
+                      and stamp(r['completed_at'])<=instant
+                      and r['query_hash']==digest(q)
+                      and d==materialize(r))
+            if complete: validate(r,q)
+        except (ValueError,KeyError,TypeError,OSError,AttributeError):
+            complete=False
+    return dict(research_day=str(research_day(instant)),timezone='America/Detroit',total=len(d['properties']),reused=len(d['properties'])-len(due),due=due,full_research_complete=complete)
 
 def stamp(v):
     t=dt.datetime.fromisoformat(v.replace('Z','+00:00'))

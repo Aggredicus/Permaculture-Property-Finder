@@ -83,4 +83,10 @@ class Validation(unittest.TestCase):
         self.assertEqual(a.review_plan({'properties':[p]},instant)['due'][0]['id'],p['id'])
         p['checked_at']='2026-12-14T01:00:00+00:00'
         self.assertFalse(a.fresh_observation(p,instant))
+    def test_review_plan_does_not_certify_partial_snapshot(self):
+        instant=dt.datetime(2026,12,13,23,0,tzinfo=dt.timezone.utc)
+        result=a.review_plan(self.d,instant)
+        self.assertEqual(result['reused'],len(self.d['properties']))
+        self.assertEqual(result['due'],[])
+        self.assertFalse(result['full_research_complete'])
 if __name__=='__main__': unittest.main()
