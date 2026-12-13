@@ -50,3 +50,5 @@ The primary screen is a property browser: short header, quick filters, concise c
 ### Export PDF Brief
 
 Each card downloads a one-page, letter-size PDF locally with asking price, acreage, unit price, water evidence, site characteristics, design potential, purchase risks, and clickable source links. No PDF service, external library, or upload is used. Long future fields may be abbreviated to fit; the document directs readers to the full atlas. CI generates and validates briefs for every record and tests the local interface in Chrome. External mapping services still require separate live testing.
+
+The Map and Export PDF Brief actions sit together on every card. Export starts a property-specific PDF download immediately, with no print dialog. The browser determines the download directory and whether it prompts for a location.
