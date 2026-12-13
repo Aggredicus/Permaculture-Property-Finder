@@ -11,19 +11,26 @@
       "area": "Upper Peninsula",
       "acres": 80,
       "price": 160000,
-      "status": "unknown",
+      "status": "active",
       "type": "rivercreek",
       "water": "West Branch Ontonagon River + Gleason Creek",
       "evidence": "Two named waterways; one is a creek. Listing describes Lower Gleason Falls and nearly 2,000 ft of river frontage.",
       "assets": "Forest, varied terrain and over 250 ft of elevation change (listing claim).",
-      "risk": "Steep slopes, winter access, agricultural soils, utilities and actual buildable upland.",
+      "risk": "Seasonal access and stream crossing need improvement; commercial forest enrollment, steep slopes, growing season, soils and buildable upland require review.",
       "source": "Homes.com / MLS 50222931",
       "url": "https://www.homes.com/property/tbd-victoria-rd-ewen-mi/k10k8g9nt3kc9/",
       "extra": "https://www.trulia.com/home/victoria-rd-ewen-mi-49925-465549755",
-      "date": "Listed Sep 25, 2026; source retrieved Dec 13.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 65,
       "y": 112,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://upmls.com/land.php?view=50222931",
+          "finding": "MLS shows active, $160,000, 80 acres, river and Gleason Creek."
+        }
+      ]
     },
     {
       "id": "evart",
@@ -31,20 +38,27 @@
       "town": "Evart",
       "county": "Osceola",
       "area": "West Central",
-      "acres": 40,
-      "price": 355000,
-      "status": "unknown",
+      "acres": 39.95,
+      "price": 375000,
+      "status": "active",
       "type": "rivercreek",
       "water": "Muskegon River + unnamed creek",
       "evidence": "Listing describes more than 1,000 ft of river frontage, a creek and ravine; creek identity and perennial flow unknown.",
-      "assets": "Wooded rolling land, trails and small existing dwelling.",
+      "assets": "Small cottage, pole barn, well and septic; wooded hills and trails.",
       "risk": "Verify flood maps independently, creek permanence, road and residential density.",
       "source": "Redfin / MLS 25034370",
       "url": "https://www.redfin.com/MI/Evart/8558-Monterey-Dr-49631/home/98151146",
-      "date": "Listing updated Oct 22, 2026; retrieved Dec 13.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 280,
       "y": 285,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.realtor.com/realestateandhomes-detail/8558-Monterey-Dr_Evart_MI_49631_M42301-66497",
+          "finding": "Advertised $375,000, 39.95 acres, Muskegon River and creek; different price from prior snapshot."
+        }
+      ]
     },
     {
       "id": "morley",
@@ -54,7 +68,7 @@
       "area": "West Central",
       "acres": 120,
       "price": 749900,
-      "status": "unknown",
+      "status": "pending",
       "type": "rivercreek",
       "water": "Little Muskegon River + Quigley Creek",
       "evidence": "Named river–creek confluence; two parcels advertised together.",
@@ -63,10 +77,17 @@
       "source": "Coldwell Banker / MLS 26056157",
       "url": "https://r-clemens.cbgreatlakes.com/listing/MI/Morley/VL-155th-Avenue-49336/235291460",
       "extra": "https://www.landsearch.com/properties/155th-ave-morley-mi-49336/5652116",
-      "date": "Broker feed checked Nov 24, 2026; portals disagree on status. Treat as pending.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 269,
       "y": 309,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.coldwellbanker.com/city/mi/morley",
+          "finding": "Broker city inventory labels the 120-acre $749,900 offering pending."
+        }
+      ]
     },
     {
       "id": "mountmorris",
@@ -76,7 +97,7 @@
       "area": "East Central",
       "acres": 20,
       "price": 300000,
-      "status": "unknown",
+      "status": "active",
       "type": "creeks",
       "water": "Two unnamed creeks",
       "evidence": "Listing describes two creeks. Names, flow and parcel intersections not independently established.",
@@ -84,10 +105,17 @@
       "risk": "Confirm combined price, adjoining parcel availability, creek flow and township permissions.",
       "source": "Redfin / MLS 20261064888",
       "url": "https://www.redfin.com/MI/Mount-Morris/7369-N-Webster-Rd-48458/home/102732904",
-      "date": "Listing updated Aug 15, 2026; retrieved Dec 13.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 351,
       "y": 315,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.zillow.com/homedetails/7369-N-Webster-Rd-Mount-Morris-MI-48458/2055357875_zpid/",
+          "finding": "Advertised $300,000, 20 acres with two creeks; adjoining 20 acres described separately."
+        }
+      ]
     },
     {
       "id": "twinlake",
@@ -97,18 +125,29 @@
       "area": "West Central",
       "acres": 37.5,
       "price": 664900,
-      "status": "unknown",
+      "status": "active",
       "type": "creeks",
       "water": "Two unnamed creeks",
       "evidence": "Listing explicitly mentions two creeks; not named rivers.",
       "assets": "Four-bedroom home, well, septic, garage and two parcels.",
-      "risk": "Residential zoning; confirm multiple households, flow, soils and septic expansion.",
+      "risk": "Residential zoning; confirm flow, soils, septic expansion and multiple households. Overlapping 72.56-acre offer reported separately at $874,900; do not count as independent acreage.",
       "source": "LandSearch / MLS 26056575",
       "url": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
-      "date": "Posted Oct 23, 2026; retrieved Dec 13.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 240,
       "y": 309,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "lat": 43.3526,
+      "lon": -86.0283,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
+          "finding": "Advertised active 37.5 acres, $664,900, two creeks, residence."
+        }
+      ]
     },
     {
       "id": "eaton",
@@ -118,18 +157,25 @@
       "area": "South Central",
       "acres": 61.5,
       "price": 550000,
-      "status": "unknown",
+      "status": "active",
       "type": "fallback",
       "water": "Grand River only documented",
       "evidence": "More than 400 ft of advertised river frontage. No second watercourse documented.",
       "assets": "About 46 tillable acres, 15 wooded acres and up to nine potential splits advertised.",
-      "risk": "Verify split rights and zoning; search adjoining parcels for second watercourse.",
+      "risk": "Verify advertised split rights, residential zoning, flood exposure and prime soils; no second watercourse required for this query.",
       "source": "LandSearch / MLS 295903",
       "url": "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768",
-      "date": "Price dropped Oct 26, 2026; retrieved Dec 13.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 310,
       "y": 371,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.realestateone.com/home-for-sale/print/0-Barnes-Highway-Eaton-Rapid-MI-48827/295903-MILANSING",
+          "finding": "Broker shows active $550,000; 61.5 acres, approximately 46 tillable, Grand River frontage."
+        }
+      ]
     },
     {
       "id": "scottville",
@@ -139,18 +185,25 @@
       "area": "West Central",
       "acres": 40,
       "price": 230000,
-      "status": "unknown",
+      "status": "pending",
       "type": "fallback",
-      "water": "Creek + pond",
+      "water": "Costello Creek + pond",
       "evidence": "Advertised year-round water, creek and pond; no two-river evidence.",
       "assets": "Tillable ground and varied habitat; near Ludington.",
       "risk": "Under contract; backup lead only, verify hydrology and soils.",
       "source": "LandSearch",
       "url": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
-      "date": "Retrieved Dec 13, 2026; pending.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 234,
       "y": 275,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
+          "finding": "Pending at $230,000; Costello Creek described as year-round; potential solar lease needs review."
+        }
+      ]
     },
     {
       "id": "covington",
@@ -159,19 +212,254 @@
       "county": "Baraga",
       "area": "Upper Peninsula",
       "acres": 1184,
-      "price": 1895000,
-      "status": "unknown",
+      "price": null,
+      "status": "history",
       "type": "strict",
       "water": "Sturgeon River + Rock River",
       "evidence": "Historical listing describes frontage on two distinctly named rivers. Off-market, last updated February 2022.",
       "assets": "Historic offering described contiguous woodland, internal roads and power near Plains Road.",
-      "risk": "No current offer. Identify present parcel configuration and lawful owner outreach; historic price is not current.",
+      "risk": "Historical asking price $1,895,000, outside target; no current offer. Preserve as precedent only.",
       "source": "LandWatch / MLS 1122942",
       "url": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
-      "date": "Last listing update Feb 6, 2022; off-market when retrieved Dec 13, 2026.",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
       "x": 131,
       "y": 112,
-      "checked_at": null
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
+          "finding": "Off-market historical listing; 1,184 acres, historical price $1,895,000."
+        }
+      ]
+    },
+    {
+      "id": "grand-junction",
+      "name": "60th Street",
+      "town": "Grand Junction",
+      "county": "Allegan",
+      "area": "Southwest",
+      "acres": 40,
+      "price": 311000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Unnamed creek + pond",
+      "evidence": "Listing reports a creek and pond on tract.",
+      "assets": "About 18 acres of blueberry cultivation; well, electric service and irrigation installed.",
+      "risk": "Verify agricultural zoning for residences, well yield, wetland buffers, crop health and perennial flow.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "lat": 42.4441,
+      "lon": -86.1289,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
+          "finding": "Listing reports a creek and pond on tract. Advertised 40 acres at $311,000; listing claims not survey verified."
+        }
+      ]
+    },
+    {
+      "id": "saranac",
+      "name": "7758 Riverside Drive",
+      "town": "Saranac",
+      "county": "Ionia",
+      "area": "West Central",
+      "acres": 45.07,
+      "price": 494900,
+      "status": "active",
+      "type": "fallback",
+      "water": "Grand River + pond",
+      "evidence": "Advertised over 900 feet of Grand River frontage.",
+      "assets": "Pasture, woods, pond, existing trails; close to Grand Rapids.",
+      "risk": "Confirm price and status with broker, floodplain, access, soil and building sites.",
+      "source": "Public listing",
+      "url": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
+          "finding": "Advertised over 900 feet of Grand River frontage. Advertised 45.07 acres at $494,900; listing claims not survey verified."
+        }
+      ]
+    },
+    {
+      "id": "sand-creek",
+      "name": "V/L 80A W Weston Road",
+      "town": "Sand Creek",
+      "county": "Lenawee",
+      "area": "Southeast",
+      "acres": 80,
+      "price": 999000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Black Creek",
+      "evidence": "Broker describes Black Creek crossing the tract; separate second watercourse not established.",
+      "assets": "About half tillable, half woodland; paved access, power at road; adjoining 35 acres advertised separately.",
+      "risk": "Near budget cap; confirm additional tract price, flow, soils, drainage and residential permissions.",
+      "source": "Public listing",
+      "url": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
+          "finding": "Broker describes Black Creek crossing the tract; separate second watercourse not established. Advertised 80 acres at $999,000; listing claims not survey verified."
+        }
+      ]
+    },
+    {
+      "id": "coleman",
+      "name": "88 N Bush Road",
+      "town": "Coleman",
+      "county": "Midland",
+      "area": "East Central",
+      "acres": 88,
+      "price": 352000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Salt River",
+      "evidence": "Advertised approximately one-quarter mile of Salt River frontage.",
+      "assets": "Rolling land, trails, recent timber harvest and young regrowth.",
+      "risk": "Confirm soils, upland, access easements, utilities and suitability for converting regrowth to agroforestry.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "lat": 43.6949,
+      "lon": -84.5178,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
+          "finding": "Advertised approximately one-quarter mile of Salt River frontage. Advertised 88 acres at $352,000; listing claims not survey verified."
+        }
+      ]
+    },
+    {
+      "id": "republic",
+      "name": "280A Camp One Road",
+      "town": "Republic",
+      "county": "Iron / Marquette vicinity",
+      "area": "Upper Peninsula",
+      "acres": 280,
+      "price": 398000,
+      "status": "active",
+      "type": "rivercreek",
+      "water": "Mitchigan River + unnamed creek",
+      "evidence": "Listing describes substantial river frontage, a creek joining the river and three ponds.",
+      "assets": "Forest, trail roads and rustic off-grid cabin.",
+      "risk": "Seasonal access, short growing season, uncertain farmable area, parcel county and zoning require verification.",
+      "source": "Public listing",
+      "url": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
+          "finding": "Listing describes substantial river frontage, a creek joining the river and three ponds. Advertised 280 acres at $398,000; listing claims not survey verified."
+        }
+      ]
+    },
+    {
+      "id": "delton",
+      "name": "12800 Litts Road",
+      "town": "Delton",
+      "county": "Barry",
+      "area": "Southwest",
+      "acres": 40,
+      "price": 850000,
+      "status": "active",
+      "type": "fallback",
+      "water": "Augusta Creek",
+      "evidence": "Listing says Augusta Creek crosses acreage and about 15 acres are protected wetlands.",
+      "assets": "Existing four-bedroom house, off-grid capabilities, meadows, tillable land and hardwoods.",
+      "risk": "Wetland extent constrains development; verify buildable upland, septic, floodplain and zoning.",
+      "source": "Public listing",
+      "url": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
+      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "lat": 42.465,
+      "lon": -85.3397,
+      "location_precision": "locality",
+      "location_source": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
+      "checked_at": "2026-12-13T21:32:24+00:00",
+      "check_outcome": "checked",
+      "verification_sources": [
+        {
+          "url": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
+          "finding": "Listing says Augusta Creek crosses acreage and about 15 acres are protected wetlands. Advertised 40 acres at $850,000; listing claims not survey verified."
+        }
+      ]
     }
-  ]
+  ],
+  "partial_research": {
+    "observed_at": "2026-12-13T21:32:24+00:00",
+    "strategies": [
+      {
+        "id": "listings",
+        "outcome": "partial",
+        "summary": "Rechecked all eight existing listing records; added six advertised candidates. Search is not exhaustive.",
+        "sources": [
+          "https://www.land.com/Michigan/riverfront-property/for-sale/",
+          "https://www.landandfarm.com/search/michigan/riverfront-for-sale/for-sale/"
+        ]
+      },
+      {
+        "id": "hydrography",
+        "outcome": "blocked",
+        "summary": "Identified state hydrography and wetlands resources. Parcel geometries and actual intersections not evaluated.",
+        "sources": [
+          "https://www.michigan.gov/dtmb/services/maps/statewide-hydrography-gis-program",
+          "https://www.michigan.gov/egle/maps-data/wetlands-map-viewer"
+        ]
+      },
+      {
+        "id": "off_market",
+        "outcome": "partial",
+        "summary": "Revisited historic Covington listing; remains off-market, outside budget; no owner contact.",
+        "sources": [
+          "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120"
+        ]
+      },
+      {
+        "id": "assembly",
+        "outcome": "partial",
+        "summary": "Adjacent land identified at Mount Morris and Sand Creek; overlapping Twin Lake listings noted, not counted twice.",
+        "sources": [
+          "https://www.zillow.com/homedetails/7369-N-Webster-Rd-Mount-Morris-MI-48458/2055357875_zpid/",
+          "https://gearheadhomes.com/properties-available/listing/MiRealSource/70522387/Sand-Creek/W-Weston-Road"
+        ]
+      },
+      {
+        "id": "auctions",
+        "outcome": "partial",
+        "summary": "Located official state auction and unsold parcel portal; individual eligible parcels not validated.",
+        "sources": [
+          "https://www.michigan.gov/dnr/managing-resources/real-estate/auctions-sales",
+          "https://www2.dnr.state.mi.us/LandSale/"
+        ]
+      },
+      {
+        "id": "campuses",
+        "outcome": "partial",
+        "summary": "Existing farms and retreats searched; Grand Junction blueberry farm and Delton homestead shortlisted; not exhaustive.",
+        "sources": [
+          "https://www.land.com/Michigan/farms/for-sale/",
+          "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
+          "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248"
+        ]
+      }
+    ],
+    "limitations": "Listing-source observations only; no complete GIS intersection or development feasibility verification. This is not a complete validated research run."
+  }
 }

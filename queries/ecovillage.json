@@ -9,21 +9,23 @@
   },
   "criteria": {
     "minimum_acres": 20,
-    "maximum_price_usd": null,
-    "target": "two distinct named perennial rivers crossing or bordering the same sale tract",
+    "maximum_price_usd": 1000000,
+    "target": "At least one flowing river, stream or creek crossing or bordering the sale tract, with potential for permaculture design; prioritize perennial water, usable agricultural upland, road access and infrastructure. Two distinct waterways are a bonus.",
     "alternatives": [
+      "two named rivers",
       "river plus creek",
       "two creeks",
       "adjoining parcel assembly",
-      "existing retreat campus"
+      "existing farm or retreat campus"
     ],
-    "retain_off_market": true
+    "retain_off_market": true,
+    "price_limit_exclusive": true
   },
   "freshness_hours": 24,
   "strategies": [
     {
       "id": "listings",
-      "task": "Search public broker listings and licensed portals for dual river frontage, confluences and alternatives."
+      "task": "Search public broker listings and authorized portals for Michigan properties priced below $1 million with at least one flowing watercourse; prioritize productive acreage and usable upland."
     },
     {
       "id": "hydrography",
@@ -43,7 +45,7 @@
     },
     {
       "id": "campuses",
-      "task": "Search camps, retreat centers and farms with multiple waterways."
+      "task": "Search existing farms, camps and retreat centers with at least one flowing watercourse."
     }
   ]
 }

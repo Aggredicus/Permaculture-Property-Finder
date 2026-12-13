@@ -66,7 +66,7 @@ def render(d):
         if p.get('extra'): url(p['extra'])
         rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y','lat','lon','location_precision','location_source')})
     payload=json.dumps(rows,ensure_ascii=True,separators=(',',':'),allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
-    label='Imported research snapshot — refresh required' if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
+    label=('Partial listing research · '+d['partial_research']['observed_at'][:10]+' · full verification outstanding' if d.get('partial_research') else 'Imported research snapshot — refresh required') if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
     return (ROOT/'templates/atlas.html').read_text(encoding='utf-8').replace('__PROPERTY_DATA__',payload).replace('__SNAPSHOT_LABEL__',html.escape(label))
 def build(): (ROOT/'index.html').write_text(render(database()),encoding='utf-8')
 def ingest(path):
