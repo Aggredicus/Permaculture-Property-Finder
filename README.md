@@ -46,3 +46,7 @@ JavaScript syntax checks resolve the latest stable Node.js release on every run 
 ## Compact browser
 
 The primary screen is a property browser: short header, quick filters, concise cards and a synchronized map. Each card provides Map, Listing, Google Maps and Save actions. Details and research tools are collapsed by default. Added locality reference points for Saranac and Ypsilanti (https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_incplace_mi.html), Republic (https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_cdp_mi.html), and Sand Creek (https://geo.mytopo.com/feature/michigan/lenawee/populated-place/637163/sand-creek/). These are approximate places, not parcels; no new listing status or research timestamps were asserted.
+
+### Export PDF Brief
+
+Each card downloads a one-page, letter-size PDF locally with asking price, acreage, unit price, water evidence, site characteristics, design potential, purchase risks, and clickable source links. No PDF service, external library, or upload is used. Long future fields may be abbreviated to fit; the document directs readers to the full atlas. CI generates and validates briefs for every record and tests the local interface in Chrome. External mapping services still require separate live testing.

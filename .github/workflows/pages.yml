@@ -29,8 +29,56 @@ jobs:
           node --version
           node -e "if (process.version.includes('-')) process.exit(1)"
           node --check assets/atlas.js
+          node --check assets/brief.js
       - name: Test committed atlas
         run: python -m unittest discover -s tests
+      - name: Validate generated PDF briefs
+        env:
+          BRIEF_TEST_DIR: ${{ runner.temp }}/atlas-pdf
+        run: |
+          node tests/test_brief.cjs
+          if command -v pdfinfo >/dev/null; then
+            for pdf in "$BRIEF_TEST_DIR"/*.pdf; do
+              pdfinfo "$pdf" | grep -Eq '^Pages:[[:space:]]+1
+        run: |
+          python tools/atlas.py build
+          git diff --exit-code -- index.html
+          mkdir -p _site
+          cp index.html _site/index.html
+          mkdir -p _site/assets
+          cp assets/atlas.js assets/brief.js _site/assets/
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && github.ref_type == 'branch'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && github.ref_type == 'branch'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Deploy atlas
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+            done
+          fi
+      - name: Browser smoke test
+        run: python tests/browser_smoke.py
       - name: Rebuild and stage public HTML
         run: |
           python tools/atlas.py build
