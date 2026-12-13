@@ -28,7 +28,19 @@ frame.addEventListener('load',async()=>{
  const reader=new w.FileReader();const txt=await new Promise((resolve,reject)=>{reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsText(blob)});assert(txt.startsWith('%PDF-1.4')&&txt.includes('/Count 1'),'one page PDF');
  const second=d.querySelectorAll('#cards .property')[1];second.querySelector('[data-pdf]').click();
  assert(downloadName==='property-brief-'+second.id.slice(2)+'.pdf','Second property downloads its own PDF');
- const save=p.querySelector('[data-save]');save.click();assert(d.querySelector('#cards [data-save]').getAttribute('aria-pressed')==='true','Save toggle');
+ const readPDF=async b=>await b.text();
+ d.getElementById('export-inventory-pdf').click();
+ assert(downloadName==='property-finder-all-28-properties.pdf','All inventory download filename');
+ assert((await readPDF(blob)).includes('/Count 28'),'All inventory PDF page count');
+ query.value='Grand Junction';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ const scope=d.getElementById('pdf-scope');scope.value='filtered';scope.dispatchEvent(new w.Event('change',{bubbles:true}));
+ d.getElementById('export-inventory-pdf').click();
+ assert(downloadName==='property-finder-filtered-1-properties.pdf','Filtered inventory download filename');
+ assert((await readPDF(blob)).includes('/Count 1'),'Filtered inventory PDF page count');
+ query.value='zzzzzz-nonexistent';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ assert(d.getElementById('export-inventory-pdf').disabled,'Empty filtered export disabled');
+ query.value='';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ const save=d.querySelector('#cards .property [data-save]');save.click();assert(d.querySelector('#cards [data-save]').getAttribute('aria-pressed')==='true','Save toggle');
  d.querySelector('#cards [data-save]').click();
  result.textContent='ATLAS_BROWSER_PASS';
  }catch(e){result.textContent='ATLAS_BROWSER_FAIL: '+e.message}

@@ -1,4 +1,4 @@
-/* Local, dependency-free, single-page PDF 1.4 generator. */
+/* Local, dependency-free, single- and multi-page PDF 1.4 generator. */
 (function(root){
 'use strict';
 const ascii=v=>String(v??'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[–—−]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/·/g,' / ').replace(/[^\x20-\x7e]/g,' ').replace(/\s+/g,' ').trim();
@@ -8,7 +8,7 @@ const safeUrl=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!u.userna
 const colors={green:'0.09 0.23 0.18',sage:'0.92 0.95 0.90',ink:'0.12 0.20 0.17',muted:'0.32 0.40 0.36',blue:'0.10 0.34 0.46',line:'0.81 0.85 0.82',white:'1 1 1'};
 const width=(s,size)=>[...s].reduce((n,c)=>n+('ilI.,:;!|\' '.includes(c)?0.31:'MW@%&'.includes(c)?0.97:'ABCDEFGHKNOPQRSTUVXYZ'.includes(c)?0.74:0.62)*size,0);
 function wrap(value,size,w){const words=ascii(value).split(' '),out=[];let line='';for(let word of words){while(width(word,size)>w){let n=1;while(n<word.length&&width(word.slice(0,n+1),size)<=w)n++;if(line){out.push(line);line=''}out.push(word.slice(0,n));word=word.slice(n)}const next=line?line+' '+word:word;if(line&&width(next,size)>w){out.push(line);line=word}else line=next}if(line)out.push(line);return out.length?out:['Not documented']}
-function makeBrief(p){
+function renderPage(p,page,total){
  const blocks=[],annots=[];let clipped=false;
  const rect=(x,y,w,h,c)=>blocks.push(c+' rg '+x+' '+y+' '+w+' '+h+' re f');
  const text=(x,y,s,size=10,bold=false,c=colors.ink)=>blocks.push('BT /'+(bold?'F2':'F1')+' '+size+' Tf '+c+' rg 1 0 0 1 '+x+' '+y+' Tm '+literal(s)+' Tj ET');
@@ -45,14 +45,28 @@ function makeBrief(p){
  if(clipped)text(36,54,'Some long fields abbreviated; see the complete atlas record.',8,false,colors.muted);
  text(36,40,'Listing claims are not a survey, zoning decision, or approval for development.',8,false,colors.muted);
  text(36,26,'Verify availability, water flow, buildable upland, soils, access, utilities and permissions.',8,false,colors.muted);
- text(530,26,'01 / 01',8,true,colors.muted);
+ text(505,26,String(page).padStart(2,'0')+' / '+String(total).padStart(2,'0'),8,true,colors.muted);
  const stream=blocks.join('\n')+'\n';
- const objects=['<< /Type /Catalog /Pages 2 0 R >>','<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
-  '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R'+(annots.length?' /Annots ['+annots.map((_,i)=>(7+i)+' 0 R').join(' ')+']':'')+' >>',
-  '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>','<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>',
-  '<< /Length '+stream.length+' >>\nstream\n'+stream+'endstream',...annots];
+ return {stream,annots};
+}
+function makeBook(properties){
+ if(!Array.isArray(properties)||!properties.length)throw Error('No properties selected');
+ const objects=['<< /Type /Catalog /Pages 2 0 R >>','',
+  '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>',
+  '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
+ const add=s=>{objects.push(s);return objects.length};
+ const kids=[];
+ for(const [i,p] of properties.entries()){
+  const {stream,annots}=renderPage(p,i+1,properties.length);
+  const page=add(''),content=add('<< /Length '+stream.length+' >>\nstream\n'+stream+'endstream');
+  const refs=annots.map(add);
+  objects[page-1]='<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents '+content+' 0 R'+(refs.length?' /Annots ['+refs.map(n=>n+' 0 R').join(' ')+']':'')+' >>';
+  kids.push(page+' 0 R');
+ }
+ objects[1]='<< /Type /Pages /Kids ['+kids.join(' ')+'] /Count '+kids.length+' >>';
  let pdf='%PDF-1.4\n',offsets=[0];objects.forEach((s,i)=>{offsets.push(pdf.length);pdf+=(i+1)+' 0 obj\n'+s+'\nendobj\n'});const xref=pdf.length;pdf+='xref\n0 '+offsets.length+'\n0000000000 65535 f \n'+offsets.slice(1).map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n';
  return new TextEncoder().encode(pdf);
 }
-if(typeof module==='object'&&module.exports)module.exports={makeBrief};else root.PropertyBrief=Object.freeze({makeBrief});
+function makeBrief(p){return makeBook([p])}
+if(typeof module==='object'&&module.exports)module.exports={makeBrief,makeBook};else root.PropertyBrief=Object.freeze({makeBrief,makeBook});
 })(typeof globalThis==='object'?globalThis:this);
