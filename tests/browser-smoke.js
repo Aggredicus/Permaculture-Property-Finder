@@ -6,6 +6,11 @@ frame.addEventListener('load',async()=>{
  const w=frame.contentWindow,d=frame.contentDocument;
  assert(d.querySelectorAll('#cards .property').length===28,'28 rendered cards');
  assert(d.querySelectorAll('[data-pdf]').length===28,'PDF action on every card');
+ for(const card of d.querySelectorAll('#cards .property')){
+  const map=card.querySelector('[data-map]'),pdf=card.querySelector('[data-pdf]');
+  assert(map.nextElementSibling===pdf,'PDF directly beside map');
+  assert(map.dataset.map===pdf.dataset.pdf,'PDF targets same property');
+ }
  assert(d.querySelectorAll('[data-map]:not([disabled])').length>=28,'All map actions enabled');
  assert(!d.getElementById('advanced-filters').open,'Advanced filters collapsed');
  const query=d.getElementById('query');query.value='Grand Junction';query.dispatchEvent(new w.Event('input',{bubbles:true}));
@@ -14,10 +19,28 @@ frame.addEventListener('load',async()=>{
  const p=d.querySelector('#cards .property');assert(p.querySelector('a[href^="https://www.google.com/maps/"]'),'Google Maps link');
  let blob=null;const original=w.URL.createObjectURL;w.URL.createObjectURL=v=>{blob=v;return original.call(w.URL,v)};
  // Suppress actual download in test while retaining generation.
- w.HTMLAnchorElement.prototype.click=function(){};
+ let downloadName='';let downloadUrl='';
+ w.HTMLAnchorElement.prototype.click=function(){downloadName=this.download;downloadUrl=this.href;};
  p.querySelector('[data-pdf]').click();assert(blob&&blob.type==='application/pdf','PDF blob emitted');
+ assert(downloadName==='property-brief-'+p.id.slice(2)+'.pdf','Property-specific download filename');
+ assert(downloadUrl.startsWith('blob:'),'Direct browser download, no external service');
+ assert(p.querySelector('[data-pdf]').textContent.includes('PDF requested'),'Local download feedback');
  const reader=new w.FileReader();const txt=await new Promise((resolve,reject)=>{reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsText(blob)});assert(txt.startsWith('%PDF-1.4')&&txt.includes('/Count 1'),'one page PDF');
- const save=p.querySelector('[data-save]');save.click();assert(d.querySelector('#cards [data-save]').getAttribute('aria-pressed')==='true','Save toggle');
+ const second=d.querySelectorAll('#cards .property')[1];second.querySelector('[data-pdf]').click();
+ assert(downloadName==='property-brief-'+second.id.slice(2)+'.pdf','Second property downloads its own PDF');
+ const readPDF=async b=>await b.text();
+ d.getElementById('export-inventory-pdf').click();
+ assert(downloadName==='property-finder-all-28-properties.pdf','All inventory download filename');
+ assert((await readPDF(blob)).includes('/Count 28'),'All inventory PDF page count');
+ query.value='Grand Junction';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ const scope=d.getElementById('pdf-scope');scope.value='filtered';scope.dispatchEvent(new w.Event('change',{bubbles:true}));
+ d.getElementById('export-inventory-pdf').click();
+ assert(downloadName==='property-finder-filtered-1-properties.pdf','Filtered inventory download filename');
+ assert((await readPDF(blob)).includes('/Count 1'),'Filtered inventory PDF page count');
+ query.value='zzzzzz-nonexistent';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ assert(d.getElementById('export-inventory-pdf').disabled,'Empty filtered export disabled');
+ query.value='';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ const save=d.querySelector('#cards .property [data-save]');save.click();assert(d.querySelector('#cards [data-save]').getAttribute('aria-pressed')==='true','Save toggle');
  d.querySelector('#cards [data-save]').click();
  result.textContent='ATLAS_BROWSER_PASS';
  }catch(e){result.textContent='ATLAS_BROWSER_FAIL: '+e.message}

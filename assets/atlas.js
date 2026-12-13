@@ -47,12 +47,12 @@ function render(){
    '<div class="property-head"><div><h3>'+p.town+'</h3><div class="property-address">'+p.name+' · '+p.county+' Co.</div></div><span class="pill '+p.status+'">'+shortStatus[p.status]+'</span></div>'+
    '<div class="price-line"><div class="price">'+money(p.price)+'</div><strong>'+p.acres.toLocaleString()+' ac <small>· '+money(p.price==null?null:p.price/p.acres)+'/ac</small></strong></div>'+
    '<p class="water"><strong>'+p.water+'</strong></p>'+propertyTags(p)+(features?'<div class="tag-row">'+features+'</div>':'')+
-   '<div class="links"><button type="button" class="map-jump" data-map="'+p.id+'" '+(pos?'':'disabled title="No sourced map location"')+'>Map</button>'+link(p.url,'Listing')+link(mapUrl(p),'Google Maps')+'<button type="button" class="secondary pdf-action" data-pdf="'+p.id+'">Export PDF Brief</button>'+
+   '<div class="links"><div class="primary-property-actions"><button type="button" class="map-jump" data-map="'+p.id+'" '+(pos?'':'disabled title="No sourced map location"')+'>Map</button><button type="button" class="secondary pdf-action" data-pdf="'+p.id+'" title="Download this property’s one-page PDF brief"><span aria-hidden="true">↓</span> Export PDF Brief</button></div>'+link(p.url,'Listing')+link(mapUrl(p),'Google Maps')+
    '<button type="button" data-save="'+p.id+'" class="secondary '+(saved.has(p.id)?'saved':'')+'" aria-pressed="'+saved.has(p.id)+'">'+(saved.has(p.id)?'Saved ✓':'Save')+'</button></div>'+
    '<details><summary>Details &amp; sources</summary><p><strong>Potential:</strong> '+p.assets+'</p><p><strong>Evidence:</strong> '+p.evidence+'</p><p><strong>Check:</strong> '+p.risk+'</p><p class="muted">'+p.source+' · '+p.date+' · '+(pos?(pos.precise?'Sourced parcel point':'Approximate map locality'):'No map point')+'</p>'+(p.extra?link(p.extra,'Second source'):'')+'</details></article>';
  }).join('')||'<p>No matches. Clear a filter.</p>';
  $('rows').innerHTML=list.map(p=>'<tr><td><a href="#p-'+p.id+'">'+p.town+'</a></td><td>'+statusLabel[p.status]+'</td><td>'+p.acres.toLocaleString()+'</td><td>'+money(p.price)+'</td><td>'+money(p.price==null?null:p.price/p.acres)+'</td><td>'+p.water+'</td><td>'+p.risk+'</td></tr>').join('');
- renderSaved();renderMap(list);
+ renderSaved();renderMap(list);syncPDFScope();
 }
 function renderSaved(){let list=properties.filter(p=>saved.has(p.id));$('savedlist').innerHTML=list.length?list.map(p=>`<div class="links" style="border-bottom:1px solid #d8e0d4;padding:10px 0"><strong>${p.town} · ${p.acres} acres · ${money(p.price)}</strong>${link(p.url,'Listing')}<button class="secondary" data-save="${p.id}">Remove</button></div>`).join(''):'<p class="muted">No saved properties yet.</p>';}
 // Approximate locality anchors, never inferred parcel centroids.
@@ -101,12 +101,38 @@ function openHashSection(){const id=location.hash.slice(1);const el=document.get
 window.addEventListener('hashchange',openHashSection);openHashSection();
 document.querySelectorAll('a[href="#workspace"],a[href="#privacy"]').forEach(a=>a.addEventListener('click',()=>{const el=document.getElementById(a.getAttribute('href').slice(1));const group=el?.closest('details.more-section');if(group)group.open=true;}));
 
+function briefRecord(p){
+ const pos=position(p),clean=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,typeof v==='string'?plain(v):v]));
+ const anchor=new URL(location.href);anchor.search='';anchor.hash='p-'+p.id;
+ return {...clean,status:statusLabel[p.status],evidenceLabel:evidenceLabels[p.evidence_level]||'Not classified',flowLabel:flowLabels[p.flow_class]||'Not classified',vision:tags(p,'site_types').map(v=>visionLabels[v]).filter(Boolean).join(', ')||'Not documented',features:tags(p,'features').map(v=>featureLabels[v]).filter(Boolean).join(', ')||'Not documented',location:pos?(pos.precise?'Sourced parcel point':'Approximate locality')+' ('+pos.latlng.map(n=>n.toFixed(4)).join(', ')+')':'No mapped coordinates',locationSource:plain(p.location_source),mapUrl:mapUrl(p),atlasUrl:anchor.href};
+}
+function downloadPDF(data,filename){
+ const url=URL.createObjectURL(new Blob([data],{type:'application/pdf'})),a=document.createElement('a');
+ a.href=url;a.download=filename;document.body.append(a);
+ try{a.click()}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
+}
 function exportBrief(id,button){
  const p=properties.find(v=>v.id===id);if(!p)return;
- const pos=position(p),clean=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,typeof v==='string'?plain(v):v]));
- const anchor=new URL(location.href);anchor.hash='p-'+p.id;
  try{
-  const data=PropertyBrief.makeBrief({...clean,status:statusLabel[p.status],evidenceLabel:evidenceLabels[p.evidence_level]||'Not classified',flowLabel:flowLabels[p.flow_class]||'Not classified',vision:tags(p,'site_types').map(v=>visionLabels[v]).filter(Boolean).join(', ')||'Not documented',features:tags(p,'features').map(v=>featureLabels[v]).filter(Boolean).join(', ')||'Not documented',location:pos?(pos.precise?'Sourced parcel point':'Approximate locality')+' ('+pos.latlng.map(n=>n.toFixed(4)).join(', ')+')':'No mapped coordinates',locationSource:plain(p.location_source),mapUrl:mapUrl(p),atlasUrl:anchor.href});
-  const url=URL.createObjectURL(new Blob([data],{type:'application/pdf'})),a=document.createElement('a');a.href=url;a.download='property-brief-'+p.id+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);$('download-status').textContent='PDF brief downloaded: '+plain(p.town);
+  downloadPDF(PropertyBrief.makeBrief(briefRecord(p)),'property-brief-'+p.id+'.pdf');
+  $('download-status').textContent='PDF download requested: '+plain(p.town);
+  if(button){button.textContent='PDF requested ✓';clearTimeout(button.pdfReset);button.pdfReset=setTimeout(()=>{button.textContent='↓ Export PDF Brief'},2200);}
  }catch(e){$('download-status').textContent='PDF export failed. Please try again.';console.error('PDF brief export failed',e)}
 }
+function exportInventory(){
+ const filtered=$('pdf-scope').value==='filtered',list=filtered?visible():properties;
+ if(!list.length){$('download-status').textContent='No properties match the current filters.';return}
+ try{
+  downloadPDF(PropertyBrief.makeBook(list.map(briefRecord)), 'property-finder-'+(filtered?'filtered':'all')+'-'+list.length+'-properties.pdf');
+  $('download-status').textContent='PDF download requested: '+list.length+' properties';
+ }catch(e){$('download-status').textContent='PDF export failed. Please try again.';console.error('Inventory PDF export failed',e)}
+}
+function syncPDFScope(){
+ const count=visible().length;
+ $('pdf-scope').options[0].textContent='All '+properties.length+' properties';
+ $('pdf-scope').options[1].textContent='Filtered results ('+count+')';
+ $('export-inventory-pdf').disabled=$('pdf-scope').value==='filtered'&&!count;
+}
+$('pdf-scope').addEventListener('change',syncPDFScope);
+$('export-inventory-pdf').addEventListener('click',exportInventory);
+syncPDFScope();

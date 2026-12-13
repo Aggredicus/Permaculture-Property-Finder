@@ -39,7 +39,12 @@ jobs:
           node tests/test_brief.cjs
           if command -v pdfinfo >/dev/null; then
             for pdf in "$BRIEF_TEST_DIR"/*.pdf; do
-              pdfinfo "$pdf" | grep -Eq '^Pages:[[:space:]]+1$'
+              expected=1
+              case "$(basename "$pdf")" in
+                inventory-all.pdf) expected=$(python -c "import json; print(len(json.load(open('data/database.json'))['properties']))");;
+                inventory-filtered.pdf) expected=3;;
+              esac
+              pdfinfo "$pdf" | grep -Eq "^Pages:[[:space:]]+${expected}$"
             done
           fi
       - name: Browser smoke test
