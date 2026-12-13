@@ -1,12 +1,12 @@
 # Permaculture Property Finder
 
-**[Open the Two Waters atlas](index.html)** — serve the repo using python -m http.server 8000, or publish it using the custom GitHub Actions workflow.
+**[Open the Property Finder](index.html)** — serve the repo using python -m http.server 8000, or publish it using the custom GitHub Actions workflow.
 
-An open, agent-driven land research project, starting with Michigan ecovillage candidates. Eight imported historical leads are not live verified. No strict two-river match or development approval is implied.
+An open, agent-driven land research tool for permaculture, regenerative farms, homesteads, ecological restoration and intentional communities. The current inventory is Michigan-focused and listing evidence is not independently verified.
 
 ## Search and filtering
 
-Use All properties, strict dual rivers, starter village (20+ acres, up to $500k), large campus (80+ acres), West Michigan, land value ($5k/acre or less), advertised listings, historical leads and shortlist presets. Combine price range, acreage range, price per acre, county, region, status, waterway type, text and shortlist. Save named custom filters locally; load, delete, export and import JSON. The comparison table and map follow the current filters. Display filters never alter repository research criteria or inventory. The interactive map uses Leaflet 1.9.4 with OpenStreetMap, USGS topographic and USGS aerial basemaps; no API key is required. Locality markers are approximate, not a survey.
+Choose project shortcuts or presets for food production, homesteads, nurseries, woodland, conservation, energy-ready land, restoration and communities. General presets do not require surface water; optional advanced water configuration filters remain available. Combine price range, acreage range, price per acre, county, region, status, waterway type, text and shortlist. Save named custom filters locally; load, delete, export and import JSON. The comparison table and map follow the current filters. Display filters never alter repository research criteria or inventory. The interactive map uses Leaflet 1.9.4 with OpenStreetMap, USGS topographic and USGS aerial basemaps; no API key is required. Locality markers are approximate, not a survey.
 
 ## Agent research
 
@@ -33,7 +33,7 @@ Map tiles and the pinned Leaflet CDN assets load on explicit user request. Brows
 
 ### Current Michigan research target
 
-Below $1 million, at least one flowing watercourse, with permaculture potential. Two rivers are a bonus. The December 13 partial research snapshot rechecks eight earlier leads and adds six. Full GIS validation and all-strategy freshness remain outstanding; the gate deliberately rejects this partial snapshot. Select the flowing-water preset for advertised active candidates below the limit. Verify creek permanence, buildable acreage, soils and zoning separately.
+Below $1 million, across diverse permaculture and ecovillage applications. Surface water is optional; assess reliable water supply and site feasibility. The December 13 partial research snapshot rechecks eight earlier leads and adds six. Full GIS validation and all-strategy freshness remain outstanding; the gate deliberately rejects this partial snapshot. Select the flowing-water preset for advertised active candidates below the limit. Verify creek permanence, buildable acreage, soils and zoning separately.
 
 ### Landscape discovery
 
@@ -54,3 +54,7 @@ Each card downloads a one-page, letter-size PDF locally with asking price, acrea
 The Map and Export PDF Brief actions sit together on every card. Export starts a property-specific PDF download immediately, with no print dialog. The browser determines the download directory and whether it prompts for a location.
 
 The top Export PDF control downloads a single combined document (one page per property). Choose all records or current filtered results. Page numbers and clickable source links are included; no external service is used. An empty filtered result cannot be exported.
+
+## Buyer-journey UX review
+
+A simulated inventory-based walkthrough found hidden multiple-waterway restrictions in starter community, large community and West Michigan presets. Removed those restrictions, surfaced project shortcuts and availability, added multi-word search across feature tags, one-tap saved view and empty-state recovery. Existing saved search criteria remain intact, including any explicitly selected water preferences. The Michigan database is unchanged; the broadened query requires fresh research. Browser regression tests exercise the buyer journeys. No human eye-tracking or field research was performed.
