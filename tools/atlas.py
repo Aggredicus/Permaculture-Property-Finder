@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Portable report validation, database history, and static site generation."""
+import argparse, datetime as dt, hashlib, html, json, math, re, sys
+from pathlib import Path
+from urllib.parse import urlsplit
+ROOT=Path(__file__).resolve().parents[1]
+QUERY=ROOT/'queries/ecovillage.json'; DB=ROOT/'data/database.json'
+FIELDS='id name town county area acres price status type water evidence assets risk source url date'.split()
+def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+def digest(v): return hashlib.sha256(json.dumps(v,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+def now(): return dt.datetime.now(dt.timezone.utc)
+def stamp(v):
+    t=dt.datetime.fromisoformat(v.replace('Z','+00:00'))
+    require(t.tzinfo is not None,'Timestamp requires timezone'); return t
+def require(ok,msg):
+    if not ok: raise ValueError(msg)
+def url(v):
+    require(isinstance(v,str) and not any(c.isspace() or c in "'\"<>"+chr(96) for c in v),'Unsafe URL')
+    u=urlsplit(v); require(u.scheme=='https' and u.hostname and not u.username and not u.password,'HTTPS source required')
+def write(p,v):
+    p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(v,indent=2,ensure_ascii=False,allow_nan=False)+'\n',encoding='utf-8')
+def query():
+    q=read(QUERY); ids=[s['id'] for s in q['strategies']]
+    require(q['schema_version']==1 and ids and len(ids)==len(set(ids)) and 0<q['freshness_hours']<=24,'Invalid query'); return q
+def database(): return read(DB)
+def plan():
+    q=query(); d=database(); return dict(protocol_version=1,query=q,query_hash=digest(q),prior_database_hash=digest(d),existing_properties=d['properties'],requested_at=now().isoformat())
+def validate(r,q,prior=None):
+    require(r['protocol_version']==1 and r['query_hash']==digest(q),'Query mismatch')
+    start,end=stamp(r['started_at']),stamp(r['completed_at'])
+    require(start<=end<=now()+dt.timedelta(minutes=5) and now()-start<=dt.timedelta(hours=q['freshness_hours']),'Stale or invalid run')
+    require(sorted(s['id'] for s in r['strategies'])==sorted(s['id'] for s in q['strategies']),'Missing or duplicate strategy')
+    for s in r['strategies']:
+        require(s['outcome'] in ('completed','no_results') and s['summary'].strip() and isinstance(s['sources'],list) and s['sources'],'Incomplete strategy')
+        for u in s['sources']: url(u)
+    ids=[]; urls=[]
+    for p in r['properties']:
+        for k in FIELDS:
+            require(k in p,'Missing '+k)
+            if k not in ('acres','price'): require(isinstance(p[k],str) and 0<len(p[k].strip())<=4000,'Invalid '+k)
+        require(re.fullmatch('[a-z0-9][a-z0-9-]{0,79}',p['id']) is not None,'Invalid ID')
+        require(p['status'] in ('active','pending','history','unknown','sold','withdrawn') and p['type'] in ('strict','rivercreek','creeks','fallback'),'Invalid status/type')
+        require(type(p['acres']) in (int,float) and math.isfinite(p['acres']) and p['acres']>0,'Invalid acres')
+        require(p['price'] is None or type(p['price']) in (int,float) and math.isfinite(p['price']) and p['price']>=0,'Invalid price')
+        for k in ('x','y'):
+            if k in p: require(type(p[k]) in (int,float) and math.isfinite(p[k]),'Invalid coordinate')
+        url(p['url'])
+        if p.get('extra'): url(p['extra'])
+        require(p['check_outcome']=='checked' and start<=stamp(p['checked_at'])<=end,'Property not checked in run')
+        require(isinstance(p['verification_sources'],list) and p['verification_sources'],'No evidence')
+        for s in p['verification_sources']: url(s['url']); require(s['finding'].strip(),'Empty finding')
+        ids.append(p['id']); urls.append(p['url'])
+    require(len(ids)==len(set(ids)) and len(urls)==len(set(urls)),'Duplicate property')
+    if prior is not None:
+        require(r['prior_database_hash']==digest(prior),'Prior database changed')
+        require({p['id'] for p in prior['properties']}<=set(ids),'Known property omitted')
+def materialize(r): return dict(schema_version=1,query_hash=r['query_hash'],run=r,properties=r['properties'])
+def render(d):
+    rows=[]
+    for p in d['properties']:
+        url(p['url'])
+        if p.get('extra'): url(p['extra'])
+        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y')})
+    payload=json.dumps(rows,ensure_ascii=True,separators=(',',':'),allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    label='Imported research snapshot — refresh required' if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
+    return (ROOT/'templates/atlas.html').read_text(encoding='utf-8').replace('__PROPERTY_DATA__',payload).replace('__SNAPSHOT_LABEL__',html.escape(label))
+def build(): (ROOT/'index.html').write_text(render(database()),encoding='utf-8')
+def ingest(path):
+    r=read(path); validate(r,query(),database()); write(ROOT/'data/runs'/(digest(r)+'.json'),r); write(DB,materialize(r)); build()
+def gate(base=None):
+    d=database(); r=d['run']; require(r is not None,'Seed only: real research required')
+    validate(r,query()); require(d==materialize(r),'Database/report mismatch')
+    require(read(ROOT/'data/runs'/(digest(r)+'.json'))==r,'Missing report archive')
+    if base:
+        prior=read(base)
+        require({p['id'] for p in prior['properties']}<={p['id'] for p in d['properties']},'Base property omitted')
+        if prior['run']: require(stamp(r['completed_at'])>stamp(prior['run']['completed_at']),'New research run required')
+    require((ROOT/'index.html').read_text(encoding='utf-8')==render(d),'Regenerate HTML')
+    print('PASS: structural evidence validation; human review required')
+def main():
+    p=argparse.ArgumentParser(); sub=p.add_subparsers(dest='cmd',required=True)
+    for k in ('plan','build'): sub.add_parser(k)
+    sub.add_parser('ingest').add_argument('report'); sub.add_parser('gate').add_argument('--base')
+    a=p.parse_args()
+    if a.cmd=='plan': print(json.dumps(plan(),indent=2,ensure_ascii=False))
+    elif a.cmd=='build': build()
+    elif a.cmd=='ingest': ingest(a.report)
+    else: gate(a.base)
+if __name__=='__main__':
+    try: main()
+    except (ValueError,KeyError,TypeError,OSError) as e: sys.exit('ERROR: '+str(e))
