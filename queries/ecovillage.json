@@ -10,20 +10,19 @@
   "criteria": {
     "minimum_acres": 0,
     "maximum_price_usd": 1000000,
-    "target": "Michigan below $1 million with at least one flowing watercourse preferred. Explore diverse permaculture design opportunities, including smaller sites and clearly labeled seasonal, pond-only and undocumented-water alternatives. Do not classify alternatives as confirmed flowing water.",
+    "target": "Discover diverse Michigan land opportunities below $1 million for regenerative agriculture, permaculture, homesteads, ecological restoration and intentional communities. Evaluate usable land, water supply, soils, access, infrastructure, affordability and development feasibility. Surface water is optional; preserve evidence and uncertainty.",
     "alternatives": [
-      "two named rivers",
-      "river plus creek",
-      "two creeks",
-      "adjoining parcel assembly",
-      "existing farm or retreat campus",
-      "small intensively managed homestead",
-      "market garden or orchard",
-      "nursery or greenhouse",
+      "working farms and market gardens",
+      "orchards and food forests",
+      "small homesteads",
+      "nurseries and greenhouses",
       "livestock and silvopasture",
       "agroforestry and habitat restoration",
       "renewable energy infrastructure",
-      "seasonal or non-flowing water alternatives, explicitly labeled"
+      "retreat campuses and adaptive reuse",
+      "adjoining parcel assembly",
+      "undeveloped land",
+      "water resources including wells, irrigation, springs, streams, rivers, ponds and seasonal water; document unknowns"
     ],
     "retain_off_market": true,
     "price_limit_exclusive": true,
@@ -33,11 +32,11 @@
   "strategies": [
     {
       "id": "listings",
-      "task": "Search authorized public listing sources for Michigan properties below $1 million, prioritizing flowing water, farm potential and diverse land uses; retain labeled alternatives."
+      "task": "Search authorized public listing sources for Michigan properties below $1 million across varied land uses and water configurations. Evaluate documented farm potential, usable land, affordability, access and infrastructure; do not require surface water."
     },
     {
       "id": "hydrography",
-      "task": "Find public parcel and hydrography data, run real parcel intersections where available; report blocked work, never invent GIS results."
+      "task": "Find public parcel, hydrography, soil, elevation, land cover and hazard data. Run real parcel intersections where available; identify water and usable land constraints without requiring water frontage. Report blocked work, never invent GIS results."
     },
     {
       "id": "off_market",

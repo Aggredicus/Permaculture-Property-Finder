@@ -13,6 +13,22 @@ frame.addEventListener('load',async()=>{
  }
  assert(d.querySelectorAll('[data-map]:not([disabled])').length>=28,'All map actions enabled');
  assert(!d.getElementById('advanced-filters').open,'Advanced filters collapsed');
+ const choosePreset=k=>{const el=d.getElementById('preset');el.value=k;el.dispatchEvent(new w.Event('change',{bubbles:true}));};
+ const countCards=()=>d.querySelectorAll('#cards .property').length;
+ const records=JSON.parse(d.getElementById('property-data').textContent);
+ const active=records.filter(p=>p.status==='active');
+ choosePreset('starter');assert(countCards()===active.filter(p=>p.acres>=20&&p.price!=null&&p.price<=500000).length,'Starter community without water requirement');
+ assert(d.getElementById('water').value==='all','Starter water is optional');
+ choosePreset('campus');assert(countCards()===active.filter(p=>p.acres>=80).length,'Large community without water requirement');
+ choosePreset('west');assert(countCards()===active.filter(p=>p.area.toLowerCase().includes('west')).length,'West region without water requirement');
+ choosePreset('food');assert(countCards()===active.filter(p=>p.site_types?.some(k=>['farm','orchard'].includes(k))).length,'Food production journey');
+ choosePreset('nursery');assert(countCards()===active.filter(p=>p.site_types?.includes('nursery')).length,'Nursery journey');
+ choosePreset('all');
+ const home=d.querySelector('#vision-buttons [data-vision="homestead"]');home.click();
+ assert(countCards()===records.filter(p=>p.site_types?.includes('homestead')).length,'Homestead shortcut');
+ assert(home.getAttribute('aria-pressed')==='true','Selected shortcut state');
+ d.getElementById('reset').click();
+ assert(countCards()===records.length,'Reset restores inventory');
  const query=d.getElementById('query');query.value='Grand Junction';query.dispatchEvent(new w.Event('input',{bubbles:true}));
  assert(d.querySelectorAll('#cards .property').length===1,'Keyword filter');
  query.value='';query.dispatchEvent(new w.Event('input',{bubbles:true}));
@@ -39,8 +55,10 @@ frame.addEventListener('load',async()=>{
  assert((await readPDF(blob)).includes('/Count 1'),'Filtered inventory PDF page count');
  query.value='zzzzzz-nonexistent';query.dispatchEvent(new w.Event('input',{bubbles:true}));
  assert(d.getElementById('export-inventory-pdf').disabled,'Empty filtered export disabled');
- query.value='';query.dispatchEvent(new w.Event('input',{bubbles:true}));
+ d.querySelector('[data-reset-search]').click();assert(countCards()===records.length,'Empty results recovery');
  const save=d.querySelector('#cards .property [data-save]');save.click();assert(d.querySelector('#cards [data-save]').getAttribute('aria-pressed')==='true','Save toggle');
+ d.getElementById('quick-saved').click();assert(countCards()===1,'One-tap saved view');
+ d.getElementById('quick-saved').click();assert(countCards()===records.length,'Return from saved view');
  d.querySelector('#cards [data-save]').click();
  result.textContent='ATLAS_BROWSER_PASS';
  }catch(e){result.textContent='ATLAS_BROWSER_FAIL: '+e.message}
