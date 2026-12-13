@@ -2,6 +2,7 @@
 """Portable report validation, database history, and static site generation."""
 import argparse, datetime as dt, hashlib, html, json, math, re, sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 QUERY=ROOT/'queries/ecovillage.json'; DB=ROOT/'data/database.json'
@@ -9,6 +10,35 @@ FIELDS='id name town county area acres price status type water evidence assets r
 def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
 def digest(v): return hashlib.sha256(json.dumps(v,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()).hexdigest()
 def now(): return dt.datetime.now(dt.timezone.utc)
+RESEARCH_TZ=ZoneInfo('America/Detroit')
+def research_day(t): return t.astimezone(RESEARCH_TZ).date()
+def fresh_observation(p, instant):
+    try:
+        checked=stamp(p['checked_at'])
+        return (p.get('check_outcome')=='checked' and checked<=instant
+                and research_day(checked)==research_day(instant)
+                and isinstance(p.get('verification_sources'),list)
+                and bool(p['verification_sources'])
+                and all(isinstance(s,dict) and s.get('url') and s.get('finding','').strip() for s in p['verification_sources']))
+    except (ValueError,KeyError,TypeError,AttributeError):
+        return False
+def review_plan(d, instant=None):
+    instant=instant or now()
+    due=[dict(id=p['id'],url=p['url'],checked_at=p.get('checked_at')) for p in d['properties'] if not fresh_observation(p,instant)]
+    complete=False
+    r=d.get('run')
+    if r and not due:
+        try:
+            q=query()
+            complete=(research_day(stamp(r['completed_at']))==research_day(instant)
+                      and stamp(r['completed_at'])<=instant
+                      and r['query_hash']==digest(q)
+                      and d==materialize(r))
+            if complete: validate(r,q)
+        except (ValueError,KeyError,TypeError,OSError,AttributeError):
+            complete=False
+    return dict(research_day=str(research_day(instant)),timezone='America/Detroit',total=len(d['properties']),reused=len(d['properties'])-len(due),due=due,full_research_complete=complete)
+
 def stamp(v):
     t=dt.datetime.fromisoformat(v.replace('Z','+00:00'))
     require(t.tzinfo is not None,'Timestamp requires timezone'); return t
@@ -34,6 +64,7 @@ def validate(r,q,prior=None):
         require(s['outcome'] in ('completed','no_results') and s['summary'].strip() and isinstance(s['sources'],list) and s['sources'],'Incomplete strategy')
         for u in s['sources']: url(u)
     ids=[]; urls=[]
+    prior_by_id={p['id']:p for p in prior['properties']} if prior is not None else {}
     for p in r['properties']:
         for k in FIELDS:
             require(k in p,'Missing '+k)
@@ -50,7 +81,10 @@ def validate(r,q,prior=None):
             if k in p: require(type(p[k]) in (int,float) and math.isfinite(p[k]),'Invalid coordinate')
         url(p['url'])
         if p.get('extra'): url(p['extra'])
-        require(p['check_outcome']=='checked' and start<=stamp(p['checked_at'])<=end,'Property not checked in run')
+        checked=stamp(p['checked_at'])
+        require(fresh_observation(p,now()) and checked<=end,'Property not checked on current Michigan day')
+        if checked<start and prior is not None:
+            require(prior_by_id.get(p['id'])==p,'Same-day reuse must preserve prior observation unchanged')
         require(isinstance(p['verification_sources'],list) and p['verification_sources'],'No evidence')
         for s in p['verification_sources']: url(s['url']); require(s['finding'].strip(),'Empty finding')
         validate_tags(p)
@@ -84,21 +118,24 @@ def ingest(path):
     r=read(path); validate(r,query(),database()); write(ROOT/'data/runs'/(digest(r)+'.json'),r); write(DB,materialize(r)); build()
 def gate(base=None):
     d=database(); r=d['run']; require(r is not None,'Seed only: real research required')
-    validate(r,query()); require(d==materialize(r),'Database/report mismatch')
+    prior=read(base) if base else None
+    same_run=prior is not None and prior.get('run')==r and prior==d
+    validate(r,query(),None if same_run else prior); require(d==materialize(r),'Database/report mismatch')
     require(read(ROOT/'data/runs'/(digest(r)+'.json'))==r,'Missing report archive')
     if base:
-        prior=read(base)
         require({p['id'] for p in prior['properties']}<={p['id'] for p in d['properties']},'Base property omitted')
-        if prior['run']: require(stamp(r['completed_at'])>stamp(prior['run']['completed_at']),'New research run required')
+        if prior['run'] and not same_run:
+            require(stamp(r['completed_at'])>stamp(prior['run']['completed_at']),'New research run required')
     require((ROOT/'index.html').read_text(encoding='utf-8')==render(d),'Regenerate HTML')
     print('PASS: structural evidence validation; human review required')
 def main():
     p=argparse.ArgumentParser(); sub=p.add_subparsers(dest='cmd',required=True)
-    for k in ('plan','build'): sub.add_parser(k)
+    for k in ('plan','build','review-plan'): sub.add_parser(k)
     sub.add_parser('ingest').add_argument('report'); sub.add_parser('gate').add_argument('--base')
     a=p.parse_args()
     if a.cmd=='plan': print(json.dumps(plan(),indent=2,ensure_ascii=False))
     elif a.cmd=='build': build()
+    elif a.cmd=='review-plan': print(json.dumps(review_plan(database()),indent=2,ensure_ascii=False))
     elif a.cmd=='ingest': ingest(a.report)
     else: gate(a.base)
 if __name__=='__main__':

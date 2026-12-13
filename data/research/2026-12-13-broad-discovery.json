@@ -1,0 +1,111 @@
+{
+  "observed_at": "2026-12-13T22:10:29+00:00",
+  "prior_same_day_reused": 28,
+  "new_records": [
+    "decatur-cr352",
+    "skandia-carlshend",
+    "ewen-airport",
+    "hersey-six-mile",
+    "adrian-wolf-creek",
+    "cornell-county426",
+    "owosso-hibbard",
+    "kalkaska-cr571",
+    "ironwood-orchard",
+    "henderson-fowler",
+    "ewen-hall",
+    "berlin-belle-river",
+    "potterville-windsor",
+    "goetzville-clay",
+    "marcellus-pioneer",
+    "ellington-dodge",
+    "traverse-center",
+    "paradise-copperhead",
+    "walkerville-greenhouse",
+    "climax-42nd",
+    "south-boardman-inman",
+    "comins-lowry",
+    "barryton-truman",
+    "copemish-valencourt"
+  ],
+  "strategies": [
+    {
+      "id": "listings",
+      "outcome": "partial",
+      "summary": "Broad listing search and 24 individual listing pages reviewed, including mixed farm, woodland, off-grid and raw land. Existing same-day observations preserved.",
+      "sources": [
+        "https://www.landsearch.com/agricultural/michigan",
+        "https://www.landsearch.com/hobby-farm/michigan",
+        "https://www.landsearch.com/off-grid/michigan",
+        "https://www.landsearch.com/orchard/michigan",
+        "https://www.landsearch.com/properties/decatur-mi-49045/5516645",
+        "https://www.landsearch.com/properties/226-carlshend-rd-skandia-mi-49885/5717578",
+        "https://www.landsearch.com/properties/15367-airport-rd-ewen-mi-49925/5460314",
+        "https://www.landsearch.com/properties/15033-6-mile-rd-hersey-mi-49639/5674174",
+        "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506",
+        "https://www.landsearch.com/properties/3848-county-road-426-24th-rd-cornell-mi-49818/5267633",
+        "https://www.landsearch.com/properties/1717-e-hibbard-rd-owosso-mi-48867/5723111",
+        "https://www.landsearch.com/properties/493-ne-county-road-571-kalkaska-mi-49646/5597331",
+        "https://www.landsearch.com/properties/e4446-orchard-rd-ironwood-mi-49938/5405508",
+        "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234",
+        "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629",
+        "https://www.landsearch.com/properties/13847-belle-river-rd-berlin-township-mi-48002/5724268",
+        "https://www.landsearch.com/properties/6265-windsor-hwy-potterville-mi-48876/5717074",
+        "https://www.landsearch.com/properties/12593-e-clay-rd-goetzville-mi-49736/5247909",
+        "https://www.landsearch.com/properties/marcellus-mi-49067/5715975",
+        "https://www.landsearch.com/properties/1935-n-dodge-rd-ellington-township-mi-48729/5699426",
+        "https://www.landsearch.com/properties/center-rd-traverse-city-mi-49686/5711667",
+        "https://www.landsearch.com/properties/39424-w-copperhead-rd-paradise-mi-49768/5532802",
+        "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
+        "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396",
+        "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
+        "https://www.landsearch.com/properties/2082-lowry-ln-comins-mi-48619/5654976",
+        "https://www.landsearch.com/properties/531-truman-rd-barryton-mi-49305/5575898",
+        "https://www.landsearch.com/properties/23490-valencourt-rd-copemish-mi-49625/5562415"
+      ]
+    },
+    {
+      "id": "hydrography",
+      "outcome": "blocked",
+      "summary": "Listing water and location claims recorded; no actual parcel overlay, soil or field validation.",
+      "sources": [
+        "https://www.michigan.gov/dtmb/services/maps/statewide-hydrography-gis-program"
+      ]
+    },
+    {
+      "id": "off_market",
+      "outcome": "partial",
+      "summary": "Prior historical record retained under same-day reuse; no new off-market parcel investigation.",
+      "sources": [
+        "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120"
+      ]
+    },
+    {
+      "id": "assembly",
+      "outcome": "partial",
+      "summary": "Prior assembly leads retained; Marcellus listing describes two parcels, not independently verified as a new assembly.",
+      "sources": [
+        "https://www.landsearch.com/properties/marcellus-mi-49067/5715975"
+      ]
+    },
+    {
+      "id": "auctions",
+      "outcome": "partial",
+      "summary": "State direct-sale and auction portal reviewed; no individual auction parcel verified.",
+      "sources": [
+        "https://www.michigan.gov/dnr/managing-resources/real-estate/auctions-sales",
+        "https://www.dnr.state.mi.us/landsale"
+      ]
+    },
+    {
+      "id": "campuses",
+      "outcome": "partial",
+      "summary": "Greenhouse, nursery and farm listings added; campground secondary source checked but original status not confirmed, excluded.",
+      "sources": [
+        "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
+        "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396",
+        "https://campgroundinvestor.com/listings/peaceful-winds-campground-irons-mi/"
+      ]
+    }
+  ],
+  "limitations": "Partial listing research; all prior records retained unchanged, same-day observation reuse. Cached public listing pages may lag live MLS. No complete GIS, auction, assembly or off-market research; no independently verified availability or development approval."
+}

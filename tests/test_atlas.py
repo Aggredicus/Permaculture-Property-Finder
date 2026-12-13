@@ -1,4 +1,5 @@
 import copy, datetime as dt, unittest
+from unittest.mock import patch
 from tools import atlas as a
 class Validation(unittest.TestCase):
     def setUp(self):
@@ -56,4 +57,36 @@ class Validation(unittest.TestCase):
             self.assertIn('id="'+ident+'"',page)
         self.assertIn('class="browse-grid"',page)
         self.assertNotIn('Find land for a living future.',page)
+    def test_same_michigan_day_reuse(self):
+        t=dt.datetime(2026,12,13,23,50,tzinfo=dt.timezone.utc)
+        p=copy.deepcopy(self.d['properties'][0])
+        p['checked_at']='2026-12-13T05:01:00+00:00'
+        self.assertTrue(a.fresh_observation(p,t))
+        self.assertFalse(a.fresh_observation(p,dt.datetime(2026,12,14,5,0,tzinfo=dt.timezone.utc)))
+        p['verification_sources']=[]
+        self.assertFalse(a.fresh_observation(p,t))
+    def test_same_day_reuse_cannot_change_record(self):
+        instant=dt.datetime(2026,12,13,22,0,tzinfo=dt.timezone.utc)
+        prior=copy.deepcopy(self.d)
+        for p in prior['properties']:
+            p['checked_at']='2026-12-13T21:00:00+00:00'
+        r=copy.deepcopy(self.r)
+        r.update(started_at='2026-12-13T21:30:00+00:00',completed_at='2026-12-13T21:45:00+00:00',prior_database_hash=a.digest(prior),properties=copy.deepcopy(prior['properties']))
+        with patch.object(a,'now',return_value=instant):
+            a.validate(r,self.q,prior)
+            r['properties'][0]['price']=123
+            with self.assertRaises(ValueError): a.validate(r,self.q,prior)
+    def test_review_plan_stale_and_future(self):
+        instant=dt.datetime(2026,12,13,22,0,tzinfo=dt.timezone.utc)
+        p=copy.deepcopy(self.d['properties'][0])
+        p['checked_at']='2026-12-12T22:00:00+00:00'
+        self.assertEqual(a.review_plan({'properties':[p]},instant)['due'][0]['id'],p['id'])
+        p['checked_at']='2026-12-14T01:00:00+00:00'
+        self.assertFalse(a.fresh_observation(p,instant))
+    def test_review_plan_does_not_certify_partial_snapshot(self):
+        instant=dt.datetime(2026,12,13,23,0,tzinfo=dt.timezone.utc)
+        result=a.review_plan(self.d,instant)
+        self.assertEqual(result['reused'],len(self.d['properties']))
+        self.assertEqual(result['due'],[])
+        self.assertFalse(result['full_research_complete'])
 if __name__=='__main__': unittest.main()
