@@ -50,4 +50,10 @@ class Validation(unittest.TestCase):
         page=a.render(self.d)
         for ident in ('vision','feature','flow','evidence-filter','view-compact','export-results'):
             self.assertIn('id="'+ident+'"',page)
+    def test_compact_browser(self):
+        page=a.render(self.d)
+        for ident in ('advanced-filters','cards','map','workspace-panel','snapshot-status'):
+            self.assertIn('id="'+ident+'"',page)
+        self.assertIn('class="browse-grid"',page)
+        self.assertNotIn('Find land for a living future.',page)
 if __name__=='__main__': unittest.main()
