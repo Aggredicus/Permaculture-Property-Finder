@@ -1,12 +1,12 @@
 # Permaculture Property Finder
 
-**[Open the Two Waters atlas](index.html)** — download and open in a browser, or publish it using the custom GitHub Actions workflow.
+**[Open the Two Waters atlas](index.html)** — serve the repo using python -m http.server 8000, or publish it using the custom GitHub Actions workflow.
 
 An open, agent-driven land research project, starting with Michigan ecovillage candidates. Eight imported historical leads are not live verified. No strict two-river match or development approval is implied.
 
 ## Search and filtering
 
-Use All properties, strict dual rivers, starter village (20+ acres, up to $500k), large campus (80+ acres), West Michigan, land value ($5k/acre or less), advertised listings, historical leads and shortlist presets. Combine price range, acreage range, price per acre, county, region, status, waterway type, text and shortlist. Save named custom filters locally; load, delete, export and import JSON. The comparison table and map follow the current filters. Display filters never alter repository research criteria or inventory. Map is a Michigan schematic, not a survey.
+Use All properties, strict dual rivers, starter village (20+ acres, up to $500k), large campus (80+ acres), West Michigan, land value ($5k/acre or less), advertised listings, historical leads and shortlist presets. Combine price range, acreage range, price per acre, county, region, status, waterway type, text and shortlist. Save named custom filters locally; load, delete, export and import JSON. The comparison table and map follow the current filters. Display filters never alter repository research criteria or inventory. The interactive map uses Leaflet 1.9.4 with OpenStreetMap, USGS topographic and USGS aerial basemaps; no API key is required. Locality markers are approximate, not a survey.
 
 ## Agent research
 
@@ -16,7 +16,7 @@ Fork, edit queries/ecovillage.json, and ask an authorized research agent to read
 
 ### GitHub Pages deployment
 
-In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. The `Build and deploy atlas` workflow tests and regenerates the HTML, checks that the committed snapshot is reproducible, stages only `index.html`, and deploys from the default branch. It can also be run manually from Actions after merging. Pull requests and other branches build without deployment credentials. Restrict the `github-pages` environment to the default branch. Forks can enable Pages independently; no external API key is needed for publication. Research freshness remains a separate required pre-merge check; an unverified seed remains visibly unverified.
+In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. The `Build and deploy atlas` workflow tests and regenerates the HTML, checks that the committed snapshot is reproducible, stages only `index.html` and `assets/atlas.js`, and deploys from the default branch. It can also be run manually from Actions after merging. Pull requests and other branches build without deployment credentials. Restrict the `github-pages` environment to the default branch. Forks can enable Pages independently; no external API key is needed for publication. Research freshness remains a separate required pre-merge check; an unverified seed remains visibly unverified.
 
 
 The validation workflow runs on pull requests and merge groups. Bootstrap is explicitly separate from evidence freshness: an imported seed is not verified. After the first merge configure main branch rules to require maintainer review and the property-freshness check; the gate deliberately fails for stale or missing evidence. A passing ordinary PR check can age; enable merge queue where supported or rerun immediately before merging.
@@ -25,4 +25,16 @@ The optional scheduled research-request workflow opens or updates an issue for a
 
 ## Development
 
-Python 3.10+ standard library. Run python -m unittest discover -s tests and python tools/atlas.py build. Do not edit generated index.html directly; edit templates/atlas.html. Geographic narrative and schematic are currently Michigan-specific.
+Python 3.10+ standard library. Run python -m unittest discover -s tests and python tools/atlas.py build. Do not edit generated index.html directly; edit templates/atlas.html. Geographic narrative and seed locality references are Michigan-specific. Use sourced latitude/longitude for new locations; missing coordinates are left unmapped.
+
+## Public map and security
+
+Map tiles and the pinned Leaflet CDN assets load on explicit user request. Browser cache is honored; no bulk downloads or geocoding. Keep OSM attribution visible and follow https://operations.osmfoundation.org/policies/tiles/; for high traffic use a suitable hosted or self-hosted tile service. USGS services are best effort, not guaranteed. Leaflet is BSD-2-Clause (https://github.com/Leaflet/Leaflet/blob/v1.9.4/LICENSE). Locality references: US Census TIGERweb incorporated places https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_incplace_mi.html and CDPs https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_cdp_mi.html; Ewen weather station locality https://iem.weather.im/sites/networks.php?network=MI_DCP&station=CRYM4 . These are not parcel points; Twin Lake is a mailing locality, not the property county centroid. CSP restricts executable scripts and external requests; Leaflet assets use SRI; no credentials, tracking or private records are deployed. For local testing serve the files together; the public version is no longer a single-file offline HTML.
+
+### Current Michigan research target
+
+Below $1 million, at least one flowing watercourse, with permaculture potential. Two rivers are a bonus. The December 13 partial research snapshot rechecks eight earlier leads and adds six. Full GIS validation and all-strategy freshness remain outstanding; the gate deliberately rejects this partial snapshot. Select the flowing-water preset for advertised active candidates below the limit. Verify creek permanence, buildable acreage, soils and zoning separately.
+
+### Landscape discovery
+
+28 records, including 14 new diverse candidates. Select a vision tile or combine vision, infrastructure, water evidence, evidence level, budget and location. Cards or compact review, filter chips, saved custom searches, CSV export of filtered results. Flowing-water preset excludes seasonal and pond-only/undocumented alternatives. Tags describe advertised features or potential uses, not certified suitability. Research remains partial.

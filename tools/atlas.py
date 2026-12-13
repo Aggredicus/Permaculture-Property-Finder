@@ -42,6 +42,10 @@ def validate(r,q,prior=None):
         require(p['status'] in ('active','pending','history','unknown','sold','withdrawn') and p['type'] in ('strict','rivercreek','creeks','fallback'),'Invalid status/type')
         require(type(p['acres']) in (int,float) and math.isfinite(p['acres']) and p['acres']>0,'Invalid acres')
         require(p['price'] is None or type(p['price']) in (int,float) and math.isfinite(p['price']) and p['price']>=0,'Invalid price')
+        if any(k in p for k in ('lat','lon','location_precision','location_source')):
+            require(type(p.get('lat')) in (int,float) and math.isfinite(p['lat']) and abs(p['lat'])<=85 and type(p.get('lon')) in (int,float) and math.isfinite(p['lon']) and abs(p['lon'])<=180,'Invalid geographic coordinate')
+            require(p.get('location_precision') in ('parcel','locality'),'Location precision required')
+            url(p.get('location_source'))
         for k in ('x','y'):
             if k in p: require(type(p[k]) in (int,float) and math.isfinite(p[k]),'Invalid coordinate')
         url(p['url'])
@@ -49,20 +53,31 @@ def validate(r,q,prior=None):
         require(p['check_outcome']=='checked' and start<=stamp(p['checked_at'])<=end,'Property not checked in run')
         require(isinstance(p['verification_sources'],list) and p['verification_sources'],'No evidence')
         for s in p['verification_sources']: url(s['url']); require(s['finding'].strip(),'Empty finding')
+        validate_tags(p)
         ids.append(p['id']); urls.append(p['url'])
     require(len(ids)==len(set(ids)) and len(urls)==len(set(urls)),'Duplicate property')
     if prior is not None:
         require(r['prior_database_hash']==digest(prior),'Prior database changed')
         require({p['id'] for p in prior['properties']}<=set(ids),'Known property omitted')
 def materialize(r): return dict(schema_version=1,query_hash=r['query_hash'],run=r,properties=r['properties'])
+SITE_TYPES=set('farm orchard livestock nursery homestead energy woodland habitat restoration raw'.split())
+FEATURES=set('house barn fields fruit pasture well septic solar greenhouse retail pond irrigation'.split())
+FLOW_CLASSES=set('river perennial-claim creek-unknown seasonal pond-only undocumented'.split())
+def validate_tags(p):
+    for k,allowed in [('site_types',SITE_TYPES),('features',FEATURES)]:
+        if k in p:
+            v=p[k]; require(isinstance(v,list) and all(isinstance(x,str) and x in allowed for x in v) and len(v)==len(set(v)),'Invalid '+k)
+    if 'flow_class' in p: require(p['flow_class'] in FLOW_CLASSES,'Invalid flow class')
+    if 'evidence_level' in p: require(p['evidence_level'] in ('listing','gis','survey','unknown'),'Invalid evidence level')
 def render(d):
     rows=[]
     for p in d['properties']:
+        validate_tags(p)
         url(p['url'])
         if p.get('extra'): url(p['extra'])
-        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y')})
+        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y','lat','lon','location_precision','location_source','site_types','features','flow_class','evidence_level')})
     payload=json.dumps(rows,ensure_ascii=True,separators=(',',':'),allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
-    label='Imported research snapshot — refresh required' if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
+    label=('Partial listing research · '+d['partial_research']['observed_at'][:10]+' · full verification outstanding' if d.get('partial_research') else 'Imported research snapshot — refresh required') if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
     return (ROOT/'templates/atlas.html').read_text(encoding='utf-8').replace('__PROPERTY_DATA__',payload).replace('__SNAPSHOT_LABEL__',html.escape(label))
 def build(): (ROOT/'index.html').write_text(render(database()),encoding='utf-8')
 def ingest(path):

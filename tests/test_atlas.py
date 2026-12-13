@@ -25,4 +25,29 @@ class Validation(unittest.TestCase):
     def test_html_injection(self):
         self.d['properties'][0]['name']='</script><img src=x onerror=alert(1)>'
         self.assertNotIn('</script><img',a.render(self.d))
+    def test_geo_requires_source(self):
+        self.r['properties'][0].update(lat=43,lon=-85,location_precision='parcel')
+        with self.assertRaises(ValueError): a.validate(self.r,self.q,self.d)
+    def test_geo_invalid(self):
+        self.r['properties'][0].update(lat=91,lon=-85,location_precision='parcel',location_source='https://example.com')
+        with self.assertRaises(ValueError): a.validate(self.r,self.q,self.d)
+    def test_public_csp(self):
+        page=a.render(self.d)
+        self.assertIn("Content-Security-Policy",page)
+        self.assertIn("assets/atlas.js",page)
+        self.assertNotIn("<script>",page)
+        self.assertNotIn("unsafe-eval",page)
+    def test_safe_json_script(self):
+        self.d['properties'][0]['name']='</script><script>alert(1)</script>'
+        self.assertNotIn('</script><script>alert(1)',a.render(self.d))
+    def test_invalid_tag(self):
+        self.r['properties'][0]['site_types']=['<img>']
+        with self.assertRaises(ValueError): a.validate(self.r,self.q,self.d)
+    def test_invalid_flow(self):
+        self.r['properties'][0]['flow_class']='guaranteed'
+        with self.assertRaises(ValueError): a.validate(self.r,self.q,self.d)
+    def test_facets_present(self):
+        page=a.render(self.d)
+        for ident in ('vision','feature','flow','evidence-filter','view-compact','export-results'):
+            self.assertIn('id="'+ident+'"',page)
 if __name__=='__main__': unittest.main()
