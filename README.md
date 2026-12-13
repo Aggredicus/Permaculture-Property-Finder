@@ -38,3 +38,7 @@ Below $1 million, at least one flowing watercourse, with permaculture potential.
 ### Landscape discovery
 
 28 records, including 14 new diverse candidates. Select a vision tile or combine vision, infrastructure, water evidence, evidence level, budget and location. Cards or compact review, filter chips, saved custom searches, CSV export of filtered results. Flowing-water preset excludes seasonal and pond-only/undocumented alternatives. Tags describe advertised features or potential uses, not certified suitability. Research remains partial.
+
+## Runtime maintenance
+
+JavaScript syntax checks resolve the latest stable Node.js release on every run (`current`, `check-latest: true`), rejecting prereleases. Actions themselves use their verified released commit SHAs; weekly Dependabot PRs propose upgrades for review. The browser atlas does not require Node in production. Follow the [profile runtime maintenance policy](https://github.com/Aggredicus/Aggredicus/blob/main/RUNTIME_MAINTENANCE.md) once adopted, without overriding local research freshness or security rules.
