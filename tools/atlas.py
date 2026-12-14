@@ -37,7 +37,7 @@ def review_plan(d, instant=None):
             if complete: validate(r,q)
         except (ValueError,KeyError,TypeError,OSError,AttributeError):
             complete=False
-    return dict(research_day=str(research_day(instant)),timezone='America/Detroit',total=len(d['properties']),reused=len(d['properties'])-len(due),due=due,zoning_followup=[dict(id=p['id'],source=p.get('zoning_source',p['url']),authority=p.get('zoning_authority_url',''),reason='Official parcel and permitted-use determination outstanding') for p in d['properties'] if p.get('zoning_evidence')!='official-parcel' or any(p.get(k+'_compatible') is None for k in COMPATIBILITY)],full_research_complete=complete)
+    return dict(research_day=str(research_day(instant)),timezone='America/Detroit',total=len(d['properties']),reused=len(d['properties'])-len(due),due=due,zoning_followup=[dict(id=p['id'],source=p.get('zoning_source',p['url']),authority=p.get('zoning_authority_url',''),reason='Official parcel and permitted-use determination outstanding') for p in d['properties'] if p.get('zoning_evidence')!='official-parcel' or any(p.get(k+'_compatible') is None for k in COMPATIBILITY)],parcel_followup=[dict(id=p['id'],parcel_ids=p.get('parcel_ids',''),stage=p.get('parcel_stage','not-started'),lookup=p.get('parcel_lookup_url',''),priority=any(p.get(k+'_lead') for k in COMPATIBILITY)) for p in sorted(d['properties'],key=lambda p:not any(p.get(k+'_lead') for k in COMPATIBILITY)) if p.get('parcel_stage')!='district-confirmed'],full_research_complete=complete)
 
 def stamp(v):
     t=dt.datetime.fromisoformat(v.replace('Z','+00:00'))
@@ -88,6 +88,8 @@ def validate(r,q,prior=None):
             require(old is not None and listing_part(old)==listing_part(p),'Same-day reuse must preserve prior listing observation unchanged')
             if any(old.get(k)!=p.get(k) for k in LEGAL_FIELDS):
                 require(start<=stamp(p['zoning_checked_at'])<=end,'Changed zoning requires a new zoning observation in run')
+            if any(old.get(k)!=p.get(k) for k in PARCEL_FIELDS):
+                require(start<=stamp(p['parcel_reviewed_at'])<=end,'Changed parcel research requires new observation in run')
         require(isinstance(p['verification_sources'],list) and p['verification_sources'],'No evidence')
         for s in p['verification_sources']: url(s['url']); require(s['finding'].strip(),'Empty finding')
         validate_tags(p)
@@ -102,9 +104,27 @@ SITE_TYPES=set('farm orchard livestock nursery homestead energy woodland habitat
 FEATURES=set('house barn fields fruit pasture well septic solar greenhouse retail pond irrigation'.split())
 FLOW_CLASSES=set('river perennial-claim creek-unknown seasonal pond-only undocumented'.split())
 LEGAL_FIELDS=set('zoning_type zoning_text zoning_evidence zoning_source zoning_checked_at zoning_jurisdiction zoning_authority_url zoning_secondary_url zoning_note ecovillage_compatible tiny_home_compatible multi_dwelling_compatible ecovillage_lead tiny_home_lead multi_dwelling_lead'.split())
+PARCEL_FIELDS=set('parcel_ids parcel_stage parcel_id_source parcel_lookup_url parcel_rule_url parcel_reviewed_at parcel_findings'.split())
 ZONING_TYPES=set('agricultural agricultural-residential residential rural-residential multifamily commercial mixed-use industrial recreational conservation unzoned-reported district-code other unknown'.split())
 COMPATIBILITY=('ecovillage','tiny_home','multi_dwelling')
+def validate_parcel(p):
+    if not any(k in p for k in PARCEL_FIELDS): return
+    require(PARCEL_FIELDS<=p.keys(),'Incomplete parcel research')
+    for k in PARCEL_FIELDS:
+        require(isinstance(p[k],str) and len(p[k])<=3000,'Invalid '+k)
+    require(p['parcel_stage'] in ('not-started','legal-description','id-reported','jurisdiction-confirmed','official-parcel-match','district-confirmed'),'Invalid parcel stage')
+    url(p['parcel_lookup_url'])
+    for k in ('parcel_id_source','parcel_rule_url'):
+        if p[k]: url(p[k])
+    if p['parcel_stage']!='not-started':
+        stamp(p['parcel_reviewed_at'])
+        require(p['parcel_id_source'] and p['parcel_findings'].strip(),'Parcel research needs evidence')
+    if p['parcel_stage'] in ('id-reported','jurisdiction-confirmed','official-parcel-match','district-confirmed'):
+        require(p['parcel_ids'].strip(),'Parcel identifier required')
+    if p['parcel_stage']=='district-confirmed':
+        require(p['parcel_rule_url'] and p['zoning_evidence']=='official-parcel','District requires official evidence')
 def validate_legal(p, required=False):
+    validate_parcel(p)
     if not required and not any(k in p for k in LEGAL_FIELDS): return
     require(LEGAL_FIELDS<=p.keys(),'Incomplete zoning record')
     require(p['zoning_type'] in ZONING_TYPES,'Invalid zoning type')
@@ -120,9 +140,9 @@ def validate_legal(p, required=False):
         require(v is None or type(v) is bool,'Compatibility must be Boolean or null')
         require(type(p[k+'_lead']) is bool,'Lead must be Boolean')
         if v is not None:
-            require(p['zoning_evidence']=='official-parcel' and p['zoning_jurisdiction'].strip() and p['zoning_type']!='unknown' and p['zoning_secondary_url'],'Determination requires official parcel and use-rule evidence')
+            require(p['zoning_evidence']=='official-parcel' and p['zoning_jurisdiction'].strip() and p['zoning_type']!='unknown' and p['zoning_secondary_url'] and p.get('parcel_stage')=='district-confirmed','Determination requires official parcel and use-rule evidence')
 def listing_part(p):
-    return {k:v for k,v in p.items() if k not in LEGAL_FIELDS}
+    return {k:v for k,v in p.items() if k not in LEGAL_FIELDS and k not in PARCEL_FIELDS}
 def validate_tags(p):
     for k,allowed in [('site_types',SITE_TYPES),('features',FEATURES)]:
         if k in p:
@@ -136,7 +156,7 @@ def render(d):
         validate_legal(p)
         url(p['url'])
         if p.get('extra'): url(p['extra'])
-        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y','lat','lon','location_precision','location_source','site_types','features','flow_class','evidence_level') or k in LEGAL_FIELDS})
+        rows.append({k:html.escape(v,quote=True) if isinstance(v,str) else v for k,v in p.items() if k in FIELDS or k in ('extra','checked_at','x','y','lat','lon','location_precision','location_source','site_types','features','flow_class','evidence_level') or k in LEGAL_FIELDS or k in PARCEL_FIELDS})
     payload=json.dumps(rows,ensure_ascii=True,separators=(',',':'),allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     label=('Partial listing research · '+d['partial_research']['observed_at'][:10]+' · full verification outstanding' if d.get('partial_research') else 'Imported research snapshot — refresh required') if not d['run'] else 'Evidence run completed · '+d['run']['completed_at']
     return (ROOT/'templates/atlas.html').read_text(encoding='utf-8').replace('__PROPERTY_DATA__',payload).replace('__SNAPSHOT_LABEL__',html.escape(label))

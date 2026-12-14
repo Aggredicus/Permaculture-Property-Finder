@@ -112,4 +112,15 @@ class Validation(unittest.TestCase):
         page=a.render(self.d)
         for ident in ('zoning-type','zoning-query','eco-compat','tiny-compat','multi-compat'):
             self.assertIn('id="'+ident+'"',page)
+    def test_parcel_screen(self):
+        for p in self.d['properties']: a.validate_parcel(p)
+        p=copy.deepcopy(next(p for p in self.d['properties'] if p['id']=='luther-dover-retreat'))
+        self.assertEqual(p['parcel_stage'],'jurisdiction-confirmed')
+        self.assertIsNone(p['multi_dwelling_compatible'])
+        p['parcel_ids']=''
+        with self.assertRaises(ValueError): a.validate_parcel(p)
+    def test_parcel_queue(self):
+        plan=a.review_plan(self.d)
+        self.assertEqual(len(plan['parcel_followup']),len(self.d['properties']))
+        self.assertTrue(plan['parcel_followup'][0]['priority'])
 if __name__=='__main__': unittest.main()

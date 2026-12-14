@@ -1,6 +1,8 @@
 # Permaculture Property Finder
 
-**[Open the Property Finder](index.html)** — serve the repo using python -m http.server 8000, or publish it using the custom GitHub Actions workflow.
+**[Launch the live Permaculture Property Finder](https://aggredicus.github.io/Permaculture-Property-Finder/)** — explore the interactive map, property filters and downloadable PDF briefs.
+
+For local development, run `python -m http.server 8000` from the repository root.
 
 An open, agent-driven land research tool for permaculture, regenerative farms, homesteads, ecological restoration and intentional communities. The current inventory is Michigan-focused and listing evidence is not independently verified.
 
@@ -68,3 +70,7 @@ December 13 broader search adds 24 listing-backed candidates (23 advertised acti
 ## Zoning and housing compatibility
 
 Filter by normalized zoning category, raw zoning text/code, and ecovillage, tiny-home and multi-dwelling compatibility; sort by category or each compatibility status. Each compatibility value is Boolean true/false or null (unknown); research-lead flags are separate, and a listing claim does not constitute a local legal determination. The card, expanded sources, CSV and PDF briefs show legal screening. December 13 zoning screen reviewed listing text for all 52 prior properties, and added 8 candidates. Official parcel zoning and legal permissions remain unverified. Use the local authority/parcel links to obtain written determinations. The separate zoning research strategy and review-plan follow-up list preserve outstanding work. State PUD framework: https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-125-3503; construction permits: https://www.michigan.gov/lara/bureau-list/bcc/sections/permit-section/permits/building-permit-information; campgrounds: https://www.michigan.gov/egle/about/organization/drinking-water-and-environmental-health/campgrounds/starting-a-campground. Campground licenses do not establish permanent housing eligibility.
+
+## Parcel zoning research phase 1
+
+Parcel progress filter, searchable parcel identifiers, county lookup and current-rule links, separate review timestamps and prioritized follow-up queue. Twelve priority leads screened; ten have reported identifiers (Perry has two), two have descriptions or incomplete identifiers. Dover jurisdiction unzoned status is confirmed by the county assessor directory; exact legal extent and housing rights remain unverified. Fennville current map reviewed, but older rezoning paperwork concerns a different parcel. No official parcel geometry matched or residential permission established. The other 48 records remain queued. All prior listing observations are unchanged.
