@@ -43,7 +43,7 @@ function renderPage(p,page,total){
  }
  line(36,119,540);text(36,105,'SOURCE LINKS',8,true,colors.green);
  addLink(36,87,'Property listing',p.url);addLink(177,87,'Google Maps',p.mapUrl);addLink(316,87,'Second source',p.extra);addLink(455,87,'Location evidence',p.locationSource);
- addLink(36,70,'Open property in atlas',p.atlasUrl);addLink(225,70,'Zoning source',p.zoning_source);addLink(390,70,'Authority lookup',p.zoning_authority_url);
+ addLink(36,70,'Open property in atlas',p.atlasUrl);addLink(225,70,'Zoning source',p.zoning_source);addLink(390,70,'Parcel lookup',p.parcel_lookup_url||p.zoning_authority_url);
  if(clipped)text(36,54,'Some long fields abbreviated; see the complete atlas record.',8,false,colors.muted);
  text(36,40,'Housing leads are not approvals; confirm the parcel, ordinance and occupancy rights.',8,false,colors.muted);
  text(36,26,'Verify availability, water flow, buildable upland, soils, access, utilities and permissions.',8,false,colors.muted);

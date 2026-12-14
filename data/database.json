@@ -53,7 +53,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "10-208-002-00",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.homes.com/property/tbd-victoria-rd-ewen-mi/k10k8g9nt3kc9/",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Listing parcel ID recovered. Determine governing municipality and actual zoning; verify legal access and residential rules."
     },
     {
       "id": "evart",
@@ -108,7 +115,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "morley",
@@ -162,7 +176,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "mountmorris",
@@ -215,7 +236,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "twinlake",
@@ -273,7 +301,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "eaton",
@@ -325,7 +360,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "scottville",
@@ -378,7 +420,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "covington",
@@ -429,7 +478,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "grand-junction",
@@ -488,7 +544,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "saranac",
@@ -540,7 +603,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "sand-creek",
@@ -591,7 +661,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "coleman",
@@ -644,7 +721,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "republic",
@@ -696,7 +780,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "delton",
@@ -754,7 +845,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "laingsburg",
@@ -815,7 +913,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "jonesville",
@@ -871,7 +976,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "harrison",
@@ -928,7 +1040,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "marshall",
@@ -986,7 +1105,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "pinckney",
@@ -1043,7 +1169,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "hart",
@@ -1102,7 +1235,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "allen",
@@ -1158,7 +1298,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "05-011-400-014-11-6-4",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.byowner.com/homes/allen/6051-w-chicago-road-mi-49227-26058743",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Companion MLS 26058743 reports parcel ID; match all parcels in the combined offering. Listing residential label conflicts with earlier unzoned lead; no official district assigned."
     },
     {
       "id": "hillman",
@@ -1217,7 +1364,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "grant",
@@ -1276,7 +1430,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "heart-pond",
@@ -1332,7 +1493,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "clio",
@@ -1386,7 +1554,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "kalamazoo",
@@ -1442,7 +1617,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "ypsilanti",
@@ -1496,7 +1678,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "burlington",
@@ -1551,7 +1740,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "decatur-cr352",
@@ -1608,7 +1804,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "skandia-carlshend",
@@ -1667,7 +1870,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "ewen-airport",
@@ -1724,7 +1934,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "hersey-six-mile",
@@ -1782,7 +1999,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "adrian-wolf-creek",
@@ -1840,7 +2064,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "cornell-county426",
@@ -1900,7 +2131,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "owosso-hibbard",
@@ -1958,7 +2196,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "kalkaska-cr571",
@@ -2017,7 +2262,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "ironwood-orchard",
@@ -2075,7 +2327,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "henderson-fowler",
@@ -2135,7 +2394,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "ewen-hall",
@@ -2193,7 +2459,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "berlin-belle-river",
@@ -2253,7 +2526,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "potterville-windsor",
@@ -2311,7 +2591,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "goetzville-clay",
@@ -2368,7 +2655,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "marcellus-pioneer",
@@ -2424,7 +2718,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "ellington-dodge",
@@ -2479,7 +2780,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": true,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "008025000010010",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.homes.com/property/1935-n-dodge-rd-ellington-township-mi/24shm6cldx1d5/",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "https://www.ellingtontownship.org/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Official township site confirms active zoning proceedings and ordinance updates. Obtain parcel's current district and lawful permanent occupancy of advertised tiny house."
     },
     {
       "id": "traverse-center",
@@ -2534,7 +2842,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "paradise-copperhead",
@@ -2592,7 +2907,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "walkerville-greenhouse",
@@ -2649,7 +2971,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "climax-42nd",
@@ -2709,7 +3038,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "south-boardman-inman",
@@ -2769,7 +3105,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": true,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "",
+      "parcel_stage": "legal-description",
+      "parcel_id_source": "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
+      "parcel_lookup_url": "https://bsaonline.com/Home/MunicipalityHome?uid=2004",
+      "parcel_rule_url": "https://www.kalkaskacounty.net/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Listing gives Parcel C, section 2 T25N R8W Springfield Township; tax parcel number not established. Retrieve official record and county zoning, confirm whether existing small home and proposed additional units are authorized."
     },
     {
       "id": "comins-lowry",
@@ -2825,7 +3168,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "barryton-truman",
@@ -2881,7 +3231,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "copemish-valencourt",
@@ -2935,7 +3292,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": false
+      "multi_dwelling_lead": false,
+      "parcel_ids": "",
+      "parcel_stage": "not-started",
+      "parcel_id_source": "",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "",
+      "parcel_reviewed_at": "",
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
     },
     {
       "id": "luther-dover-retreat",
@@ -2984,18 +3348,25 @@
       "zoning_type": "unzoned-reported",
       "zoning_text": "Any / no zoning (listing)",
       "zoning_evidence": "listing",
-      "zoning_source": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "Dover Township (listing; parcel 01-027-010-02)",
+      "zoning_source": "https://lakecountymi.gov/assessors/",
+      "zoning_checked_at": "2026-12-14T03:08:01+00:00",
+      "zoning_jurisdiction": "Dover Township, Lake County",
       "zoning_authority_url": "https://lakecountymi.gov/assessors/",
       "zoning_secondary_url": "https://energyzoning.org/data?order=Zoning+Jurisdiction&page=5&sort=desc",
-      "zoning_note": "Existing container residence, yurt and glamping sites reported. Directory also reports Dover as unzoned. Confirm permanent residential units, land division, sanitation and campground status; lodging is not residential approval.",
+      "zoning_note": "County assessor directory confirms Dover Township is unzoned; listing legal description matches township. Parcel extent and permanent dwelling permissions remain unverified.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": true,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "01-027-010-02",
+      "parcel_stage": "jurisdiction-confirmed",
+      "parcel_id_source": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
+      "parcel_lookup_url": "https://lakecountymi.gov/equalization/",
+      "parcel_rule_url": "https://lakecountymi.gov/assessors/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "County assessor directory expressly identifies Dover T20N R11W as not zoned, matching the listing's legal description and township prefix. Listing advertises 168 acres but legal description states 157.97 acres. Obtain official parcel extent, all conveyed IDs, and building/health/land division rules before relying on acreage or dwelling eligibility."
     },
     {
       "id": "mancelona-doerr",
@@ -3038,7 +3409,7 @@
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
       "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "Mancelona Township (confirm parcel outside village)",
+      "zoning_jurisdiction": "Mancelona Township (listing; confirm boundary)",
       "zoning_authority_url": "https://www.mancelonatownship.com/ordinances",
       "zoning_secondary_url": "https://www.networksnorthwest.org/userfiles/filemanager/flnfl1nlzy16f7dkkzbg/#page=9",
       "zoning_note": "Regional planning guide lists Mancelona Township as unzoned; confirm the parcel lies outside village limits, land division, easement and dwelling standards. No permanent units approved.",
@@ -3047,7 +3418,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": true,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "05-11-104-004-01",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
+      "parcel_lookup_url": "https://bsaonline.com/Home/WelcomePage?uid=1941",
+      "parcel_rule_url": "https://www.mancelonatownship.com/ordinances",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Listing reports NZ and legal description in T29N R6W. Township ordinance page located; village has its own zoning. Confirm official parcel geometry outside village and current township regulations."
     },
     {
       "id": "perry-washington",
@@ -3091,7 +3469,7 @@
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
       "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "City of Perry (listing; two parcel IDs)",
+      "zoning_jurisdiction": "City of Perry (listing)",
       "zoning_authority_url": "https://codelibrary.amlegal.com/codes/perry/latest/perry_mi/0-0-0-3968",
       "zoning_secondary_url": "https://perry.mi.us/wp-content/uploads/2024/08/2024-08-22-Perry-Zoning-Ordinance_secured.pdf",
       "zoning_note": "Listing explicitly conditions sale/development on rezoning and lot-line adjustment. Confirm current map, both parcels and approved housing density. Smaller overlapping offerings not duplicated.",
@@ -3100,7 +3478,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "024-60-027-000; 024-60-035-000",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
+      "parcel_lookup_url": "https://shiawassee.net/GIS/",
+      "parcel_rule_url": "https://perry.mi.us/departments/zoning-administration/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Two advertised IDs. City provides zoning map and ordinance; listing expressly requires rezoning and lot-line adjustment. Obtain district and geometry for BOTH parcels and approved combination before estimating units."
     },
     {
       "id": "fennville-third",
@@ -3137,21 +3522,28 @@
       "lon": -86.0983,
       "location_precision": "locality",
       "location_source": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
-      "zoning_type": "multifamily",
+      "zoning_type": "unknown",
       "zoning_text": "Multiple (listing); multifamily development marketed",
-      "zoning_evidence": "listing",
+      "zoning_evidence": "conflict",
       "zoning_source": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "City of Fennville (listing; parcel 5203204801)",
+      "zoning_checked_at": "2026-12-14T03:08:01+00:00",
+      "zoning_jurisdiction": "City of Fennville (listing)",
       "zoning_authority_url": "https://www.fennville.gov/planningandzoning",
       "zoning_secondary_url": "https://ecode360.com/45578657",
-      "zoning_note": "City RM ordinance provides for multifamily uses and residential PUDs/site condominiums by special use. Confirm parcel is RM, density, infrastructure and garden/agriculture uses; advertised unit count not verified.",
+      "zoning_note": "Marketed for multifamily development; exact current district not established. Older rezoning refers to a different parcel ID. See parcel findings and adopted zoning map.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "5203204801",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
+      "parcel_lookup_url": "https://www.allegancounty.org/departments/equalization-department/property-records",
+      "parcel_rule_url": "https://ecode360.com/attachment/315586/FE6693-450a%20Zoning%20Map.pdf",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Reviewed adopted 2024 zoning map; area near Third/Glenview contains RM and Enterprise districts. 2020 rezoning packet concerns 0352-032-048-00 (0.85 ac), NOT listed 5203204801 (10.76 ac). Do not transfer old zoning to this tract. Match exact county geometry to current map; advertised multifamily/unit count unverified."
     },
     {
       "id": "roscommon-silsby",
@@ -3198,7 +3590,7 @@
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/10590-silsby-rd-roscommon-mi-48653/5636244",
       "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "",
+      "zoning_jurisdiction": "Au Sable Township (broker report; verify)",
       "zoning_authority_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "zoning_secondary_url": "",
       "zoning_note": "Listing reports multi-family/rural; exact township, district, actual permitted dwellings and legal description acreage require verification. Village ordinance cannot be assumed to apply.",
@@ -3207,7 +3599,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "",
+      "parcel_stage": "legal-description",
+      "parcel_id_source": "https://www.trulia.com/home/10590-silsby-dr-roscommon-mi-48653-331364551",
+      "parcel_lookup_url": "https://www.roscommoncounty.net/316/Online-Services",
+      "parcel_rule_url": "https://ausabletownshipmi.com/category/plan-zone/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Listing reports abbreviated IDs 0010020020080, & 0010, & 0060; do not expand shorthand without official records. Broker identifies Au Sable Township; township maintains zoning proceedings. Match all three advertised dwellings to parcel IDs and lawful occupancy."
     },
     {
       "id": "frederic-old27",
@@ -3254,7 +3653,7 @@
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
       "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "Frederic Township (jurisdiction lead; parcel 030-011-016-016-00)",
+      "zoning_jurisdiction": "Frederic Township (jurisdiction lead)",
       "zoning_authority_url": "https://frederictownship.org/township-ordinances/",
       "zoning_secondary_url": "https://www.michigan.gov/egle/about/organization/drinking-water-and-environmental-health/campgrounds/starting-a-campground",
       "zoning_note": "Listing reports 64 licensed campsites, apartment/home and cabin. Township ordinance amended in 2026; verify current district, license transfer, conversion and permanent residence separately.",
@@ -3263,7 +3662,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "030-011-016-016-00",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "https://frederictownship.org/township-ordinances/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Commercial designation and campground license reported. Confirm district and actual license, residential occupancy and conversion rights; campground spaces are not permanent homes."
     },
     {
       "id": "wellston-caberfae",
@@ -3310,7 +3716,7 @@
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
       "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "",
+      "zoning_jurisdiction": "Norman Township (jurisdiction lead; not verified)",
       "zoning_authority_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "zoning_secondary_url": "https://www.michigan.gov/egle/about/organization/drinking-water-and-environmental-health/campgrounds/starting-a-campground",
       "zoning_note": "Five cabins, lodge and motel units reported; licensed for 25 campsites per listing. Verify license and authority, legal permanent occupancy, wastewater capacity and change of use.",
@@ -3319,7 +3725,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "10-108-425-05",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "https://manisteecountymi.gov/513/Permits",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Commercial listing with lodge/cabins; county permits page includes Norman Township ordinance. Verify parcel jurisdiction and district, lawful permanent dwellings versus lodging and wastewater capacity."
     },
     {
       "id": "kingston-hidden-hollows",
@@ -3370,7 +3783,7 @@
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/7692-rossman-rd-kingston-township-mi-48741/5633028",
       "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "Kingston Township (listing; parcel 015036000060001)",
+      "zoning_jurisdiction": "Kingston Township (listing)",
       "zoning_authority_url": "https://www.tuscolacounty.org/planning/",
       "zoning_secondary_url": "",
       "zoning_note": "Listing states two homes sold as one property, AG/Res and special uses for lodging. Confirm existing approvals, transferability and permanent occupancy of both units. Do not count linked 7686 listing separately.",
@@ -3379,7 +3792,14 @@
       "multi_dwelling_compatible": null,
       "ecovillage_lead": true,
       "tiny_home_lead": false,
-      "multi_dwelling_lead": true
+      "multi_dwelling_lead": true,
+      "parcel_ids": "015036000060001",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/7692-rossman-rd-kingston-township-mi-48741/5633028",
+      "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "parcel_rule_url": "https://www.tuscolacounty.org/planning/",
+      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
+      "parcel_findings": "Listing refers to companion 7686 Rossman listing for legal description. Establish all conveyance parcels and whether both homes are approved permanent dwellings; special lodging uses not transferable by assumption."
     }
   ],
   "partial_research": {
@@ -3491,11 +3911,16 @@
         ]
       }
     ],
-    "limitations": "No parcel-level official written determination or legal approval obtained. Boolean null means unknown; lead true is a research signal, not compatibility. Listing evidence may be cached. Existing listing observations and timestamps retained. Full research strategy and parcel GIS work remain outstanding.",
+    "limitations": "Partial listing and zoning research; parcel geometry and lawful housing compatibility remain unresolved.",
     "zoning_screen": {
       "prior": 52,
       "new": 8,
       "report": "data/research/2026-12-13-zoning-screen.json"
+    },
+    "parcel_screen": {
+      "observed_at": "2026-12-14T03:08:01+00:00",
+      "report": "data/research/2026-12-13-parcel-zoning-phase1.json",
+      "reviewed": 12
     }
   }
 }

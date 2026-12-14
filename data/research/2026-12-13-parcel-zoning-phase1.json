@@ -1,0 +1,125 @@
+{
+  "observed_at": "2026-12-14T03:08:01+00:00",
+  "scope": "Initial priority parcel research; listing-sourced identifiers, jurisdiction resources, and map comparison. No official parcel polygon or written use determination retrieved.",
+  "records": [
+    {
+      "id": "luther-dover-retreat",
+      "ids": "01-027-010-02",
+      "source": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
+      "portal": "https://lakecountymi.gov/equalization/",
+      "rule": "https://lakecountymi.gov/assessors/",
+      "stage": "jurisdiction-confirmed",
+      "note": "County assessor directory expressly identifies Dover T20N R11W as not zoned, matching the listing's legal description and township prefix. Listing advertises 168 acres but legal description states 157.97 acres. Obtain official parcel extent, all conveyed IDs, and building/health/land division rules before relying on acreage or dwelling eligibility.",
+      "jur": "Dover Township, Lake County"
+    },
+    {
+      "id": "mancelona-doerr",
+      "ids": "05-11-104-004-01",
+      "source": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
+      "portal": "https://bsaonline.com/Home/WelcomePage?uid=1941",
+      "rule": "https://www.mancelonatownship.com/ordinances",
+      "stage": "id-reported",
+      "note": "Listing reports NZ and legal description in T29N R6W. Township ordinance page located; village has its own zoning. Confirm official parcel geometry outside village and current township regulations.",
+      "jur": "Mancelona Township (listing; confirm boundary)"
+    },
+    {
+      "id": "perry-washington",
+      "ids": "024-60-027-000; 024-60-035-000",
+      "source": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
+      "portal": "https://shiawassee.net/GIS/",
+      "rule": "https://perry.mi.us/departments/zoning-administration/",
+      "stage": "id-reported",
+      "note": "Two advertised IDs. City provides zoning map and ordinance; listing expressly requires rezoning and lot-line adjustment. Obtain district and geometry for BOTH parcels and approved combination before estimating units.",
+      "jur": "City of Perry (listing)"
+    },
+    {
+      "id": "fennville-third",
+      "ids": "5203204801",
+      "source": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
+      "portal": "https://www.allegancounty.org/departments/equalization-department/property-records",
+      "rule": "https://ecode360.com/attachment/315586/FE6693-450a%20Zoning%20Map.pdf",
+      "stage": "id-reported",
+      "note": "Reviewed adopted 2024 zoning map; area near Third/Glenview contains RM and Enterprise districts. 2020 rezoning packet concerns 0352-032-048-00 (0.85 ac), NOT listed 5203204801 (10.76 ac). Do not transfer old zoning to this tract. Match exact county geometry to current map; advertised multifamily/unit count unverified.",
+      "jur": "City of Fennville (listing)"
+    },
+    {
+      "id": "frederic-old27",
+      "ids": "030-011-016-016-00",
+      "source": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
+      "portal": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "rule": "https://frederictownship.org/township-ordinances/",
+      "stage": "id-reported",
+      "note": "Commercial designation and campground license reported. Confirm district and actual license, residential occupancy and conversion rights; campground spaces are not permanent homes.",
+      "jur": "Frederic Township (jurisdiction lead)"
+    },
+    {
+      "id": "wellston-caberfae",
+      "ids": "10-108-425-05",
+      "source": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
+      "portal": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "rule": "https://manisteecountymi.gov/513/Permits",
+      "stage": "id-reported",
+      "note": "Commercial listing with lodge/cabins; county permits page includes Norman Township ordinance. Verify parcel jurisdiction and district, lawful permanent dwellings versus lodging and wastewater capacity.",
+      "jur": "Norman Township (jurisdiction lead; not verified)"
+    },
+    {
+      "id": "kingston-hidden-hollows",
+      "ids": "015036000060001",
+      "source": "https://www.landsearch.com/properties/7692-rossman-rd-kingston-township-mi-48741/5633028",
+      "portal": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "rule": "https://www.tuscolacounty.org/planning/",
+      "stage": "id-reported",
+      "note": "Listing refers to companion 7686 Rossman listing for legal description. Establish all conveyance parcels and whether both homes are approved permanent dwellings; special lodging uses not transferable by assumption.",
+      "jur": "Kingston Township (listing)"
+    },
+    {
+      "id": "ewen",
+      "ids": "10-208-002-00",
+      "source": "https://www.homes.com/property/tbd-victoria-rd-ewen-mi/k10k8g9nt3kc9/",
+      "portal": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "rule": "",
+      "stage": "id-reported",
+      "note": "Listing parcel ID recovered. Determine governing municipality and actual zoning; verify legal access and residential rules."
+    },
+    {
+      "id": "allen",
+      "ids": "05-011-400-014-11-6-4",
+      "source": "https://www.byowner.com/homes/allen/6051-w-chicago-road-mi-49227-26058743",
+      "portal": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "rule": "",
+      "stage": "id-reported",
+      "note": "Companion MLS 26058743 reports parcel ID; match all parcels in the combined offering. Listing residential label conflicts with earlier unzoned lead; no official district assigned."
+    },
+    {
+      "id": "ellington-dodge",
+      "ids": "008025000010010",
+      "source": "https://www.homes.com/property/1935-n-dodge-rd-ellington-township-mi/24shm6cldx1d5/",
+      "portal": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
+      "rule": "https://www.ellingtontownship.org/",
+      "stage": "id-reported",
+      "note": "Official township site confirms active zoning proceedings and ordinance updates. Obtain parcel's current district and lawful permanent occupancy of advertised tiny house.",
+      "jur": "Ellington Township (listing)"
+    },
+    {
+      "id": "south-boardman-inman",
+      "ids": "",
+      "source": "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
+      "portal": "https://bsaonline.com/Home/MunicipalityHome?uid=2004",
+      "rule": "https://www.kalkaskacounty.net/",
+      "stage": "legal-description",
+      "note": "Listing gives Parcel C, section 2 T25N R8W Springfield Township; tax parcel number not established. Retrieve official record and county zoning, confirm whether existing small home and proposed additional units are authorized.",
+      "jur": "Springfield Township (listing legal description)"
+    },
+    {
+      "id": "roscommon-silsby",
+      "ids": "",
+      "source": "https://www.trulia.com/home/10590-silsby-dr-roscommon-mi-48653-331364551",
+      "portal": "https://www.roscommoncounty.net/316/Online-Services",
+      "rule": "https://ausabletownshipmi.com/category/plan-zone/",
+      "stage": "legal-description",
+      "note": "Listing reports abbreviated IDs 0010020020080, & 0010, & 0060; do not expand shorthand without official records. Broker identifies Au Sable Township; township maintains zoning proceedings. Match all three advertised dwellings to parcel IDs and lawful occupancy.",
+      "jur": "Au Sable Township (broker report; verify)"
+    }
+  ],
+  "limitations": "All identifiers remain reported, not authenticated county matches. Dover jurisdiction confirmed through official assessor directory and listing legal description; no legal compatibility determination. Fennville older parcel differs. No owner or official contacted. Remaining inventory queued."
+}

@@ -19,6 +19,7 @@ frame.addEventListener('load',async()=>{
  const records=JSON.parse(d.getElementById('property-data').textContent);
  const active=records.filter(p=>p.status==='active');
  const setFilter=(id,val)=>{const el=d.getElementById(id);el.value=val;el.dispatchEvent(new w.Event('input',{bubbles:true}));};
+ setFilter('parcel-stage','jurisdiction-confirmed');assert(countCards()===records.filter(p=>p.parcel_stage==='jurisdiction-confirmed').length,'Parcel stage filter');d.getElementById('reset').click();
  setFilter('zoning-type','multifamily');assert(countCards()===records.filter(p=>p.zoning_type==='multifamily').length,'Zoning category filter');
  d.getElementById('reset').click();setFilter('multi-compat','yes');assert(countCards()===records.filter(p=>p.multi_dwelling_compatible===true).length,'Strict yes excludes unverified leads');
  d.getElementById('reset').click();setFilter('multi-compat','lead');assert(countCards()===records.filter(p=>p.multi_dwelling_compatible==null&&p.multi_dwelling_lead===true).length,'Separate lead filter');
