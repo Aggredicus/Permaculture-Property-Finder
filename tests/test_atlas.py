@@ -85,8 +85,31 @@ class Validation(unittest.TestCase):
         self.assertFalse(a.fresh_observation(p,instant))
     def test_review_plan_does_not_certify_partial_snapshot(self):
         instant=dt.datetime(2026,12,13,23,0,tzinfo=dt.timezone.utc)
-        result=a.review_plan(self.d,instant)
+        d=copy.deepcopy(self.d)
+        for p in d['properties']: p['checked_at']='2026-12-13T21:00:00+00:00'
+        result=a.review_plan(d,instant)
         self.assertEqual(result['reused'],len(self.d['properties']))
         self.assertEqual(result['due'],[])
         self.assertFalse(result['full_research_complete'])
+    def test_zoning_fields_and_unknown(self):
+        p=copy.deepcopy(self.d['properties'][0])
+        a.validate_legal(p,required=True)
+        self.assertIsNone(p['ecovillage_compatible'])
+        p['ecovillage_compatible']=True
+        with self.assertRaises(ValueError): a.validate_legal(p,required=True)
+    def test_zoning_boolean_string_rejected(self):
+        p=copy.deepcopy(self.d['properties'][0])
+        p['tiny_home_compatible']='false'
+        with self.assertRaises(ValueError): a.validate_legal(p,required=True)
+    def test_zoning_unsafe_url_rejected(self):
+        p=copy.deepcopy(self.d['properties'][0])
+        p['zoning_source']='javascript:alert(1)'
+        with self.assertRaises(ValueError): a.validate_legal(p,required=True)
+    def test_zoning_research_complete_coverage(self):
+        for p in self.d['properties']: a.validate_legal(p,required=True)
+        self.assertEqual(len(a.review_plan(self.d)['zoning_followup']),len(self.d['properties']))
+    def test_zoning_controls_present(self):
+        page=a.render(self.d)
+        for ident in ('zoning-type','zoning-query','eco-compat','tiny-compat','multi-compat'):
+            self.assertIn('id="'+ident+'"',page)
 if __name__=='__main__': unittest.main()

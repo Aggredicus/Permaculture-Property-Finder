@@ -6,7 +6,7 @@ const target=process.env.BRIEF_TEST_DIR||fs.mkdtempSync(path.join(os.tmpdir(),'a
 fs.mkdirSync(target,{recursive:true});
 for(const p of db.properties){
  const data=makeBrief({...p,flowLabel:p.flow_class,vision:(p.site_types||[]).join(', '),features:(p.features||[]).join(', '),location:'Approximate locality',evidenceLabel:p.evidence_level,mapUrl:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.town),atlasUrl:'https://example.org/#p-'+p.id});
- const s=Buffer.from(data).toString('ascii');assert.ok(s.startsWith('%PDF-1.4'));assert.match(s,/\/Count 1\b/);assert.match(s,/\/Subtype \/Link/);
+ const s=Buffer.from(data).toString('ascii');assert.ok(s.startsWith('%PDF-1.4'));assert.match(s,/\/Count 1\b/);assert.match(s,/\/Subtype \/Link/);assert.match(s,/ZONING & HOUSING/);assert.match(s,/Zoning source/);
  const x=Number(s.match(/startxref\n(\d+)/)[1]);assert.equal(s.slice(x,x+4),'xref');
  const offsets=s.slice(x).split('\n').slice(3,3+Number(s.slice(x).split('\n')[1].split(' ')[1])-1);
  offsets.forEach((row,i)=>{const offset=Number(row.slice(0,10));assert.equal(s.slice(offset,offset+String(i+1).length+6),(i+1)+' 0 obj')});

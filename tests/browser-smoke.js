@@ -18,6 +18,15 @@ frame.addEventListener('load',async()=>{
  const countCards=()=>d.querySelectorAll('#cards .property').length;
  const records=JSON.parse(d.getElementById('property-data').textContent);
  const active=records.filter(p=>p.status==='active');
+ const setFilter=(id,val)=>{const el=d.getElementById(id);el.value=val;el.dispatchEvent(new w.Event('input',{bubbles:true}));};
+ setFilter('zoning-type','multifamily');assert(countCards()===records.filter(p=>p.zoning_type==='multifamily').length,'Zoning category filter');
+ d.getElementById('reset').click();setFilter('multi-compat','yes');assert(countCards()===records.filter(p=>p.multi_dwelling_compatible===true).length,'Strict yes excludes unverified leads');
+ d.getElementById('reset').click();setFilter('multi-compat','lead');assert(countCards()===records.filter(p=>p.multi_dwelling_compatible==null&&p.multi_dwelling_lead===true).length,'Separate lead filter');
+ d.getElementById('reset').click();setFilter('tiny-compat','unknown');assert(countCards()===records.filter(p=>p.tiny_home_compatible==null).length,'Unknown is not no');
+ d.getElementById('reset').click();choosePreset('eco-leads');assert(countCards()===active.filter(p=>p.ecovillage_compatible==null&&p.ecovillage_lead===true).length,'Ecovillage leads preset');
+ d.getElementById('reset').click();setFilter('zoning-query','A-1');assert(countCards()===records.filter(p=>[p.zoning_text,p.zoning_type,p.zoning_jurisdiction].join(' ').toLowerCase().includes('a-1')).length,'Raw zoning code search');
+ d.getElementById('reset').click();setFilter('sort','multi');const first=d.querySelector('#cards .property');assert(first.querySelector('.compat-row').textContent.includes('Multi: Research lead')||first.querySelector('.compat-row').textContent.includes('Multi: Documented yes'),'Compatibility sort');
+ d.getElementById('reset').click();
  choosePreset('starter');assert(countCards()===active.filter(p=>p.acres>=20&&p.price!=null&&p.price<=500000).length,'Starter community without water requirement');
  assert(d.getElementById('water').value==='all','Starter water is optional');
  choosePreset('campus');assert(countCards()===active.filter(p=>p.acres>=80).length,'Large community without water requirement');

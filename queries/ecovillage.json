@@ -10,7 +10,7 @@
   "criteria": {
     "minimum_acres": 0,
     "maximum_price_usd": 1000000,
-    "target": "Discover diverse Michigan land opportunities below $1 million for regenerative agriculture, permaculture, homesteads, ecological restoration and intentional communities. Evaluate usable land, water supply, soils, access, infrastructure, affordability and development feasibility. Surface water is optional; preserve evidence and uncertainty.",
+    "target": "Discover diverse Michigan land opportunities below $1 million for regenerative agriculture, permaculture, homesteads, ecological restoration and intentional communities. Evaluate usable land, water supply, soils, access, infrastructure, affordability and development feasibility. Surface water is optional; preserve evidence and uncertainty. Prioritize parcels with documented pathways for ecovillages, permanent tiny houses, and multiple lawful dwellings.",
     "alternatives": [
       "working farms and market gardens",
       "orchards and food forests",
@@ -22,7 +22,8 @@
       "retreat campuses and adaptive reuse",
       "adjoining parcel assembly",
       "undeveloped land",
-      "water resources including wells, irrigation, springs, streams, rivers, ponds and seasonal water; document unknowns"
+      "water resources including wells, irrigation, springs, streams, rivers, ponds and seasonal water; document unknowns",
+      "verified multifamily, planned unit development, clustered housing, tiny-house districts, legally occupied multiple dwellings and unzoned jurisdiction leads"
     ],
     "retain_off_market": true,
     "price_limit_exclusive": true,
@@ -53,6 +54,10 @@
     {
       "id": "campuses",
       "task": "Search existing farms, nurseries, orchards, livestock sites, homesteads and retreat campuses; label water evidence and infrastructure."
+    },
+    {
+      "id": "zoning",
+      "task": "For every property identify parcel ID, governing jurisdiction, official zoning map and current district, adopted use table and dimensional standards. Research permanent tiny houses (foundation versus wheels), multiple dwellings on one parcel, ADUs, planned/cluster developments and shared agriculture. Record affirmative/negative determinations only with official parcel and use-rule evidence; otherwise null. Keep candidate indicators separate. Research new promising parcels and confirm local, building, health, wastewater and title constraints. No owner contact or inferred approval."
     }
   ]
 }

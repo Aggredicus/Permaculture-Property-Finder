@@ -4,6 +4,7 @@
 const ascii=v=>String(v??'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[–—−]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/·/g,' / ').replace(/[^\x20-\x7e]/g,' ').replace(/\s+/g,' ').trim();
 const literal=v=>'('+ascii(v).replace(/[\\()]/g,'\\$&')+')';
 const fmt=n=>typeof n==='number'&&Number.isFinite(n)?'$'+Math.round(n).toLocaleString('en-US'):'Unknown';
+const legalStatus=(p,k)=>p[k+'_compatible']===true?'yes':p[k+'_compatible']===false?'no':p[k+'_lead']===true?'lead, unverified':'unknown';
 const safeUrl=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}};
 const colors={green:'0.09 0.23 0.18',sage:'0.92 0.95 0.90',ink:'0.12 0.20 0.17',muted:'0.32 0.40 0.36',blue:'0.10 0.34 0.46',line:'0.81 0.85 0.82',white:'1 1 1'};
 const width=(s,size)=>[...s].reduce((n,c)=>n+('ilI.,:;!|\' '.includes(c)?0.31:'MW@%&'.includes(c)?0.97:'ABCDEFGHKNOPQRSTUVXYZ'.includes(c)?0.74:0.62)*size,0);
@@ -25,6 +26,7 @@ function renderPage(p,page,total){
  const sections=[
   ['WATER & LANDSCAPE',p.water+' | '+p.flowLabel],
   ['DESIGN OPPORTUNITIES',p.vision],
+  ['ZONING & HOUSING', (p.zoning_text||'Unknown')+' / '+(p.zoning_evidence||'unverified')+'; Eco: '+legalStatus(p,'ecovillage')+'; Tiny: '+legalStatus(p,'tiny_home')+'; Multi: '+legalStatus(p,'multi_dwelling')],
   ['DOCUMENTED FEATURES',p.features],
   ['SITE POTENTIAL',p.assets],
   ['EVIDENCE & LIMITATIONS',p.evidence],
@@ -41,9 +43,9 @@ function renderPage(p,page,total){
  }
  line(36,119,540);text(36,105,'SOURCE LINKS',8,true,colors.green);
  addLink(36,87,'Property listing',p.url);addLink(177,87,'Google Maps',p.mapUrl);addLink(316,87,'Second source',p.extra);addLink(455,87,'Location evidence',p.locationSource);
- addLink(36,70,'Open property in atlas',p.atlasUrl);
+ addLink(36,70,'Open property in atlas',p.atlasUrl);addLink(225,70,'Zoning source',p.zoning_source);addLink(390,70,'Authority lookup',p.zoning_authority_url);
  if(clipped)text(36,54,'Some long fields abbreviated; see the complete atlas record.',8,false,colors.muted);
- text(36,40,'Listing claims are not a survey, zoning decision, or approval for development.',8,false,colors.muted);
+ text(36,40,'Housing leads are not approvals; confirm the parcel, ordinance and occupancy rights.',8,false,colors.muted);
  text(36,26,'Verify availability, water flow, buildable upland, soils, access, utilities and permissions.',8,false,colors.muted);
  text(505,26,String(page).padStart(2,'0')+' / '+String(total).padStart(2,'0'),8,true,colors.muted);
  const stream=blocks.join('\n')+'\n';
