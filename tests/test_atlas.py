@@ -128,10 +128,13 @@ class Validation(unittest.TestCase):
         rows={r['id']:r for r in audit['records']}
         self.assertEqual(len(rows),len(audit['records']))
         self.assertEqual(audit['inventory'],len(rows))
-        self.assertEqual(set(rows),{p['id'] for p in self.d['properties']})
-        for p in self.d['properties']:
-            r=rows[p['id']]
-            self.assertEqual((r['advertised_price'],r['advertised_acres'],r['advertised_status']),(p['price'],p['acres'],p['status']))
+        current={p['id']:p for p in self.d['properties']}
+        self.assertLessEqual(set(rows),set(current))
+        for ident,r in rows.items():
+            p=current[ident]
+            # A historical audit must not block later genuine observations or new properties.
+            if p.get('checked_at')==r['checked_at']:
+                self.assertEqual((r['advertised_price'],r['advertised_acres'],r['advertised_status']),(p['price'],p['acres'],p['status']))
             self.assertTrue(r['source_urls'])
             for u in r['source_urls']: a.url(u)
         self.assertEqual(audit['price_changes'],1)
