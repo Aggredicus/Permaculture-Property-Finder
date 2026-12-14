@@ -1,6 +1,8 @@
 # Permaculture Property Finder
 
-**[Open the Property Finder](index.html)** — serve the repo using python -m http.server 8000, or publish it using the custom GitHub Actions workflow.
+**[Launch the live Permaculture Property Finder](https://aggredicus.github.io/Permaculture-Property-Finder/)** — explore the interactive map, property filters and downloadable PDF briefs.
+
+For local development, run `python -m http.server 8000` from the repository root.
 
 An open, agent-driven land research tool for permaculture, regenerative farms, homesteads, ecological restoration and intentional communities. The current inventory is Michigan-focused and listing evidence is not independently verified.
 
