@@ -123,4 +123,17 @@ class Validation(unittest.TestCase):
         plan=a.review_plan(self.d)
         self.assertEqual(len(plan['parcel_followup']),len(self.d['properties']))
         self.assertTrue(plan['parcel_followup'][0]['priority'])
+    def test_audit_inventory_and_reconciliation(self):
+        audit=a.read(a.ROOT/'data/research/2026-12-13-listing-audit.json')
+        rows={r['id']:r for r in audit['records']}
+        self.assertEqual(len(rows),len(audit['records']))
+        self.assertEqual(audit['inventory'],len(rows))
+        self.assertEqual(set(rows),{p['id'] for p in self.d['properties']})
+        for p in self.d['properties']:
+            r=rows[p['id']]
+            self.assertEqual((r['advertised_price'],r['advertised_acres'],r['advertised_status']),(p['price'],p['acres'],p['status']))
+            self.assertTrue(r['source_urls'])
+            for u in r['source_urls']: a.url(u)
+        self.assertEqual(audit['price_changes'],1)
+        self.assertEqual(rows['barryton-truman']['advertised_price'],299900)
 if __name__=='__main__': unittest.main()

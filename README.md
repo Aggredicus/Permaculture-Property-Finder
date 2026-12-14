@@ -74,3 +74,7 @@ Filter by normalized zoning category, raw zoning text/code, and ecovillage, tiny
 ## Parcel zoning research phase 1
 
 Parcel progress filter, searchable parcel identifiers, county lookup and current-rule links, separate review timestamps and prioritized follow-up queue. Twelve priority leads screened; ten have reported identifiers (Perry has two), two have descriptions or incomplete identifiers. Dover jurisdiction unzoned status is confirmed by the county assessor directory; exact legal extent and housing rights remain unverified. Fennville current map reviewed, but older rezoning paperwork concerns a different parcel. No official parcel geometry matched or residential permission established. The other 48 records remain queued. All prior listing observations are unchanged.
+
+## Listing accuracy audit
+
+[December 13, 2026 — all 60 listing records](data/research/2026-12-13-listing-audit.md) · [Machine-readable evidence](data/research/2026-12-13-listing-audit.json). One asking-price correction, additional reported parcel IDs and acreage/feature discrepancies documented. Source caches vary; public listing observations are not live broker, survey or zoning certification.

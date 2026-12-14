@@ -1,0 +1,1326 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-14T03:18:29+00:00",
+  "inventory": 60,
+  "scope": "Public listing snapshot audit of every existing record. Address, advertised price, advertised acreage and advertised sale status compared; targeted feature, zoning and parcel evidence examined where shown. Not a live MLS, survey, title or zoning certification.",
+  "counts": {
+    "active": 55,
+    "pending": 4,
+    "history": 1
+  },
+  "price_changes": 1,
+  "records": [
+    {
+      "id": "ewen",
+      "address": "TBD Victoria Road",
+      "town": "Ewen",
+      "source_urls": [
+        "https://www.redfin.com/MI/Ewen/TBD-Victoria-RD-49925/home/205689741"
+      ],
+      "original_listing": "https://www.homes.com/property/tbd-victoria-rd-ewen-mi/k10k8g9nt3kc9/",
+      "cache_age": "2 days",
+      "method": "public listing detail",
+      "advertised_price": 160000,
+      "advertised_acres": 80,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "10-208-002-00",
+      "zoning_classification": "unzoned-reported",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "evart",
+      "address": "8558 Monterey Drive",
+      "town": "Evart",
+      "source_urls": [
+        "https://www.cornerstonemi.com/property-search/detail/149/25034370/8558-monterey-dr-evart-mi-49631/",
+        "https://www.landsearch.com/properties/8558-monterey-dr-evart-mi-49631/4620856"
+      ],
+      "original_listing": "https://www.redfin.com/MI/Evart/8558-Monterey-Dr-49631/home/98151146",
+      "cache_age": "4 days / last month",
+      "method": "public listing detail",
+      "advertised_price": 375000,
+      "advertised_acres": 39.95,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Older Redfin snapshot shows $355,000; broker price history dates increase to $375,000 on Oct 12, 2026. LandSearch and newer broker agree. Retain $375,000 and use property-specific newer broker link.",
+      "changes": [
+        {
+          "field": "url",
+          "before": "https://www.redfin.com/MI/Evart/8558-Monterey-Dr-49631/home/98151146",
+          "after": "https://www.cornerstonemi.com/property-search/detail/149/25034370/8558-monterey-dr-evart-mi-49631/"
+        }
+      ],
+      "reported_parcel_ids": "6716-020-016-01",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "morley",
+      "address": "V/L 155th Avenue",
+      "town": "Morley",
+      "source_urls": [
+        "https://r-clemens.cbgreatlakes.com/listing/MI/Morley/VL-155th-Avenue-49336/235291460"
+      ],
+      "original_listing": "https://r-clemens.cbgreatlakes.com/listing/MI/Morley/VL-155th-Avenue-49336/235291460",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 749900,
+      "advertised_acres": 120,
+      "advertised_status": "pending",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "mountmorris",
+      "address": "7369 N Webster Road",
+      "town": "Mount Morris",
+      "source_urls": [
+        "https://www.redfin.com/MI/Mount-Morris/7369-N-Webster-Rd-48458/home/102732904"
+      ],
+      "original_listing": "https://www.redfin.com/MI/Mount-Morris/7369-N-Webster-Rd-48458/home/102732904",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 300000,
+      "advertised_acres": 20,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "twinlake",
+      "address": "9177 W 112th Street",
+      "town": "Twin Lake",
+      "source_urls": [
+        "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 664900,
+      "advertised_acres": 37.5,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "62-21-07-400-007; 62-21-07-400-008",
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "eaton",
+      "address": "Barnes Highway",
+      "town": "Eaton Rapids",
+      "source_urls": [
+        "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 550000,
+      "advertised_acres": 61.5,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Source accessible; explicit parcel ID and Eaton Rapids Township legal description recovered. Generic zoning field does not establish a district.",
+      "changes": [],
+      "reported_parcel_ids": "23-120-026-300-075-00",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "scottville",
+      "address": "40A Manales Road",
+      "town": "Scottville",
+      "source_urls": [
+        "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 230000,
+      "advertised_acres": 40,
+      "advertised_status": "pending",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Pending; listing describes 13 tillable acres subject to a solar lease option with roughly two years left. Verify agreement and land-use constraints.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "covington",
+      "address": "TBD Plains Road",
+      "town": "Covington",
+      "source_urls": [
+        "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120"
+      ],
+      "original_listing": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": null,
+      "advertised_acres": 1184,
+      "advertised_status": "history",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "LandWatch displays off-market, 1,184 acres and historic $1,895,000. No current asking price. Preserve historical status and null price.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "grand-junction",
+      "address": "60th Street",
+      "town": "Grand Junction",
+      "source_urls": [
+        "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
+      "cache_age": "4 days",
+      "method": "public listing detail",
+      "advertised_price": 311000,
+      "advertised_acres": 40,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "02-025-001-10",
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "saranac",
+      "address": "7758 Riverside Drive",
+      "town": "Saranac",
+      "source_urls": [
+        "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590"
+      ],
+      "original_listing": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
+      "cache_age": "2 months",
+      "method": "public listing detail",
+      "advertised_price": 494900,
+      "advertised_acres": 45.07,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "sand-creek",
+      "address": "V/L 80A W Weston Road",
+      "town": "Sand Creek",
+      "source_urls": [
+        "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/"
+      ],
+      "original_listing": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
+      "cache_age": "4 months",
+      "method": "public listing detail",
+      "advertised_price": 999000,
+      "advertised_acres": 80,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "coleman",
+      "address": "88 N Bush Road",
+      "town": "Coleman",
+      "source_urls": [
+        "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 352000,
+      "advertised_acres": 88,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "020-014-100-100-00",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "republic",
+      "address": "280A Camp One Road",
+      "town": "Republic",
+      "source_urls": [
+        "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585"
+      ],
+      "original_listing": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 398000,
+      "advertised_acres": 280,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Redfin public-record section identifies Iron County and APN 00520200700; listing reports agricultural zoning. Verify with county, not a certified official match.",
+      "changes": [
+        {
+          "field": "county",
+          "before": "Iron / Marquette vicinity",
+          "after": "Iron"
+        },
+        {
+          "field": "zoning_type",
+          "before": "unknown",
+          "after": "agricultural"
+        }
+      ],
+      "reported_parcel_ids": "00520200700",
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "delton",
+      "address": "12800 Litts Road",
+      "town": "Delton",
+      "source_urls": [
+        "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 850000,
+      "advertised_acres": 40,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "laingsburg",
+      "address": "9741 E Cutler Road",
+      "town": "Laingsburg",
+      "source_urls": [
+        "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 899000,
+      "advertised_acres": 80,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "140-036-400-005-00",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "jonesville",
+      "address": "4250 Genesee Road",
+      "town": "Jonesville",
+      "source_urls": [
+        "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040",
+      "cache_age": "3 weeks",
+      "method": "public listing detail",
+      "advertised_price": 750000,
+      "advertised_acres": 37.04,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "harrison",
+      "address": "5419 N Rodgers Avenue",
+      "town": "Harrison",
+      "source_urls": [
+        "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 330000,
+      "advertised_acres": 20,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "008-006-400-03",
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "marshall",
+      "address": "12400 16 Mile Road",
+      "town": "Marshall",
+      "source_urls": [
+        "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 699900,
+      "advertised_acres": 19.47,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "16-341-051-06; 16-350-030-06",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "pinckney",
+      "address": "5858 Spearswood Drive",
+      "town": "Pinckney",
+      "source_urls": [
+        "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 634000,
+      "advertised_acres": 10.18,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "rural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "hart",
+      "address": "1442 W Tyler Road",
+      "town": "Hart",
+      "source_urls": [
+        "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": 560000,
+      "advertised_acres": 30.65,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Detailed acreage 30.65; listing legal description references 29.44 acres and separate driveway parcel. Verify total and every conveyed parcel.",
+      "changes": [],
+      "reported_parcel_ids": "007-011-300-02",
+      "zoning_classification": "agricultural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "allen",
+      "address": "6051 W Chicago Road",
+      "town": "Allen",
+      "source_urls": [
+        "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": 825000,
+      "advertised_acres": 10,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "05-011-400-014-11-6-4",
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "hillman",
+      "address": "20095 County Road 451",
+      "town": "Hillman",
+      "source_urls": [
+        "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": 384900,
+      "advertised_acres": 19,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "grant",
+      "address": "805 W Moore Road",
+      "town": "Grant",
+      "source_urls": [
+        "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": 674900,
+      "advertised_acres": 19.23,
+      "advertised_status": "pending",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "heart-pond",
+      "address": "S Parker Road",
+      "town": "Ann Arbor",
+      "source_urls": [
+        "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 585000,
+      "advertised_acres": 16,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Listing reports Scio Township and up to three homesites via two proposed land splits; approvals not confirmed.",
+      "changes": [],
+      "reported_parcel_ids": "H-08-19-300-005",
+      "zoning_classification": "district-code",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "clio",
+      "address": "N Webster Road",
+      "town": "Clio",
+      "source_urls": [
+        "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": 99000,
+      "advertised_acres": 13.76,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "kalamazoo",
+      "address": "6225 E ML Avenue",
+      "town": "Kalamazoo",
+      "source_urls": [
+        "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 185000,
+      "advertised_acres": 14,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "ypsilanti",
+      "address": "9625 Geddes Road",
+      "town": "Ypsilanti",
+      "source_urls": [
+        "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/"
+      ],
+      "original_listing": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 750000,
+      "advertised_acres": 30,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Broker description expressly reports A-2 agricultural zoning in Superior Township. Not official parcel determination.",
+      "changes": [
+        {
+          "field": "zoning_type",
+          "before": "unknown",
+          "after": "agricultural"
+        }
+      ],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "burlington",
+      "address": "8 1/2 Mile Road",
+      "town": "Burlington",
+      "source_urls": [
+        "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853",
+      "cache_age": "4 weeks",
+      "method": "public listing detail",
+      "advertised_price": 249000,
+      "advertised_acres": 24,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "decatur-cr352",
+      "address": "V/L County Road 352",
+      "town": "Decatur",
+      "source_urls": [
+        "https://www.landsearch.com/properties/decatur-mi-49045/5516645"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/decatur-mi-49045/5516645",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 449000,
+      "advertised_acres": 80.7,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "80-10-013-004-60",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "skandia-carlshend",
+      "address": "226 Carlshend Road",
+      "town": "Skandia",
+      "source_urls": [
+        "https://www.landsearch.com/properties/226-carlshend-rd-skandia-mi-49885/5717578"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/226-carlshend-rd-skandia-mi-49885/5717578",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 375000,
+      "advertised_acres": 32,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "ewen-airport",
+      "address": "15367 Airport Road",
+      "town": "Ewen",
+      "source_urls": [
+        "https://www.landsearch.com/properties/15367-airport-rd-ewen-mi-49925/5460314"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/15367-airport-rd-ewen-mi-49925/5460314",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 350000,
+      "advertised_acres": 79,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "hersey-six-mile",
+      "address": "15033 6 Mile Road",
+      "town": "Hersey",
+      "source_urls": [
+        "https://www.landsearch.com/properties/15033-6-mile-rd-hersey-mi-49639/5674174"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/15033-6-mile-rd-hersey-mi-49639/5674174",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 299900,
+      "advertised_acres": 33.1,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "adrian-wolf-creek",
+      "address": "4905 Wolf Creek Highway",
+      "town": "Adrian",
+      "source_urls": [
+        "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 479900,
+      "advertised_acres": 35.84,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "AD0-118-2350-00",
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "cornell-county426",
+      "address": "3848 County Road 426 24th Road",
+      "town": "Cornell",
+      "source_urls": [
+        "https://www.landsearch.com/properties/3848-county-road-426-24th-rd-cornell-mi-49818/5267633"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/3848-county-road-426-24th-rd-cornell-mi-49818/5267633",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 249500,
+      "advertised_acres": 70,
+      "advertised_status": "pending",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "owosso-hibbard",
+      "address": "1717 E Hibbard Road",
+      "town": "Owosso",
+      "source_urls": [
+        "https://www.landsearch.com/properties/1717-e-hibbard-rd-owosso-mi-48867/5723111"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/1717-e-hibbard-rd-owosso-mi-48867/5723111",
+      "cache_age": "3 days",
+      "method": "public listing detail",
+      "advertised_price": 729000,
+      "advertised_acres": 24,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "kalkaska-cr571",
+      "address": "493 NE County Road 571",
+      "town": "Kalkaska",
+      "source_urls": [
+        "https://www.landsearch.com/properties/493-ne-county-road-571-kalkaska-mi-49646/5597331"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/493-ne-county-road-571-kalkaska-mi-49646/5597331",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 399500,
+      "advertised_acres": 30,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "ironwood-orchard",
+      "address": "E4446 Orchard Road",
+      "town": "Ironwood",
+      "source_urls": [
+        "https://www.landsearch.com/properties/e4446-orchard-rd-ironwood-mi-49938/5405508"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/e4446-orchard-rd-ironwood-mi-49938/5405508",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 425000,
+      "advertised_acres": 40,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Listing expressly describes three spring-fed ponds, small orchard with apple/pear/plum trees and grapevines. Spring-fed ponds do not prove flowing stream frontage.",
+      "changes": [
+        {
+          "field": "water",
+          "before": "Water features mentioned; type unverified",
+          "after": "Three spring-fed ponds (listing claim)"
+        }
+      ],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "henderson-fowler",
+      "address": "17100 S Fowler Road",
+      "town": "Henderson",
+      "source_urls": [
+        "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234",
+      "cache_age": "2 days",
+      "method": "public listing detail",
+      "advertised_price": 359900,
+      "advertised_acres": 34.64,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "07092191001000",
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "ewen-hall",
+      "address": "12676 Hall Road",
+      "town": "Ewen",
+      "source_urls": [
+        "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 499000,
+      "advertised_acres": 26.24,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "11-231-005-10",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "berlin-belle-river",
+      "address": "13847 Belle River Road",
+      "town": "Berlin Township",
+      "source_urls": [
+        "https://www.landsearch.com/properties/13847-belle-river-rd-berlin-township-mi-48002/5724268"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/13847-belle-river-rd-berlin-township-mi-48002/5724268",
+      "cache_age": "3 days",
+      "method": "public listing detail",
+      "advertised_price": 845000,
+      "advertised_acres": 45,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "potterville-windsor",
+      "address": "6265 Windsor Highway",
+      "town": "Potterville",
+      "source_urls": [
+        "https://www.landsearch.com/properties/6265-windsor-hwy-potterville-mi-48876/5717074"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/6265-windsor-hwy-potterville-mi-48876/5717074",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 489900,
+      "advertised_acres": 34.45,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "goetzville-clay",
+      "address": "12593 E Clay Road",
+      "town": "Goetzville",
+      "source_urls": [
+        "https://www.landsearch.com/properties/12593-e-clay-rd-goetzville-mi-49736/5247909"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/12593-e-clay-rd-goetzville-mi-49736/5247909",
+      "cache_age": "4 days",
+      "method": "public listing detail",
+      "advertised_price": 242000,
+      "advertised_acres": 80,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "district-code",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "marcellus-pioneer",
+      "address": "V/L Pioneer Street",
+      "town": "Marcellus",
+      "source_urls": [
+        "https://www.landsearch.com/properties/marcellus-mi-49067/5715975"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/marcellus-mi-49067/5715975",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 549000,
+      "advertised_acres": 79.54,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "79.54 advertised; legal descriptions approximate 77 + 3 acres. Two reported parcel identifiers; confirm surveyed extent.",
+      "changes": [],
+      "reported_parcel_ids": "14-050-026-001-01; 14-050-026-001-10",
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "ellington-dodge",
+      "address": "1935 N Dodge Road",
+      "town": "Ellington Township",
+      "source_urls": [
+        "https://www.landsearch.com/properties/1935-n-dodge-rd-ellington-township-mi-48729/5699426"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/1935-n-dodge-rd-ellington-township-mi-48729/5699426",
+      "cache_age": "4 days",
+      "method": "public listing detail",
+      "advertised_price": 49900,
+      "advertised_acres": 2.4,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertises 2.4 acres, legal description states 7.62 acres after a split. Well and septic are advertised. Verify split and certificate of occupancy.",
+      "changes": [
+        {
+          "field": "water",
+          "before": "Surface water not documented",
+          "after": "Well reported; surface water not documented"
+        }
+      ],
+      "reported_parcel_ids": "008025000010010",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "traverse-center",
+      "address": "Center Road",
+      "town": "Traverse City",
+      "source_urls": [
+        "https://www.landsearch.com/properties/center-rd-traverse-city-mi-49686/5711667"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/center-rd-traverse-city-mi-49686/5711667",
+      "cache_age": "6 days",
+      "method": "public listing detail",
+      "advertised_price": 750000,
+      "advertised_acres": 34.83,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "paradise-copperhead",
+      "address": "39424 W Copperhead Road",
+      "town": "Paradise",
+      "source_urls": [
+        "https://www.landsearch.com/properties/39424-w-copperhead-rd-paradise-mi-49768/5532802"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/39424-w-copperhead-rd-paradise-mi-49768/5532802",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 279000,
+      "advertised_acres": 40,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "walkerville-greenhouse",
+      "address": "5089 E Harrison Road",
+      "town": "Walkerville",
+      "source_urls": [
+        "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 318000,
+      "advertised_acres": 5,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Structured acreage 5; narrative 5.014. No change to filter acreage, verify exact parcel.",
+      "changes": [],
+      "reported_parcel_ids": "009-007-100-08",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "climax-42nd",
+      "address": "6540 S 42nd Street",
+      "town": "Climax",
+      "source_urls": [
+        "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396",
+      "cache_age": "4 days",
+      "method": "public listing detail",
+      "advertised_price": 625000,
+      "advertised_acres": 20,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "district-code",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "south-boardman-inman",
+      "address": "3563 SW Inman Road",
+      "town": "South Boardman",
+      "source_urls": [
+        "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 199000,
+      "advertised_acres": 19.8,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "agricultural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "comins-lowry",
+      "address": "2082 Lowry Lane",
+      "town": "Comins",
+      "source_urls": [
+        "https://www.landsearch.com/properties/2082-lowry-ln-comins-mi-48619/5654976"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/2082-lowry-ln-comins-mi-48619/5654976",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 125000,
+      "advertised_acres": 8.97,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "barryton-truman",
+      "address": "531 Truman Road",
+      "town": "Barryton",
+      "source_urls": [
+        "https://www.redfin.com/MI/Barryton/531-Truman-Rd-49305/home/172070031",
+        "https://www.trulia.com/home/531-truman-rd-barryton-mi-49305-319928600",
+        "https://www.coldwellbanker.com/city/mi/barryton"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/531-truman-rd-barryton-mi-49305/5575898",
+      "cache_age": "last week / today (search results); older full page 2 months",
+      "method": "indexed newer sources plus older full details",
+      "advertised_price": 299900,
+      "advertised_acres": 5,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Older LandSearch page shows $325,000; indexed Redfin/Trulia history reports $299,900 on Nov 24 and newer Coldwell Banker city inventory corroborates active $299,900. Direct newer detail fetch was inaccessible, so mark as newer indexed-source reconciliation, not live broker confirmation.",
+      "changes": [
+        {
+          "field": "price",
+          "before": 325000,
+          "after": 299900
+        }
+      ],
+      "reported_parcel_ids": null,
+      "zoning_classification": "residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "copemish-valencourt",
+      "address": "23490 Valencourt Road",
+      "town": "Copemish",
+      "source_urls": [
+        "https://www.landsearch.com/properties/23490-valencourt-rd-copemish-mi-49625/5562415"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/23490-valencourt-rd-copemish-mi-49625/5562415",
+      "cache_age": "last month",
+      "method": "public listing detail",
+      "advertised_price": 400000,
+      "advertised_acres": 80,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "unknown",
+      "zoning_evidence": "not-disclosed",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "luther-dover-retreat",
+      "address": "9239 E 8 Mile Road",
+      "town": "Luther",
+      "source_urls": [
+        "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
+      "cache_age": "yesterday",
+      "method": "public listing detail",
+      "advertised_price": 899900,
+      "advertised_acres": 168,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertises 168 acres, legal description states 157.97 acres. Listing also mentions a possible 50-acre retreat option. Do not substitute acreage without identifying conveyance parcels.",
+      "changes": [],
+      "reported_parcel_ids": "01-027-010-02",
+      "zoning_classification": "unzoned-reported",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "mancelona-doerr",
+      "address": "V/L Doerr Road",
+      "town": "Mancelona",
+      "source_urls": [
+        "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 70000,
+      "advertised_acres": 10.1,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "05-11-104-004-01",
+      "zoning_classification": "unzoned-reported",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "perry-washington",
+      "address": "V/L Washington Street",
+      "town": "Perry",
+      "source_urls": [
+        "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
+      "cache_age": "4 days",
+      "method": "public listing detail",
+      "advertised_price": 280000,
+      "advertised_acres": 40,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "024-60-027-000; 024-60-035-000",
+      "zoning_classification": "multifamily",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "fennville-third",
+      "address": "552 3rd Street",
+      "town": "Fennville",
+      "source_urls": [
+        "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
+      "cache_age": "3 months",
+      "method": "public listing detail",
+      "advertised_price": 875000,
+      "advertised_acres": 10.76,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "5203204801",
+      "zoning_classification": "unknown",
+      "zoning_evidence": "conflict",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "roscommon-silsby",
+      "address": "10590 Silsby Road",
+      "town": "Roscommon",
+      "source_urls": [
+        "https://www.landsearch.com/properties/10590-silsby-rd-roscommon-mi-48653/5636244"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/10590-silsby-rd-roscommon-mi-48653/5636244",
+      "cache_age": "today",
+      "method": "public listing detail",
+      "advertised_price": 749900,
+      "advertised_acres": 29,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertises 29 acres and three homes, but supplied legal description covers 18.13 acres. All parcels and legal dwelling status require confirmation.",
+      "changes": [],
+      "reported_parcel_ids": null,
+      "zoning_classification": "multifamily",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "frederic-old27",
+      "address": "4066 N Old 27",
+      "town": "Frederic",
+      "source_urls": [
+        "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
+      "cache_age": "last week",
+      "method": "public listing detail",
+      "advertised_price": 399900,
+      "advertised_acres": 25.58,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "030-011-016-016-00",
+      "zoning_classification": "commercial",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "wellston-caberfae",
+      "address": "13544 Caberfae Highway",
+      "town": "Wellston",
+      "source_urls": [
+        "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
+      "cache_age": "2 weeks",
+      "method": "public listing detail",
+      "advertised_price": 371500,
+      "advertised_acres": 8.04,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified.",
+      "changes": [],
+      "reported_parcel_ids": "10-108-425-05",
+      "zoning_classification": "commercial",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    },
+    {
+      "id": "kingston-hidden-hollows",
+      "address": "7692 Rossman Road",
+      "town": "Kingston Township",
+      "source_urls": [
+        "https://www.compass.com/homedetails/7692-Rossman-Rd-Kingston-MI-48741/2JZCUE_pid/",
+        "https://www.coldwellbanker.com/city/mi/kingston",
+        "https://www.reinhartrealtors.com/MI/Tuscola/Kingston/7686-Rossman-Road-Kingston-MI-48741/20261084549-MIRC"
+      ],
+      "original_listing": "https://www.landsearch.com/properties/7692-rossman-rd-kingston-township-mi-48741/5633028",
+      "cache_age": "last week / 2 weeks (search results); older full page last month",
+      "method": "indexed newer sources plus older full details",
+      "advertised_price": 725000,
+      "advertised_acres": 19.96,
+      "advertised_status": "active",
+      "checked_at": "2026-12-14T03:18:29+00:00",
+      "findings": "Original listing detail fetch inaccessible. Older Compass detail shows $799,000, 19.96 acres, same combined offering, and parcel ID. Newer indexed Compass price history dates $725,000 to Nov 7; Coldwell Banker city inventory shows active $725,000. Companion 7686 listing is the same offering; do not duplicate. Price reconciled from indexed evidence.",
+      "changes": [],
+      "reported_parcel_ids": "015036000060001",
+      "zoning_classification": "agricultural-residential",
+      "zoning_evidence": "listing",
+      "official_parcel_or_legal_confirmation": false
+    }
+  ],
+  "limitations": [
+    "Cached listing snapshots range from today to four months old; especially stale Sand Creek and Fennville require broker reconfirmation.",
+    "Barryton and Kingston newer prices rely on indexed-source evidence; direct newer detail access was unavailable. Original older prices retained in audit findings.",
+    "Reported parcel IDs are not official county parcel matches; no lawful occupancy, parcel boundaries, legal acreage, title, water flow or development approvals certified.",
+    "Full configured research strategy gate remains unsatisfied; do not mark full research complete. No owner or official contacted."
+  ]
+}

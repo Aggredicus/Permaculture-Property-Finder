@@ -20,15 +20,19 @@
       "source": "Homes.com / MLS 50222931",
       "url": "https://www.homes.com/property/tbd-victoria-rd-ewen-mi/k10k8g9nt3kc9/",
       "extra": "https://www.trulia.com/home/victoria-rd-ewen-mi-49925-465549755",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 65,
       "y": 112,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://upmls.com/land.php?view=50222931",
           "finding": "MLS shows active, $160,000, 80 acres, river and Gleason Creek."
+        },
+        {
+          "url": "https://www.redfin.com/MI/Ewen/TBD-Victoria-RD-49925/home/205689741",
+          "finding": "Public listing evidence: active, $160,000, 80 advertised acres. Cache: 2 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -43,11 +47,11 @@
       "zoning_text": "None (Zoning)",
       "zoning_evidence": "listing",
       "zoning_source": "https://www.homes.com/property/tbd-victoria-rd-ewen-mi/k10k8g9nt3kc9/",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "",
+      "zoning_checked_at": "2026-12-14T03:18:29+00:00",
+      "zoning_jurisdiction": "Rockland Township (Redfin listing)",
       "zoning_authority_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
-      "zoning_secondary_url": "",
-      "zoning_note": "Seasonal access and absent utilities; listing reports no zoning, not a municipal determination. Ask jurisdiction to confirm housing and land-division rules.",
+      "zoning_secondary_url": "https://www.redfin.com/MI/Ewen/TBD-Victoria-RD-49925/home/205689741",
+      "zoning_note": "Listing reports no zoning and Redfin identifies Rockland Township. Confirm with local authority; housing permission not established.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
@@ -76,17 +80,25 @@
       "evidence": "Listing describes more than 1,000 ft of river frontage, a creek and ravine; creek identity and perennial flow unknown.",
       "assets": "Small cottage, pole barn, well and septic; wooded hills and trails.",
       "risk": "Verify flood maps independently, creek permanence, road and residential density.",
-      "source": "Redfin / MLS 25034370",
-      "url": "https://www.redfin.com/MI/Evart/8558-Monterey-Dr-49631/home/98151146",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "source": "Cornerstone / MichRIC MLS 25034370",
+      "url": "https://www.cornerstonemi.com/property-search/detail/149/25034370/8558-monterey-dr-evart-mi-49631/",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 280,
       "y": 285,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.realtor.com/realestateandhomes-detail/8558-Monterey-Dr_Evart_MI_49631_M42301-66497",
           "finding": "Advertised $375,000, 39.95 acres, Muskegon River and creek; different price from prior snapshot."
+        },
+        {
+          "url": "https://www.cornerstonemi.com/property-search/detail/149/25034370/8558-monterey-dr-evart-mi-49631/",
+          "finding": "Public listing evidence: active, $375,000, 39.95 advertised acres. Cache: 4 days / last month. Older Redfin snapshot shows $355,000; broker price history dates increase to $375,000 on Oct 12, 2026. LandSearch and newer broker agree. Retain $375,000 and use property-specific newer broker link."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/8558-monterey-dr-evart-mi-49631/4620856",
+          "finding": "Older Redfin snapshot shows $355,000; broker price history dates increase to $375,000 on Oct 12, 2026. LandSearch and newer broker agree. Retain $375,000 and use property-specific newer broker link."
         }
       ],
       "site_types": [
@@ -116,13 +128,14 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "6716-020-016-01",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/8558-monterey-dr-evart-mi-49631/4620856",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. Older Redfin snapshot shows $355,000; broker price history dates increase to $375,000 on Oct 12, 2026. LandSearch and newer broker agree. Retain $375,000 and use property-specific newer broker link.",
+      "extra": "https://www.redfin.com/MI/Evart/8558-Monterey-Dr-49631/home/98151146"
     },
     {
       "id": "morley",
@@ -141,15 +154,19 @@
       "source": "Coldwell Banker / MLS 26056157",
       "url": "https://r-clemens.cbgreatlakes.com/listing/MI/Morley/VL-155th-Avenue-49336/235291460",
       "extra": "https://www.landsearch.com/properties/155th-ave-morley-mi-49336/5652116",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 269,
       "y": 309,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.coldwellbanker.com/city/mi/morley",
           "finding": "Broker city inventory labels the 120-acre $749,900 offering pending."
+        },
+        {
+          "url": "https://r-clemens.cbgreatlakes.com/listing/MI/Morley/VL-155th-Avenue-49336/235291460",
+          "finding": "Public listing evidence: pending, $749,900, 120 advertised acres. Cache: 2 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -201,15 +218,19 @@
       "risk": "Confirm combined price, adjoining parcel availability, creek flow and township permissions.",
       "source": "Redfin / MLS 20261064888",
       "url": "https://www.redfin.com/MI/Mount-Morris/7369-N-Webster-Rd-48458/home/102732904",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 351,
       "y": 315,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.zillow.com/homedetails/7369-N-Webster-Rd-Mount-Morris-MI-48458/2055357875_zpid/",
           "finding": "Advertised $300,000, 20 acres with two creeks; adjoining 20 acres described separately."
+        },
+        {
+          "url": "https://www.redfin.com/MI/Mount-Morris/7369-N-Webster-Rd-48458/home/102732904",
+          "finding": "Public listing evidence: active, $300,000, 20 advertised acres. Cache: last month. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -261,10 +282,10 @@
       "risk": "Residential zoning; confirm flow, soils, septic expansion and multiple households. Overlapping 72.56-acre offer reported separately at $874,900; do not count as independent acreage.",
       "source": "LandSearch / MLS 26056575",
       "url": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 240,
       "y": 309,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "lat": 43.3526,
       "lon": -86.0283,
       "location_precision": "locality",
@@ -274,6 +295,10 @@
         {
           "url": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
           "finding": "Advertised active 37.5 acres, $664,900, two creeks, residence."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
+          "finding": "Public listing evidence: active, $664,900, 37.5 advertised acres. Cache: 2 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -302,13 +327,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "62-21-07-400-007; 62-21-07-400-008",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/9177-w-112th-st-twin-lake-mi-49457/5642301",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "eaton",
@@ -326,15 +351,19 @@
       "risk": "Verify advertised split rights, residential zoning, flood exposure and prime soils; no second watercourse required for this query.",
       "source": "LandSearch / MLS 295903",
       "url": "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 310,
       "y": 371,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.realestateone.com/home-for-sale/print/0-Barnes-Highway-Eaton-Rapid-MI-48827/295903-MILANSING",
           "finding": "Broker shows active $550,000; 61.5 acres, approximately 46 tillable, Grand River frontage."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768",
+          "finding": "Public listing evidence: active, $550,000, 61.5 advertised acres. Cache: 2 weeks. Source accessible; explicit parcel ID and Eaton Rapids Township legal description recovered. Generic zoning field does not establish a district."
         }
       ],
       "site_types": [
@@ -347,27 +376,27 @@
       "flow_class": "river",
       "evidence_level": "listing",
       "zoning_type": "unknown",
-      "zoning_text": "Not established",
-      "zoning_evidence": "inaccessible",
+      "zoning_text": "District not established",
+      "zoning_evidence": "not-disclosed",
       "zoning_source": "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "",
+      "zoning_checked_at": "2026-12-14T03:18:29+00:00",
+      "zoning_jurisdiction": "Eaton Rapids Township (listing legal description)",
       "zoning_authority_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "zoning_secondary_url": "",
-      "zoning_note": "Listing source could not be accessed for zoning; obtain parcel ID and official district.",
+      "zoning_note": "Listing accessible; generic zoning field does not identify a district. Confirm official parcel and rules.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "23-120-026-300-075-00",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/barnes-hwy-eaton-rapids-mi-48827/5253768",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. Source accessible; explicit parcel ID and Eaton Rapids Township legal description recovered. Generic zoning field does not establish a district."
     },
     {
       "id": "scottville",
@@ -382,18 +411,22 @@
       "water": "Costello Creek + pond",
       "evidence": "Advertised year-round water, creek and pond; no two-river evidence.",
       "assets": "Tillable ground and varied habitat; near Ludington.",
-      "risk": "Under contract; backup lead only, verify hydrology and soils.",
+      "risk": "Pending; verify solar lease option on about 13 tillable acres, creek permanence, access, wetlands and land-use restrictions.",
       "source": "LandSearch",
       "url": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "x": 234,
       "y": 275,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
           "finding": "Pending at $230,000; Costello Creek described as year-round; potential solar lease needs review."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/40a-manales-rd-scottville-mi-49454/5620853",
+          "finding": "Public listing evidence: pending, $230,000, 40 advertised acres. Cache: today. Pending; listing describes 13 tillable acres subject to a solar lease option with roughly two years left. Verify agreement and land-use constraints."
         }
       ],
       "site_types": [
@@ -445,15 +478,19 @@
       "risk": "Historical asking price $1,895,000, outside target; no current offer. Preserve as precedent only.",
       "source": "LandWatch / MLS 1122942",
       "url": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Historical listing rechecked Dec 13, 2026; no current asking price.",
       "x": 131,
       "y": 112,
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
           "finding": "Off-market historical listing; 1,184 acres, historical price $1,895,000."
+        },
+        {
+          "url": "https://www.landwatch.com/baraga-county-michigan-recreational-property-for-sale/pid/338974120",
+          "finding": "Off-market historical 1,184-acre offering; past asking price $1,895,000, current price unavailable. Cache: last week. LandWatch displays off-market, 1,184 acres and historic $1,895,000. No current asking price. Preserve historical status and null price."
         }
       ],
       "site_types": [
@@ -503,17 +540,21 @@
       "risk": "Verify agricultural zoning for residences, well yield, wetland buffers, crop health and perennial flow.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "lat": 42.4441,
       "lon": -86.1289,
       "location_precision": "locality",
       "location_source": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
           "finding": "Listing reports a creek and pond on tract. Advertised 40 acres at $311,000; listing claims not survey verified."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
+          "finding": "Public listing evidence: active, $311,000, 40 advertised acres. Cache: 4 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -545,13 +586,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "02-025-001-10",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/60th-st-grand-junction-mi-49056/5644112",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "saranac",
@@ -569,13 +610,17 @@
       "risk": "Confirm price and status with broker, floodplain, access, soil and building sites.",
       "source": "Public listing",
       "url": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
           "finding": "Advertised over 900 feet of Grand River frontage. Advertised 45.07 acres at $494,900; listing claims not survey verified."
+        },
+        {
+          "url": "https://www.redfin.com/MI/Saranac/7758-Riverside-Dr-48881/home/202701590",
+          "finding": "Public listing evidence: active, $494,900, 45.07 advertised acres. Cache: 2 months. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -628,13 +673,17 @@
       "risk": "Near budget cap; confirm additional tract price, flow, soils, drainage and residential permissions.",
       "source": "Public listing",
       "url": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
           "finding": "Broker describes Black Creek crossing the tract; separate second watercourse not established. Advertised 80 acres at $999,000; listing claims not survey verified."
+        },
+        {
+          "url": "https://michigan-landforsale.com/listings/V-L-80A-W-Weston-Road-Sand-Creek-MI-49279-mls_26012705/",
+          "finding": "Public listing evidence: active, $999,000, 80 advertised acres. Cache: 4 months. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -686,17 +735,21 @@
       "risk": "Confirm soils, upland, access easements, utilities and suitability for converting regrowth to agroforestry.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "lat": 43.6949,
       "lon": -84.5178,
       "location_precision": "locality",
       "location_source": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
           "finding": "Advertised approximately one-quarter mile of Salt River frontage. Advertised 88 acres at $352,000; listing claims not survey verified."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
+          "finding": "Public listing evidence: active, $352,000, 88 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -722,19 +775,19 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "020-014-100-100-00",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/88-n-bush-rd-coleman-mi-48618/5711365",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "republic",
       "name": "280A Camp One Road",
       "town": "Republic",
-      "county": "Iron / Marquette vicinity",
+      "county": "Iron",
       "area": "Upper Peninsula",
       "acres": 280,
       "price": 398000,
@@ -746,13 +799,17 @@
       "risk": "Seasonal access, short growing season, uncertain farmable area, parcel county and zoning require verification.",
       "source": "Public listing",
       "url": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
           "finding": "Listing describes substantial river frontage, a creek joining the river and three ponds. Advertised 280 acres at $398,000; listing claims not survey verified."
+        },
+        {
+          "url": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
+          "finding": "Public listing evidence: active, $398,000, 280 advertised acres. Cache: last month. Redfin public-record section identifies Iron County and APN 00520200700; listing reports agricultural zoning. Verify with county, not a certified official match."
         }
       ],
       "site_types": [
@@ -766,28 +823,28 @@
       ],
       "flow_class": "river",
       "evidence_level": "listing",
-      "zoning_type": "unknown",
-      "zoning_text": "Not established",
-      "zoning_evidence": "not-disclosed",
+      "zoning_type": "agricultural",
+      "zoning_text": "Agricultural (listing)",
+      "zoning_evidence": "listing",
       "zoning_source": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
+      "zoning_checked_at": "2026-12-14T03:18:29+00:00",
       "zoning_jurisdiction": "",
       "zoning_authority_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "zoning_secondary_url": "",
-      "zoning_note": "No explicit zoning designation found in retrieved listing text. Identify the municipality and obtain its official parcel zoning and use rules.",
+      "zoning_note": "Redfin lists agricultural zoning and Iron County in public-record details; official district and boundaries remain unverified.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "00520200700",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.redfin.com/MI/Republic/280-Camp-1-Rd-49879/home/196301585",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. Redfin public-record section identifies Iron County and APN 00520200700; listing reports agricultural zoning. Verify with county, not a certified official match."
     },
     {
       "id": "delton",
@@ -805,17 +862,21 @@
       "risk": "Wetland extent constrains development; verify buildable upland, septic, floodplain and zoning.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
-      "date": "Listing evidence reviewed Dec 13, 2026; availability not confirmed directly with broker.",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
       "lat": 42.465,
       "lon": -85.3397,
       "location_precision": "locality",
       "location_source": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
-      "checked_at": "2026-12-13T21:32:24+00:00",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
           "finding": "Listing says Augusta Creek crosses acreage and about 15 acres are protected wetlands. Advertised 40 acres at $850,000; listing claims not survey verified."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/12800-litts-rd-delton-mi-49046/5535248",
+          "finding": "Public listing evidence: active, $850,000, 40 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -870,13 +931,17 @@
       "risk": "Check conservation contract restrictions, pipeline easement, wetland and farm income.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
           "finding": "Listing describes spring-fed or year-round creek water; not independently confirmed. Advertised 80 acres and $899,000; Farm fields, conservation acreage, small orchard, house and barns."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
+          "finding": "Public listing evidence: active, $899,000, 80 advertised acres. Cache: yesterday. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "perennial-claim",
@@ -914,13 +979,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "140-036-400-005-00",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/9741-e-cutler-rd-laingsburg-mi-48848/5580240",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "jonesville",
@@ -938,13 +1003,17 @@
       "risk": "Check river flood exposure, pasture condition and multiple dwelling rules.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 37.04 acres and $750,000; House, three outbuildings, fencing and two livestock drinkers."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/4250-genesee-rd-jonesville-mi-49250/5693040",
+          "finding": "Public listing evidence: active, $750,000, 37.04 advertised acres. Cache: 3 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "river",
@@ -1001,13 +1070,17 @@
       "risk": "Seasonal flow is not reliable; assess water supply and solar capacity.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
           "finding": "Listing explicitly describes seasonal flow. Advertised 20 acres and $330,000; House with solar battery backup, garden, workshop and pole barn."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
+          "finding": "Public listing evidence: active, $330,000, 20 advertised acres. Cache: yesterday. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "seasonal",
@@ -1041,13 +1114,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "008-006-400-03",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/5419-n-rodgers-ave-harrison-mi-48625/5508989",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "marshall",
@@ -1065,13 +1138,17 @@
       "risk": "Fen wetland is sensitive; verify buffers, creek flow and allowed land use.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 19.47 acres and $699,900; House, horse stalls, chicken coop, gardens and apple trees; potential tillable land."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
+          "finding": "Public listing evidence: active, $699,900, 19.47 advertised acres. Cache: yesterday. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1106,13 +1183,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "16-341-051-06; 16-350-030-06",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/12400-16-mile-rd-marshall-mi-49068/5608208",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "pinckney",
@@ -1130,13 +1207,17 @@
       "risk": "Check carrying capacity, manure handling, creek permanence and zoning.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 10.18 acres and $634,000; House, four pastures and newer horse barn with water and electricity."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/5858-spearswood-dr-pinckney-mi-48169/5667483",
+          "finding": "Public listing evidence: active, $634,000, 10.18 advertised acres. Cache: yesterday. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1191,16 +1272,20 @@
       "water": "Spring-fed creek",
       "evidence": "Listing describes spring-fed or year-round creek water; not independently confirmed.",
       "assets": "Log home, horse facilities, hayfields, shop and backup solar at workshop.",
-      "risk": "Confirm spring flow, easements, powerline crossing and septic.",
+      "risk": "30.65 advertised acres; legal text references 29.44 and separate driveway parcel. Verify total, easements, water and septic.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
           "finding": "Listing describes spring-fed or year-round creek water; not independently confirmed. Advertised 30.65 acres and $560,000; Log home, horse facilities, hayfields, shop and backup solar at workshop."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
+          "finding": "Public listing evidence: active, $560,000, 30.65 advertised acres. Cache: last week. Detailed acreage 30.65; listing legal description references 29.44 acres and separate driveway parcel. Verify total and every conveyed parcel."
         }
       ],
       "flow_class": "perennial-claim",
@@ -1236,13 +1321,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "007-011-300-02",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/1442-w-tyler-rd-hart-mi-49420/5590814",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. Detailed acreage 30.65; listing legal description references 29.44 acres and separate driveway parcel. Verify total and every conveyed parcel."
     },
     {
       "id": "allen",
@@ -1260,13 +1345,17 @@
       "risk": "Alternative only: confirm water supply, greenhouse condition and permitted commercial use.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
           "finding": "Listing does not establish a flowing watercourse. Advertised 10 acres and $825,000; Two houses, greenhouses with climate controls and retail facility."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/6051-w-chicago-rd-allen-mi-49227/5666429",
+          "finding": "Public listing evidence: active, $825,000, 10 advertised acres. Cache: last week. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "undocumented",
@@ -1323,13 +1412,17 @@
       "risk": "Alternative only: pond is not flowing water; assess irrigation and short growing season.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891",
           "finding": "Listing does not establish a flowing watercourse. Advertised 19 acres and $384,900; Approx. 10 tillable acres, fenced pasture, coop, barn and workshops."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/20095-county-road-451-hillman-mi-49746/5631891",
+          "finding": "Public listing evidence: active, $384,900, 19 advertised acres. Cache: last week. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "pond-only",
@@ -1389,13 +1482,17 @@
       "risk": "Pending backup only; verify solar system, water supply and permitted uses.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
           "finding": "Listing does not establish a flowing watercourse. Advertised 19.23 acres and $674,900; 64 solar panels, generator, greenhouse, workshop and partly fenced grounds."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/805-w-moore-rd-grant-mi-49327/5493128",
+          "finding": "Public listing evidence: pending, $674,900, 19.23 advertised acres. Cache: last week. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "pond-only",
@@ -1455,13 +1552,17 @@
       "risk": "Proposed splits and private road not finally approved; verify orchard productivity and creek flow.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 16 acres and $585,000; Mature diverse tree planting, meadow, forest, pond and conservation neighbors."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
+          "finding": "Public listing evidence: active, $585,000, 16 advertised acres. Cache: today. Listing reports Scio Township and up to three homesites via two proposed land splits; approvals not confirmed."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1483,24 +1584,24 @@
       "zoning_text": "A-1",
       "zoning_evidence": "listing",
       "zoning_source": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "",
+      "zoning_checked_at": "2026-12-14T03:18:29+00:00",
+      "zoning_jurisdiction": "Scio Township (listing)",
       "zoning_authority_url": "https://www.sciotownshipmi.gov/community/planning-and-zoning/master-land-use-plan",
       "zoning_secondary_url": "",
-      "zoning_note": "Listing code A-1; Scio Township planning resources are a jurisdiction lead, not an authenticated parcel match. Verify split approvals and density before community development.",
+      "zoning_note": "Listing identifies A-1 and up to three homesites via proposed splits; approvals are not established.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
-      "ecovillage_lead": false,
+      "ecovillage_lead": true,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "H-08-19-300-005",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/s-parker-rd-ann-arbor-mi-48103/5717484",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. Listing reports Scio Township and up to three homesites via two proposed land splits; approvals not confirmed."
     },
     {
       "id": "clio",
@@ -1518,13 +1619,17 @@
       "risk": "Verify wetlands, potential habitat agreement, building site and creek flow.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 13.76 acres and $99,000; Open field, upland hardwoods, lowland and wildlife pond."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/n-webster-rd-clio-mi-48420/5654375",
+          "finding": "Public listing evidence: active, $99,000, 13.76 advertised acres. Cache: last week. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1579,13 +1684,17 @@
       "risk": "Renovation costs, structural condition, flood exposure and creek flow.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 14 acres and $185,000; Existing house needing extensive work, outbuildings, stalls and former pasture."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/6225-e-ml-ave-kalamazoo-mi-49048/5710314",
+          "finding": "Public listing evidence: active, $185,000, 14 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1642,13 +1751,17 @@
       "risk": "Approximate acreage; lease, creek crossing, wetland, failing drain field and engineered septic need review.",
       "source": "Public listing",
       "url": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 30 acres and $750,000; Approx. 20 acres of advertised prime farmland under lease, existing house."
+        },
+        {
+          "url": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
+          "finding": "Public listing evidence: active, $750,000, 30 advertised acres. Cache: 2 weeks. Broker description expressly reports A-2 agricultural zoning in Superior Township. Not official parcel determination."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1664,15 +1777,15 @@
         "septic"
       ],
       "evidence_level": "listing",
-      "zoning_type": "unknown",
-      "zoning_text": "Not established",
-      "zoning_evidence": "not-disclosed",
+      "zoning_type": "agricultural",
+      "zoning_text": "A-2 Agricultural (broker listing)",
+      "zoning_evidence": "listing",
       "zoning_source": "https://www.coldwellbankerhomes.com/mi/ypsilanti/9625-geddes-rd/pid_73214244/",
-      "zoning_checked_at": "2026-12-14T02:26:07+00:00",
-      "zoning_jurisdiction": "",
+      "zoning_checked_at": "2026-12-14T03:18:29+00:00",
+      "zoning_jurisdiction": "Superior Township (broker listing)",
       "zoning_authority_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "zoning_secondary_url": "",
-      "zoning_note": "No explicit zoning designation found in retrieved listing text. Identify the municipality and obtain its official parcel zoning and use rules.",
+      "zoning_note": "Broker reports A-2 agricultural; verify exact parcel against official township zoning and use standards.",
       "ecovillage_compatible": null,
       "tiny_home_compatible": null,
       "multi_dwelling_compatible": null,
@@ -1703,13 +1816,17 @@
       "risk": "Verify both watercourse intersections, year-round flow, access and buildable land.",
       "source": "Public listing",
       "url": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853",
-      "date": "Listing evidence reviewed Dec 13, 2026; broker confirmation outstanding.",
-      "checked_at": "2026-12-13T21:35:11+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853",
           "finding": "Listing describes river or creek frontage/crossing; no independent parcel or flow verification. Advertised 24 acres and $249,000; Approx. 10 farmed acres, 6 grassland acres, 8 woodland acres."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/8-1-2-mile-rd-burlington-mi-49029/5515853",
+          "finding": "Public listing evidence: active, $249,000, 24 advertised acres. Cache: 4 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "flow_class": "creek-unknown",
@@ -1765,13 +1882,17 @@
       "risk": "Check wetland limits, farm lease, well and septic feasibility",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/decatur-mi-49045/5516645",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/decatur-mi-49045/5516645",
           "finding": "Page displays active, $449000, 80.7 acres. Tillable ground, timber, paved frontage, grid available. Pond; wetlands listed."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/decatur-mi-49045/5516645",
+          "finding": "Public listing evidence: active, $449,000, 80.7 advertised acres. Cache: 2 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -1805,13 +1926,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "80-10-013-004-60",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/decatur-mi-49045/5516645",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "skandia-carlshend",
@@ -1829,13 +1950,17 @@
       "risk": "Inspect older buildings, well and septic, confirm allowable uses",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/226-carlshend-rd-skandia-mi-49885/5717578",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/226-carlshend-rd-skandia-mi-49885/5717578",
           "finding": "Page displays active, $375000, 32 acres. Historic farmhouse, cleared fields, substantial livestock barn; new septic field reported. Well; surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/226-carlshend-rd-skandia-mi-49885/5717578",
+          "finding": "Public listing evidence: active, $375,000, 32 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -1895,13 +2020,17 @@
       "risk": "Verify creek permanence, wetland buffers, winter access and utilities",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/15367-airport-rd-ewen-mi-49925/5460314",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/15367-airport-rd-ewen-mi-49925/5460314",
           "finding": "Page displays active, $350000, 79 acres. About 55 tillable acres, 24 wooded, dwelling and workshops. Small creek along southern boundary."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/15367-airport-rd-ewen-mi-49925/5460314",
+          "finding": "Public listing evidence: active, $350,000, 79 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -1959,13 +2088,17 @@
       "risk": "Check recent parcel split, water yield, wastewater and livestock limits",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/15033-6-mile-rd-hersey-mi-49639/5674174",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/15033-6-mile-rd-hersey-mi-49639/5674174",
           "finding": "Page displays active, $299900, 33.1 acres. Two powered barns, fenced pasture, animal shelters and manufactured dwelling. Well listed; surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/15033-6-mile-rd-hersey-mi-49639/5674174",
+          "finding": "Public listing evidence: active, $299,900, 33.1 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2024,13 +2157,17 @@
       "risk": "Inspect house, pond and soil; check additional development permissions",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506",
           "finding": "Page displays active, $479900, 35.84 acres. Ranch house, pole barn, roughly equal tillable and woodland area. Pond."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506",
+          "finding": "Public listing evidence: active, $479,900, 35.84 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2065,13 +2202,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "AD0-118-2350-00",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/4905-wolf-creek-hwy-adrian-mi-49221/5706506",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "cornell-county426",
@@ -2089,13 +2226,17 @@
       "risk": "Under contract; no septic or connected electricity stated; verify occupancy and uses",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/3848-county-road-426-24th-rd-cornell-mi-49818/5267633",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/3848-county-road-426-24th-rd-cornell-mi-49818/5267633",
           "finding": "Page displays pending, $249500, 70 acres. About 40 acres fields/pasture, fenced land, greenhouse business and living quarters. Well; no surface water documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/3848-county-road-426-24th-rd-cornell-mi-49818/5267633",
+          "finding": "Public listing evidence: pending, $249,500, 70 advertised acres. Cache: yesterday. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2156,13 +2297,17 @@
       "risk": "Inspect equestrian infrastructure, pond, well and permitted density",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/1717-e-hibbard-rd-owosso-mi-48867/5723111",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/1717-e-hibbard-rd-owosso-mi-48867/5723111",
           "finding": "Page displays active, $729000, 24 acres. Renovated dwelling, seven-stall barn and fenced pasture. Pond; well listed."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/1717-e-hibbard-rd-owosso-mi-48867/5723111",
+          "finding": "Public listing evidence: active, $729,000, 24 advertised acres. Cache: 3 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2221,13 +2366,17 @@
       "risk": "Verify water supply, wastewater, split rules and winter access",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/493-ne-county-road-571-kalkaska-mi-49646/5597331",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/493-ne-county-road-571-kalkaska-mi-49646/5597331",
           "finding": "Page displays active, $399500, 30 acres. Horse barn with paddocks, fenced orchard and garden, woods and meadow. Surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/493-ne-county-road-571-kalkaska-mi-49646/5597331",
+          "finding": "Public listing evidence: active, $399,500, 30 advertised acres. Cache: last month. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2281,33 +2430,40 @@
       "price": 425000,
       "status": "active",
       "type": "fallback",
-      "water": "Water features mentioned; type unverified",
+      "water": "Three spring-fed ponds (listing claim)",
       "evidence": "Listing page reviewed; advertised status, price and features only. No independent parcel or field verification.",
-      "assets": "Former farm with hay fields, open pasture and several large outbuildings",
-      "risk": "Verify water features, building condition, farm suitability and snow access",
+      "assets": "Hay fields, pasture, small mixed-fruit orchard, farmhouse and substantial barns/outbuildings.",
+      "risk": "Verify pond water supply, building condition, agricultural soils and winter access.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/e4446-orchard-rd-ironwood-mi-49938/5405508",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/e4446-orchard-rd-ironwood-mi-49938/5405508",
           "finding": "Page displays active, $425000, 40 acres. Former farm with hay fields, open pasture and several large outbuildings. Water features mentioned; type unverified."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/e4446-orchard-rd-ironwood-mi-49938/5405508",
+          "finding": "Public listing evidence: active, $425,000, 40 advertised acres. Cache: today. Listing expressly describes three spring-fed ponds, small orchard with apple/pear/plum trees and grapevines. Spring-fed ponds do not prove flowing stream frontage."
         }
       ],
       "site_types": [
         "farm",
         "livestock",
-        "homestead"
+        "homestead",
+        "orchard"
       ],
       "features": [
         "house",
         "barn",
         "fields",
-        "pasture"
+        "pasture",
+        "pond",
+        "fruit"
       ],
-      "flow_class": "undocumented",
+      "flow_class": "pond-only",
       "evidence_level": "listing",
       "lat": 46.5434,
       "lon": -90.1903,
@@ -2352,13 +2508,17 @@
       "risk": "Assess wetlands, well capacity, soil quality and building constraints",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234",
           "finding": "Page displays active, $359900, 34.64 acres. Fruit and nut trees, garden beds, chicken coop, about 10 tillable acres. Well reported; mapped wetland status unverified."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234",
+          "finding": "Public listing evidence: active, $359,900, 34.64 advertised acres. Cache: 2 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2395,13 +2555,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "07092191001000",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/17100-s-fowler-rd-henderson-mi-48841/5699234",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "ewen-hall",
@@ -2419,13 +2579,17 @@
       "risk": "Verify livestock capacity, water supply and any deed restrictions",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629",
           "finding": "Page displays active, $499000, 26.24 acres. Garden, fenced animal areas, sizable barn and dwelling. Well listed; surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629",
+          "finding": "Public listing evidence: active, $499,000, 26.24 advertised acres. Cache: last month. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2460,13 +2624,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "11-231-005-10",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/12676-hall-rd-ewen-mi-49925/5662629",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries."
     },
     {
       "id": "berlin-belle-river",
@@ -2484,13 +2648,17 @@
       "risk": "Verify parcel extent, zoning, any splits and water rights",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/13847-belle-river-rd-berlin-township-mi-48002/5724268",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/13847-belle-river-rd-berlin-township-mi-48002/5724268",
           "finding": "Page displays active, $845000, 45 acres. About 65% tillable, two fenced pastures, animal barn and powered workshop. Well listed; river road name is not frontage evidence."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/13847-belle-river-rd-berlin-township-mi-48002/5724268",
+          "finding": "Public listing evidence: active, $845,000, 45 advertised acres. Cache: 3 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2551,13 +2719,17 @@
       "risk": "Verify well and septic, manure management and equipment exclusions",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/6265-windsor-hwy-potterville-mi-48876/5717074",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/6265-windsor-hwy-potterville-mi-48876/5717074",
           "finding": "Page displays active, $489900, 34.45 acres. Working livestock farm, 8-9 pasture acres, 18-20 hay acres, two barns. Surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/6265-windsor-hwy-potterville-mi-48876/5717074",
+          "finding": "Public listing evidence: active, $489,900, 34.45 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2616,13 +2788,17 @@
       "risk": "Confirm crop arrangements, septic feasibility, soils and access",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/12593-e-clay-rd-goetzville-mi-49736/5247909",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/12593-e-clay-rd-goetzville-mi-49736/5247909",
           "finding": "Page displays active, $242000, 80 acres. About 45 tillable hay acres, mixed woods, garage and barn. Drilled well; river public access nearby, not frontage."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/12593-e-clay-rd-goetzville-mi-49736/5247909",
+          "finding": "Public listing evidence: active, $242,000, 80 advertised acres. Cache: 4 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2680,13 +2856,17 @@
       "risk": "Check legal boundaries, floodway, wetlands and buildable upland",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/marcellus-mi-49067/5715975",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/marcellus-mi-49067/5715975",
           "finding": "Page displays active, $549000, 79.54 acres. Agricultural ground, wooded cover and rolling terrain; two parcel IDs listed. Rocky River named in listing legal description."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/marcellus-mi-49067/5715975",
+          "finding": "Public listing evidence: active, $549,000, 79.54 advertised acres. Cache: yesterday. 79.54 advertised; legal descriptions approximate 77 + 3 acres. Two reported parcel identifiers; confirm surveyed extent."
         }
       ],
       "site_types": [
@@ -2719,13 +2899,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "14-050-026-001-01; 14-050-026-001-10",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/marcellus-mi-49067/5715975",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. 79.54 advertised; legal descriptions approximate 77 + 3 acres. Two reported parcel identifiers; confirm surveyed extent."
     },
     {
       "id": "ellington-dodge",
@@ -2737,19 +2917,23 @@
       "price": 49900,
       "status": "active",
       "type": "fallback",
-      "water": "Surface water not documented",
+      "water": "Well reported; surface water not documented",
       "evidence": "Listing page reviewed; advertised status, price and features only. No independent parcel or field verification.",
       "assets": "Small off-grid dwelling with reported solar array",
-      "risk": "Verify potable water, wastewater, electrical safety and legal habitation",
+      "risk": "Advertised 2.4 acres vs 7.62 in legal description; verify split, water, wastewater and lawful occupancy.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/1935-n-dodge-rd-ellington-township-mi-48729/5699426",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/1935-n-dodge-rd-ellington-township-mi-48729/5699426",
           "finding": "Page displays active, $49900, 2.4 acres. Small off-grid dwelling with reported solar array. Surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/1935-n-dodge-rd-ellington-township-mi-48729/5699426",
+          "finding": "Public listing evidence: active, $49,900, 2.4 advertised acres. Cache: 4 days. Advertises 2.4 acres, legal description states 7.62 acres after a split. Well and septic are advertised. Verify split and certificate of occupancy."
         }
       ],
       "site_types": [
@@ -2758,7 +2942,9 @@
       ],
       "features": [
         "house",
-        "solar"
+        "solar",
+        "well",
+        "septic"
       ],
       "flow_class": "undocumented",
       "evidence_level": "listing",
@@ -2786,8 +2972,8 @@
       "parcel_id_source": "https://www.homes.com/property/1935-n-dodge-rd-ellington-township-mi/24shm6cldx1d5/",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "https://www.ellingtontownship.org/",
-      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
-      "parcel_findings": "Official township site confirms active zoning proceedings and ordinance updates. Obtain parcel's current district and lawful permanent occupancy of advertised tiny house."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Official township site confirms active zoning proceedings and ordinance updates. Obtain parcel's current district and lawful permanent occupancy of advertised tiny house. Listing legal description states 7.62 acres versus 2.4 advertised; reconcile split."
     },
     {
       "id": "traverse-center",
@@ -2805,13 +2991,17 @@
       "risk": "Inspect tree health, irrigation, spray history and agricultural restrictions",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/center-rd-traverse-city-mi-49686/5711667",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/center-rd-traverse-city-mi-49686/5711667",
           "finding": "Page displays active, $750000, 34.83 acres. Established orchard, open acreage and road frontage. Surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/center-rd-traverse-city-mi-49686/5711667",
+          "finding": "Public listing evidence: active, $750,000, 34.83 advertised acres. Cache: 6 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2867,13 +3057,17 @@
       "risk": "Confirm legal year-round access, energy storage and permits",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/39424-w-copperhead-rd-paradise-mi-49768/5532802",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/39424-w-copperhead-rd-paradise-mi-49768/5532802",
           "finding": "Page displays active, $279000, 40 acres. Remote maple woodland with solar-powered cabin. Well and septic reported; surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/39424-w-copperhead-rd-paradise-mi-49768/5532802",
+          "finding": "Public listing evidence: active, $279,000, 40 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -2932,13 +3126,17 @@
       "risk": "Prior regulated agricultural use; verify zoning, permits, equipment and remediation needs",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
           "finding": "Page displays active, $318000, 5 acres. Equipped 3,360 sq ft greenhouse, propagation area and 400A service. High-capacity well and irrigation reported."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
+          "finding": "Public listing evidence: active, $318,000, 5 advertised acres. Cache: last month. Structured acreage 5; narrative 5.014. No change to filter acreage, verify exact parcel."
         }
       ],
       "site_types": [
@@ -2972,13 +3170,13 @@
       "ecovillage_lead": false,
       "tiny_home_lead": false,
       "multi_dwelling_lead": false,
-      "parcel_ids": "",
-      "parcel_stage": "not-started",
-      "parcel_id_source": "",
+      "parcel_ids": "009-007-100-08",
+      "parcel_stage": "id-reported",
+      "parcel_id_source": "https://www.landsearch.com/properties/5089-e-harrison-rd-walkerville-mi-49459/5585624",
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
-      "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Reported in public listing data; confirm all conveyed parcel IDs and official boundaries. Structured acreage 5; narrative 5.014. No change to filter acreage, verify exact parcel."
     },
     {
       "id": "climax-42nd",
@@ -2996,13 +3194,17 @@
       "risk": "Inspect historic structures, well and septic; confirm commercial and housing uses",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396",
           "finding": "Page displays active, $625000, 20 acres. Farmhouse, indoor riding space, workshop, barns and greenhouse. Well listed; surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/6540-s-42nd-st-climax-mi-49034/5506396",
+          "finding": "Public listing evidence: active, $625,000, 20 advertised acres. Cache: 4 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3063,13 +3265,17 @@
       "risk": "Verify tiny-home occupancy, rental claims, plumbing and expansion approvals",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
           "finding": "Page displays active, $199000, 19.8 acres. Tiny home, solar battery system, RV pad and fruit plantings. Solar-powered well; surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/3563-sw-inman-rd-south-boardman-mi-49680/5609071",
+          "finding": "Public listing evidence: active, $199,000, 19.8 advertised acres. Cache: 2 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3130,13 +3336,17 @@
       "risk": "Verify drinking water, sanitary system, road access and legal habitation",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/2082-lowry-ln-comins-mi-48619/5654976",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/2082-lowry-ln-comins-mi-48619/5654976",
           "finding": "Page displays active, $125000, 8.97 acres. Solar and generator cabin on rural acreage. Water tank and drywell reported; no potable well established."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/2082-lowry-ln-comins-mi-48619/5654976",
+          "finding": "Public listing evidence: active, $125,000, 8.97 advertised acres. Cache: last month. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3184,7 +3394,7 @@
       "county": "Mecosta",
       "area": "West Central",
       "acres": 5,
-      "price": 325000,
+      "price": 299900,
       "status": "active",
       "type": "fallback",
       "water": "Seasonal pond; private water listed",
@@ -3193,13 +3403,25 @@
       "risk": "Solar claim applies to coop; verify water source, pond seasonality and permits",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/531-truman-rd-barryton-mi-49305/5575898",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Nov 24 price change; public sources checked Dec 13, 2026.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/531-truman-rd-barryton-mi-49305/5575898",
           "finding": "Page displays active, $325000, 5 acres. Dwelling, solar-powered chicken coop, water treatment and fiber internet. Seasonal pond; private water listed."
+        },
+        {
+          "url": "https://www.redfin.com/MI/Barryton/531-Truman-Rd-49305/home/172070031",
+          "finding": "Public listing evidence: active, $299,900, 5 advertised acres. Cache: last week / today (search results); older full page 2 months. Older LandSearch page shows $325,000; indexed Redfin/Trulia history reports $299,900 on Nov 24 and newer Coldwell Banker city inventory corroborates active $299,900. Direct newer detail fetch was inaccessible, so mark as newer indexed-source reconciliation, not live broker confirmation."
+        },
+        {
+          "url": "https://www.trulia.com/home/531-truman-rd-barryton-mi-49305-319928600",
+          "finding": "Older LandSearch page shows $325,000; indexed Redfin/Trulia history reports $299,900 on Nov 24 and newer Coldwell Banker city inventory corroborates active $299,900. Direct newer detail fetch was inaccessible, so mark as newer indexed-source reconciliation, not live broker confirmation."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/city/mi/barryton",
+          "finding": "Older LandSearch page shows $325,000; indexed Redfin/Trulia history reports $299,900 on Nov 24 and newer Coldwell Banker city inventory corroborates active $299,900. Direct newer detail fetch was inaccessible, so mark as newer indexed-source reconciliation, not live broker confirmation."
         }
       ],
       "site_types": [
@@ -3238,7 +3460,8 @@
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "",
       "parcel_reviewed_at": "",
-      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility."
+      "parcel_findings": "Identify official tax parcels and governing zoning district before assigning legal compatibility.",
+      "extra": "https://www.redfin.com/MI/Barryton/531-Truman-Rd-49305/home/172070031"
     },
     {
       "id": "copemish-valencourt",
@@ -3256,13 +3479,17 @@
       "risk": "Confirm crop lease, water supply, soil health and building eligibility",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/23490-valencourt-rd-copemish-mi-49625/5562415",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-13T22:10:29+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/23490-valencourt-rd-copemish-mi-49625/5562415",
           "finding": "Page displays active, $400000, 80 acres. Corn ground in agricultural use; grid power advertised available. Surface water not documented."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/23490-valencourt-rd-copemish-mi-49625/5562415",
+          "finding": "Public listing evidence: active, $400,000, 80 advertised acres. Cache: last month. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3314,16 +3541,20 @@
       "water": "Water well; river nearby, not verified frontage",
       "evidence": "Public listing observed; price, acreage and characteristics are advertised, not independently verified.",
       "assets": "Woodland; existing residence, yurt, bathhouse, solar and livestock pens",
-      "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
+      "risk": "168 advertised acres vs 157.97 in legal description; reconcile extent, permanent dwelling rights and wastewater.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
           "finding": "Advertised for sale at $899900, 168 acres. Woodland; existing residence, yurt, bathhouse, solar and livestock pens."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/9239-e-8-mile-rd-luther-mi-49656/5680034",
+          "finding": "Public listing evidence: active, $899,900, 168 advertised acres. Cache: yesterday. Advertises 168 acres, legal description states 157.97 acres. Listing also mentions a possible 50-acre retreat option. Do not substitute acreage without identifying conveyance parcels."
         }
       ],
       "site_types": [
@@ -3384,13 +3615,17 @@
       "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
           "finding": "Advertised for sale at $70000, 10.1 acres. Wooded tract with trailer and access easement; adjoining 5-acre option reported."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/doerr-rd-mancelona-mi-49659/5718913",
+          "finding": "Public listing evidence: active, $70,000, 10.1 advertised acres. Cache: today. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3443,13 +3678,17 @@
       "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
           "finding": "Advertised for sale at $280000, 40 acres. Partly wooded city acreage; creek reported; near town services."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/washington-st-perry-mi-48872/5721187",
+          "finding": "Public listing evidence: active, $280,000, 40 advertised acres. Cache: 4 days. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3503,13 +3742,17 @@
       "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
           "finding": "Advertised for sale at $875000, 10.76 acres. Level wooded city development site with public utilities advertised."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/552-3rd-st-fennville-mi-49408/4861997",
+          "finding": "Public listing evidence: active, $875,000, 10.76 advertised acres. Cache: 3 months. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3557,17 +3800,21 @@
       "type": "fallback",
       "water": "Private water; surface water not documented",
       "evidence": "Public listing observed; price, acreage and characteristics are advertised, not independently verified.",
-      "assets": "Home, cleared land and garden; multi-generational compound marketed",
-      "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
+      "assets": "Main house plus two additional homes, barn, sheds, garden and pool reported.",
+      "risk": "29 advertised acres vs 18.13 in legal description; establish all conveyed parcels and lawful occupancy of three homes.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/10590-silsby-rd-roscommon-mi-48653/5636244",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/10590-silsby-rd-roscommon-mi-48653/5636244",
           "finding": "Advertised for sale at $749900, 29 acres. Home, cleared land and garden; multi-generational compound marketed."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/10590-silsby-rd-roscommon-mi-48653/5636244",
+          "finding": "Public listing evidence: active, $749,900, 29 advertised acres. Cache: today. Advertises 29 acres and three homes, but supplied legal description covers 18.13 acres. All parcels and legal dwelling status require confirmation."
         }
       ],
       "site_types": [
@@ -3605,8 +3852,8 @@
       "parcel_id_source": "https://www.trulia.com/home/10590-silsby-dr-roscommon-mi-48653-331364551",
       "parcel_lookup_url": "https://www.roscommoncounty.net/316/Online-Services",
       "parcel_rule_url": "https://ausabletownshipmi.com/category/plan-zone/",
-      "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
-      "parcel_findings": "Listing reports abbreviated IDs 0010020020080, & 0010, & 0060; do not expand shorthand without official records. Broker identifies Au Sable Township; township maintains zoning proceedings. Match all three advertised dwellings to parcel IDs and lawful occupancy."
+      "parcel_reviewed_at": "2026-12-14T03:18:29+00:00",
+      "parcel_findings": "Listing reports abbreviated IDs 0010020020080, & 0010, & 0060; do not expand shorthand without official records. Broker identifies Au Sable Township; township maintains zoning proceedings. Match all three advertised dwellings to parcel IDs and lawful occupancy. Listing legal description covers 18.13 acres versus 29 advertised; verify all parcels."
     },
     {
       "id": "frederic-old27",
@@ -3624,13 +3871,17 @@
       "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
           "finding": "Advertised for sale at $399900, 25.58 acres. Existing campground, home/apartment, cabin, water and sanitation infrastructure."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/4066-n-old-27-frederic-mi-49733/5567235",
+          "finding": "Public listing evidence: active, $399,900, 25.58 advertised acres. Cache: last week. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3687,13 +3938,17 @@
       "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Public listing checked Dec 13, 2026; cached sources may lag MLS.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
           "finding": "Advertised for sale at $371500, 8.04 acres. Campground and lodging complex with cabins and shared sanitation."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/13544-caberfae-hwy-wellston-mi-49689/5262892",
+          "finding": "Public listing evidence: active, $371,500, 8.04 advertised acres. Cache: 2 weeks. Advertised address, price, acreage and sale status agree with the stored record in the retrieved listing snapshot; other legal and physical claims remain unverified."
         }
       ],
       "site_types": [
@@ -3750,13 +4005,25 @@
       "risk": "Confirm parcel, district, density, permits, deed restrictions, access and sanitation before purchase.",
       "source": "LandSearch / listing broker",
       "url": "https://www.landsearch.com/properties/7692-rossman-rd-kingston-township-mi-48741/5633028",
-      "date": "Listing observed Dec 13, 2026; source may be cached.",
-      "checked_at": "2026-12-14T02:26:07+00:00",
+      "date": "Nov 7 price change; public sources checked Dec 13, 2026.",
+      "checked_at": "2026-12-14T03:18:29+00:00",
       "check_outcome": "checked",
       "verification_sources": [
         {
           "url": "https://www.landsearch.com/properties/7692-rossman-rd-kingston-township-mi-48741/5633028",
           "finding": "Advertised for sale at $725000, 19.96 acres. Two homes, pasture, livestock barn and gathering structure reported."
+        },
+        {
+          "url": "https://www.compass.com/homedetails/7692-Rossman-Rd-Kingston-MI-48741/2JZCUE_pid/",
+          "finding": "Public listing evidence: active, $725,000, 19.96 advertised acres. Cache: last week / 2 weeks (search results); older full page last month. Original listing detail fetch inaccessible. Older Compass detail shows $799,000, 19.96 acres, same combined offering, and parcel ID. Newer indexed Compass price history dates $725,000 to Nov 7; Coldwell Banker city inventory shows active $725,000. Companion 7686 listing is the same offering; do not duplicate. Price reconciled from indexed evidence."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/city/mi/kingston",
+          "finding": "Original listing detail fetch inaccessible. Older Compass detail shows $799,000, 19.96 acres, same combined offering, and parcel ID. Newer indexed Compass price history dates $725,000 to Nov 7; Coldwell Banker city inventory shows active $725,000. Companion 7686 listing is the same offering; do not duplicate. Price reconciled from indexed evidence."
+        },
+        {
+          "url": "https://www.reinhartrealtors.com/MI/Tuscola/Kingston/7686-Rossman-Road-Kingston-MI-48741/20261084549-MIRC",
+          "finding": "Original listing detail fetch inaccessible. Older Compass detail shows $799,000, 19.96 acres, same combined offering, and parcel ID. Newer indexed Compass price history dates $725,000 to Nov 7; Coldwell Banker city inventory shows active $725,000. Companion 7686 listing is the same offering; do not duplicate. Price reconciled from indexed evidence."
         }
       ],
       "site_types": [
@@ -3799,11 +4066,12 @@
       "parcel_lookup_url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels",
       "parcel_rule_url": "https://www.tuscolacounty.org/planning/",
       "parcel_reviewed_at": "2026-12-14T03:08:01+00:00",
-      "parcel_findings": "Listing refers to companion 7686 Rossman listing for legal description. Establish all conveyance parcels and whether both homes are approved permanent dwellings; special lodging uses not transferable by assumption."
+      "parcel_findings": "Listing refers to companion 7686 Rossman listing for legal description. Establish all conveyance parcels and whether both homes are approved permanent dwellings; special lodging uses not transferable by assumption.",
+      "extra": "https://www.compass.com/homedetails/7692-Rossman-Rd-Kingston-MI-48741/2JZCUE_pid/"
     }
   ],
   "partial_research": {
-    "observed_at": "2026-12-14T02:26:07+00:00",
+    "observed_at": "2026-12-14T03:18:29+00:00",
     "prior_same_day_reused": 28,
     "new_records": [
       "decatur-cr352",
@@ -3911,7 +4179,7 @@
         ]
       }
     ],
-    "limitations": "Partial listing and zoning research; parcel geometry and lawful housing compatibility remain unresolved.",
+    "limitations": "Public listing audit complete at snapshot level; cached sources, official parcel matching, GIS and legal compatibility remain unresolved.",
     "zoning_screen": {
       "prior": 52,
       "new": 8,
@@ -3921,6 +4189,12 @@
       "observed_at": "2026-12-14T03:08:01+00:00",
       "report": "data/research/2026-12-13-parcel-zoning-phase1.json",
       "reviewed": 12
+    },
+    "listing_audit": {
+      "observed_at": "2026-12-14T03:18:29+00:00",
+      "reviewed": 60,
+      "report": "data/research/2026-12-13-listing-audit.json",
+      "price_changes": 1
     }
   }
 }
