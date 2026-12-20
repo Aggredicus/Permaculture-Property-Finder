@@ -74,3 +74,23 @@ Filter by normalized zoning category, raw zoning text/code, and ecovillage, tiny
 ## Parcel zoning research phase 1
 
 Parcel progress filter, searchable parcel identifiers, county lookup and current-rule links, separate review timestamps and prioritized follow-up queue. Twelve priority leads screened; ten have reported identifiers (Perry has two), two have descriptions or incomplete identifiers. Dover jurisdiction unzoned status is confirmed by the county assessor directory; exact legal extent and housing rights remain unverified. Fennville current map reviewed, but older rezoning paperwork concerns a different parcel. No official parcel geometry matched or residential permission established. The other 48 records remain queued. All prior listing observations are unchanged.
+
+
+## Parcel Analysis Engine — development checkpoints
+
+Expand land discovery into Earth Care, People Care and Fair Share feasibility analysis, including zoning-first discovery. See the [full development roadmap and GIS resource catalog](PARCEL_ANALYSIS_ROADMAP.md). These checkpoints track the new engine, not existing partial research; check off only after implementation, evidence and acceptance tests.
+
+- [ ] **P01:** County GIS registry, address-to-parcel resolution and authoritative geometry.
+- [ ] **P02:** Unified parcel schema and portable .ppf exchange format.
+- [ ] **P03:** Environmental GIS acquisition and provenance.
+- [ ] **P04:** Terrain, hydrology, soils, ecology and solar analysis.
+- [ ] **P05:** Buildable-area geometry, setbacks, hazards and structure footprints.
+- [ ] **P06:** Use-specific zoning, approval pathways, policy and official contacts.
+- [ ] **P07:** Community scenarios, capacity, affordability and regional networks.
+- [ ] **P08:** Constraint optimization and preliminary site design.
+- [ ] **P09:** Zoning-first discovery and cross-tool integration.
+- [ ] **P10:** One-click analysis, due diligence reports, exports and release verification.
+
+Proposed pilot: Kent, Ottawa and Muskegon counties, followed by statewide expansion. Core resources: [ArcGIS parcel queries](https://developers.arcgis.com/python/latest/guide/part4-query-parcels/), [Michigan parcel directory](https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels), [USGS 3DEP](https://apps.nationalmap.gov/downloader/), [NRCS soils](https://sdmdataaccess.nrcs.usda.gov/), [FEMA](https://msc.fema.gov/), [National Wetlands Inventory](https://www.fws.gov/program/national-wetlands-inventory), [Michigan EGLE](https://www.michigan.gov/egle/maps-data), [Overture Maps](https://overturemaps.org/), and the full catalog in the roadmap. These are candidate sources, not verified integrations.
+
+Preserve existing research gates, explicit unknowns and independent verification dates. GIS screening is not a survey, permit or guarantee of development feasibility.
