@@ -6,6 +6,19 @@ For local development, run `python -m http.server 8000` from the repository root
 
 An open, agent-driven land research tool for permaculture, regenerative farms, homesteads, ecological restoration and intentional communities. The current inventory is Michigan-focused and listing evidence is not independently verified.
 
+## Find land for a community
+
+Choose **Explore village sites** or select a teaching farm, appropriate technology site or housing cooperative under **Community model**. Adjust households, target gross acres and an optional purchase budget per household. Each starting model is editable. The village example starts with three households on at least eight gross acres. These are example preferences.
+
+1. Open **Edit priorities**. Mark features essential, preferred or irrelevant under Earth Care, People Care and Fair Share. Use **Status** to show only advertised sites. The existing Min acres and Max price filters remove results. The model's acreage and budget targets flag conflicts so you can still inspect them.
+2. Choose **Community priorities** to rank by known conflicts last, advertised availability first, fewer unresolved checks, more essential signals, more total signals and lower equal price share. A signal counts once per criterion from inventory tags or a visit observation. Missing tags leave the feature unknown. The feature screens exclude conflicts. They cannot confirm a legal right or predict community success.
+3. Open **Evidence & visit questions** on a card. Check the parcel and rules, assess productive land, shared facilities, water and wastewater, then record observations about quiet space, learning areas, material reuse and public connections. An essential visit concern flags a conflict. Observations follow the listing in this browser across scenarios. Change a field to Unknown to clear it.
+4. Save a named search in **More filters & saved searches**. Use the map, comparison table or **Saved** to compare leads. The results **CSV** includes model settings, unresolved checks, visit observations and questions. Review before sharing. PDF briefs include a compact screen. Saved-filter JSON contains preferences only.
+
+One permanent home per household is assumed. Equal shares divide the advertised asking price only, excluding closing costs, financing and infrastructure. Historical or pending prices do not supply a current share. Gross land area includes constrained land. A broad housing designation cannot establish an exact permitted home count. Verify the applicable district, current use rules, access, service capacity and occupancy with the relevant authorities. Listing observations have their own dates. This feature does not refresh source data.
+
+For local checks also run `node --test tests/test_community.cjs`, `node tests/test_brief.cjs` and `python tests/browser_smoke.py` with Chrome available.
+
 ## Search and filtering
 
 Choose project shortcuts or presets for food production, homesteads, nurseries, woodland, conservation, energy-ready land, restoration and communities. General presets do not require surface water; optional advanced water configuration filters remain available. Combine price range, acreage range, price per acre, county, region, status, waterway type, text and shortlist. Save named custom filters locally; load, delete, export and import JSON. The comparison table and map follow the current filters. Display filters never alter repository research criteria or inventory. The interactive map uses Leaflet 1.9.4 with OpenStreetMap, USGS topographic and USGS aerial basemaps; no API key is required. Locality markers are approximate, not a survey.
