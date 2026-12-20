@@ -51,6 +51,9 @@ All checkpoints below are proposed; mark complete only with linked implementatio
 - Acceptance: restrictive zoning despite excellent ecology, mailing-city mismatch, conflicting listing, foundation vs wheels, supportive plan without enacted rule, discretionary process without eligibility, delegated authority, stale sources and unknown essential requirements.
 
 ### P07 — Community capacity and affordability
+
+**Partial implementation** · The [community screen](README.md#find-land-for-a-community) uses inventory tags, equal purchase shares and local visit observations. See [scenario tests](tests/test_community.cjs) and [browser tests](tests/browser-smoke.js). Official parcel matches, service capacity, regional source integration, use-specific approvals and cost modeling remain open.
+
 - [ ] User scenarios with essential/preferred/irrelevant requirements, household count, housing types, agriculture, shared infrastructure and activities.
 - [ ] Separate physical capacity, legal feasibility, approval pathways, infrastructure barriers, policy alignment and regional connectivity. Unknown essential requirements remain flagged; ecological score cannot override legal barriers.
 - [ ] Model water, wastewater, access, emergency routes, utilities and costs using sourced estimates/ranges; no invented prices. Evaluate deed restrictions, covenants, title and easements as unknown until verified.

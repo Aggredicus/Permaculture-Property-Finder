@@ -24,6 +24,7 @@ function renderPage(p,page,total){
  const stats=[['ASKING PRICE',fmt(p.price)],['ACREAGE',Number.isFinite(p.acres)?p.acres.toLocaleString('en-US')+' ac':'Unknown'],['PRICE / ACRE',p.price!=null&&p.acres>0?fmt(p.price/p.acres):'Unknown']];
  stats.forEach((v,i)=>{const x=36+i*184;rect(x,605,172,52,colors.sage);text(x+10,639,v[0],8,true,colors.muted);text(x+10,618,shortened(v[1],18,150),18,true)});
  const sections=[
+  ...(p.screen?[['COMMUNITY SCREEN / ESTIMATES ONLY',p.screen]]:[]),
   ['WATER & LANDSCAPE',p.water+' | '+p.flowLabel],
   ['DESIGN OPPORTUNITIES',p.vision],
   ['ZONING & HOUSING', (p.zoning_text||'Unknown')+' / '+(p.zoning_evidence||'unverified')+'; Eco: '+legalStatus(p,'ecovillage')+'; Tiny: '+legalStatus(p,'tiny_home')+'; Multi: '+legalStatus(p,'multi_dwelling')],
