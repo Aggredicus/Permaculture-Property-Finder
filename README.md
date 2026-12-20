@@ -18,12 +18,16 @@ Fork, edit queries/ecovillage.json, and ask an authorized research agent to read
 
 ### GitHub Pages deployment
 
-In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. The `Build and deploy atlas` workflow tests and regenerates the HTML, checks that the committed snapshot is reproducible, stages only `index.html` and `assets/atlas.js`, and deploys from the default branch. It can also be run manually from Actions after merging. Pull requests and other branches build without deployment credentials. Restrict the `github-pages` environment to the default branch. Forks can enable Pages independently; no external API key is needed for publication. Research freshness remains a separate required pre-merge check; an unverified seed remains visibly unverified.
+In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. The `Build and deploy atlas` workflow tests and regenerates the HTML, checks that the committed snapshot is reproducible, stages the generated page and its local scripts, and deploys from the default branch. It can also be run manually from Actions after merging. Pull requests and other branches build without deployment credentials. Restrict the `github-pages` environment to the default branch. Forks can enable Pages independently; no external API key is needed for publication. Research freshness remains required for data and query changes; an unverified seed remains visibly unverified.
 
 
-The validation workflow runs on pull requests and merge groups. Bootstrap is explicitly separate from evidence freshness: an imported seed is not verified. After the first merge configure main branch rules to require maintainer review and the property-freshness check; the gate deliberately fails for stale or missing evidence. A passing ordinary PR check can age; enable merge queue where supported or rerun immediately before merging.
+The validation workflow runs on pull requests and merge groups. Bootstrap is explicitly separate from evidence freshness: an imported seed is not verified. After the first merge configure main branch rules to require maintainer review and the property-freshness check; the gate deliberately fails for stale or missing evidence on research changes. A passing ordinary PR check can age; enable merge queue where supported or rerun immediately before merging.
 
 The optional scheduled research-request workflow opens or updates an issue for a visiting agent, not a fake research report. An actual provider integration still needs an authorized web/GIS-capable agent or service; Actions alone cannot perform comprehensive searches. Never execute untrusted fork code with provider secrets. Scheduled Actions in forks may need enabling manually.
+
+### Which changes need fresh listings?
+
+The required `property-freshness` job reads the full Git diff for PRs and merge groups. Root and docs Markdown get integrity checks. Application code and regenerated pages get regression tests, including a check that the HTML matches the database. Agent instructions, CI and validator changes require policy tests. All PRs retain the build and test checks. Data, research archives, queries and unclassified paths also require the full evidence gate, even in mixed changes. Manual runs default to full verification. Daily refresh requests continue independently. A green software check makes no claim about listing age.
 
 ## Development
 
@@ -63,7 +67,7 @@ A simulated inventory-based walkthrough found hidden multiple-waterway restricti
 
 ## Daily listing freshness and merge workflow
 
-Each property is checked once per Michigan calendar day. `python tools/atlas.py review-plan` reports reusable observations and due records. The complete research gate accepts unchanged same-day observations and rejects stale/modified reused evidence. A push to main (including a merge), daily schedule, or manual trigger recalculates the review plan and opens/updates a research request for outstanding work. The workflow does not scrape MLS sites or impersonate an evidence provider. An authorized agent or licensed data provider is required to actually fetch and update listings; configure required status checks in repository settings to enforce the gate before merge. No provider integration is configured yet.
+Each property is checked once per Michigan calendar day. `python tools/atlas.py review-plan` reports reusable observations and due records. The complete research gate accepts unchanged same-day observations and rejects stale/modified reused evidence. A research-related push to main, daily schedule, or manual trigger recalculates the review plan and opens/updates a research request for outstanding work. The workflow does not scrape MLS sites or impersonate an evidence provider. An authorized agent or licensed data provider is required to actually fetch and update listings; configure required status checks in repository settings to enforce the gate before merge. No provider integration is configured yet.
 
 December 13 broader search adds 24 listing-backed candidates (23 advertised active, one pending), retains the earlier 28 same-day observations, and remains a partial evidence snapshot. The data is not live broker verification; GIS and full strategy research remain outstanding.
 

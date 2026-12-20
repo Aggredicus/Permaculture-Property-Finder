@@ -15,15 +15,23 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
+      - name: Classify changes and validate documentation
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: python tools/change_scope.py
       - name: Determine which observations need research
+        if: steps.scope.outputs.research != 'false'
         run: |
           python tools/atlas.py review-plan > "$RUNNER_TEMP/property-review.json"
           python -c "import json; d=json.load(open('$RUNNER_TEMP/property-review.json')); print('Same-day observations reused:',d['reused'],'; due:',len(d['due']))"
       - name: Request outstanding research
+        if: steps.scope.outputs.research != 'false'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}

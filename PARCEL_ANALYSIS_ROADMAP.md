@@ -74,7 +74,7 @@ All checkpoints below are proposed; mark complete only with linked implementatio
 - [ ] One-click parcel analysis and export: map, 3D terrain, environmental layers, constraints, capacity, evidence-linked zoning, contacts, approval pathways, preliminary layouts and due diligence questions.
 - [ ] PDF/CSV and portable project exports; source citations, data age, confidence, missing data, assumptions and limitations.
 - [ ] Unit/integration/browser tests, reproducible fixtures, live provider smoke tests where authorized, dependency/license review, privacy/security checks, performance and accessibility budgets.
-- [ ] Keep AGENTS.md research contract, full configured query and freshness gate intact; run existing unittest/build/gate workflow and obtain maintainer review before merge. Never stamp research as fresh without actual evidence.
+- [ ] Keep AGENTS.md research contract, full configured query and freshness gate intact; run tests and build, apply the full gate to research changes under the change policy and obtain maintainer review before merge. Never stamp research as fresh without actual evidence.
 - Acceptance: complete end-to-end pilot report with reproducible provenance and honest unresolved issues; no claim of legal approval or survey accuracy.
 
 ## GIS resource catalog
