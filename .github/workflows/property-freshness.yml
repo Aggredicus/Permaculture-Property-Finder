@@ -20,6 +20,7 @@ jobs:
       - run: python -m unittest discover -s tests
   property-freshness:
     needs: tests
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -29,7 +30,19 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
+      - name: Require successful validation tests
+        if: needs.tests.result != 'success'
+        run: exit 1
+      - name: Classify changes and validate documentation
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
+        run: python tools/change_scope.py
+      - name: Report unchanged research
+        if: steps.scope.outputs.research == 'false'
+        run: echo 'Research inputs unchanged. No freshness claim made.'
       - name: Check research snapshot
+        if: steps.scope.outputs.research != 'false'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
         run: |
