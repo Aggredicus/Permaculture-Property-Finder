@@ -224,7 +224,7 @@ function renderMap(list){const changed=list.map(p=>p.id).join(',')!==lastMapList
 function highlightSelection(id){selected=id;document.querySelectorAll('.property').forEach(el=>el.classList.toggle('selected-property',el.id==='p-'+id));for(const b of $('maplist').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.map===id))}
 function focusSelection(){const p=lastMapList.find(v=>v.id===selected),marker=markerById.get(selected);if(map&&p&&marker){map.invalidateSize();map.setView(marker.getLatLng(),position(p).precise?15:11,{animate:false});marker.openPopup()}}
 async function show(id){const p=lastMapList.find(v=>v.id===id);if(!p||!position(p))return;highlightSelection(id);$('map').scrollIntoView({block:'start',behavior:'auto'});if(!map&&!loading)await $('load-map').onclick();if(map&&selected===id)focusSelection()}
-$('load-map').onclick=async()=>{if(loading||map)return;loading=true;$('load-map').disabled=true;$('map-status').textContent='Loading map…';try{await loadLeaflet();$('map-placeholder').hidden=true;$('live-map').hidden=false;map=L.map('live-map',{scrollWheelZoom:false,worldCopyJump:false}).setView([44.5,-85.5],6);markerGroup=L.layerGroup().addTo(map);L.control.scale({imperial:true,metric:true}).addTo(map);switchLayer();renderMap(lastMapList);fitMap();if(selected)focusSelection();$('fit-map').disabled=false;$('close-map').disabled=false;requestAnimationFrame(()=>map&&map.invalidateSize())}catch(e){if(map){map.remove();map=null} $('live-map').hidden=true;$('map-placeholder').hidden=false;$('map-status').textContent='Interactive map could not load. External map links and all property filters still work.';$('load-map').disabled=false}finally{loading=false}};
+$('load-map').onclick=async()=>{if(loading||map)return;loading=true;$('load-map').disabled=true;$('map-status').textContent='Loading map…';try{await loadLeaflet();$('map-placeholder').hidden=true;$('live-map').hidden=false;map=L.map('live-map',{scrollWheelZoom:false,worldCopyJump:false}).setView([44.5,-85.5],6);markerGroup=L.layerGroup().addTo(map);L.control.scale({imperial:true,metric:true}).addTo(map);switchLayer();renderMap(lastMapList);fitMap();if(selected)focusSelection();if(reviewLot)displayReview();$('fit-map').disabled=false;$('close-map').disabled=false;requestAnimationFrame(()=>map&&map.invalidateSize())}catch(e){if(map){map.remove();map=null} $('live-map').hidden=true;$('map-placeholder').hidden=false;$('map-status').textContent='Interactive map could not load. External map links and all property filters still work.';$('load-map').disabled=false}finally{loading=false}};
 $('close-map').onclick=()=>{if(map){map.remove();map=null;layer=null;markerGroup=null;markerById.clear()}$('live-map').hidden=true;$('map-placeholder').hidden=false;$('load-map').disabled=false;$('fit-map').disabled=true;$('close-map').disabled=true;renderMap(lastMapList)};
 $('fit-map').onclick=fitMap;$('map-mode').onchange=switchLayer;
 $('total').textContent=properties.length;$('active').textContent=properties.filter(p=>p.status==='active').length;$('strict-count').textContent=properties.filter(p=>p.status==='active'&&p.type==='strict').length;const priced=properties.filter(p=>p.status==='active'&&flowMatch(p,'flowing')&&p.price!=null);$('lowest-price').textContent=priced.length?money(Math.min(...priced.map(p=>p.price))):'—';
@@ -275,3 +275,170 @@ function syncPDFScope(){
 $('pdf-scope').addEventListener('change',syncPDFScope);
 $('export-inventory-pdf').addEventListener('click',exportInventory);
 syncPDFScope();
+
+// BEGIN shared parcel-1
+// Parcel exchange 1.0. Source lives in Sacred-Geometry-Garden-Templates/shared.
+// County tax GIS for screening. No inference of surveyed lines or use permissions.
+const ParcelEngine=(()=>{
+  const version='parcel-1',provider='US-MI-081',endpoint='https://gis.kentcountymi.gov/agisprod/rest/services/ParcelsPublicView/FeatureServer/0/query';
+  const links=id=>({
+    'Parcel Mapper':'https://gis.kentcountymi.gov/public/publicviewerjs/'+(id?'index.html?ppn='+format(id):''),
+    'Property Search':'https://app.kentcountymi.gov/PropertySearch/appStart',
+    'Recorded deeds':'https://www.kentcountymi.gov/1892/Online-Deeds-Search'
+  });
+  const format=id=>id.replace(/^(..)(..)(..)(...)(...)$/,'$1-$2-$3-$4-$5');
+  const parts=g=>g?.type==='Polygon'?[g.coordinates]:g?.type==='MultiPolygon'?g.coordinates:[];
+  function geometryOK(g){
+    let count=0;
+    const polys=parts(g);
+    return Array.isArray(polys)&&polys.length>0&&polys.every(poly=>Array.isArray(poly)&&poly.length>0&&poly.every(r=>{
+      if(!Array.isArray(r)||r.length<4||(count+=r.length)>12000||
+         !r.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)&&p[0]>-86.2&&p[0]<-85&&p[1]>42.6&&p[1]<43.5))return false;
+      const [x,y]=r[0];
+      return x===r.at(-1)[0]&&y===r.at(-1)[1]&&Math.abs(r.slice(1).reduce((sum,[a,b],i)=>sum+(a-x)*(r[i][1]-y)-(b-y)*(r[i][0]-x),0))>1e-14;
+    }));
+  }
+  function valid(f){
+    const a=f?.properties;
+    return f?.type==='Feature'&&a?.schema===version&&a.provider===provider&&a.source===endpoint&&a.crs==='EPSG:4326'&&
+      typeof a.parcelId==='string'&&/^41\d{10}$/.test(a.parcelId)&&f.id===provider+'-'+a.parcelId&&
+      [a.street,a.city].every(x=>typeof x==='string'&&x.length<=110)&&[true,false,null].includes(a.condo)&&
+      (a.acres===null||Number.isFinite(a.acres)&&a.acres>=0)&&typeof a.retrieved==='string'&&Number.isFinite(Date.parse(a.retrieved))&&geometryOK(f.geometry);
+  }
+  function normalize(raw,when=new Date().toISOString()){
+    const a=raw.properties||{},clean=v=>String(v??'').trim(),parcelId=clean(a.PPN_TEXT);
+    const f={type:'Feature',id:provider+'-'+parcelId,geometry:raw.geometry,properties:{
+      schema:version,provider,parcelId,street:clean(a.PROPERTYADDRESS),city:clean(a.PROPADDRESSCITY),
+      acres:a.ACREAGE??null,condo:({yes:true,no:false})[clean(a.CONDO_FLAG).toLowerCase()]??null,
+      crs:'EPSG:4326',source:endpoint,retrieved:when,precision:'tax map',rights:'Check county terms before redistribution',records:links(parcelId)
+    }};
+    if(!valid(f))throw Error('Invalid county feature. Check Parcel Mapper.');
+    return f;
+  }
+  function where(q){
+    const id=q.replace(/[ -]/g,'');
+    if(/^41\d{10}$/.test(id))return "PPN_TEXT = '"+id+"'";
+    const names={STREET:'ST',AVENUE:'AVE',BOULEVARD:'BLVD',ROAD:'RD',LANE:'LN',DRIVE:'DR',COURT:'CT',CIRCLE:'CIR',PARKWAY:'PKWY',PLACE:'PL',NORTH:'N',EAST:'E',SOUTH:'S',WEST:'W',NORTHEAST:'NE',SOUTHEAST:'SE',NORTHWEST:'NW',SOUTHWEST:'SW'};
+    const w=q.trim().split(',')[0].toUpperCase().replaceAll('.','').split(/\s+/).map(v=>names[v]||v);
+    if(!/^\d{1,6}[A-Z]?$/.test(w[0])||!w[1]||w.length>16||!w.every(v=>/^[A-Z0-9-]{1,36}$/.test(v)))throw Error('Enter a numbered street or a 12-digit Kent County parcel ID.');
+    const i=w.findIndex((v,j)=>j>1&&['NE','NW','SE','SW','MI','MICHIGAN'].includes(v));
+    return "PROPERTYADDRESS LIKE '"+w.slice(0,i<0?w.length:i+Number(!w[i].startsWith('MI'))).join(' ')+"%'";
+  }
+  async function query(q,signal){
+    const params=new URLSearchParams({where:where(q),outFields:'PPN_TEXT,PROPERTYADDRESS,PROPADDRESSCITY,ACREAGE,CONDO_FLAG',outSR:4326,returnGeometry:true,f:'geojson',resultRecordCount:12});
+    const response=await fetch(endpoint+'?'+params,{signal,credentials:'omit',referrerPolicy:'no-referrer'});
+    if(!response.ok)throw Error('County service unavailable. Try Parcel Mapper.');
+    const data=await response.json();
+    if(!Array.isArray(data.features)||data.error)throw Error('County service returned no usable response.');
+    return data.features.slice(0,12).map(f=>normalize(f));
+  }
+  function inside([x,y],r){
+    let yes=false;
+    for(let i=0,j=r.length-1;i<r.length;j=i++){
+      const [a,b]=r[i],[c,d]=r[j];
+      if((b>y)!==(d>y)&&x<(c-a)*(y-b)/(d-b)+a)yes=!yes;
+    }
+    return yes;
+  }
+  // Single-ring footprint vs a parcel in the same coordinate system. Test edges
+  // and enclosed holes in addition to corners, including touching segments.
+  function relation(r,polys){
+    const side=([x,y],[u,v],[a,b])=>(u-x)*(b-y)-(v-y)*(a-x);
+    const hit=(a,b,c,d)=>Math.max(a[0],b[0])>=Math.min(c[0],d[0])&&Math.max(c[0],d[0])>=Math.min(a[0],b[0])&&Math.max(a[1],b[1])>=Math.min(c[1],d[1])&&Math.max(c[1],d[1])>=Math.min(a[1],b[1])&&side(a,b,c)*side(a,b,d)<=0&&side(c,d,a)*side(c,d,b)<=0;
+    for(const poly of polys)for(const ring of poly){
+      if(inside(ring[0],r))return 'Check edge';
+      for(let j=0;j<ring.length;j++)for(let i=0;i<r.length;i++)if(hit(r[i],r[(i+1)%r.length],ring[j],ring[(j+1)%ring.length]))return 'Check edge';
+    }
+    return polys.some(poly=>inside(r[0],poly[0])&&!poly.slice(1).some(h=>inside(r[0],h)))?'Inside':'Outside';
+  }
+  const label=f=>[f.properties.street,f.properties.city].filter(Boolean).join(', ')||'Unaddressed parcel';
+  const detail=f=>{const a=f.properties;return format(a.parcelId)+(a.acres===null?'':' · '+a.acres.toFixed(3)+' ac')+(a.condo?' · Condo':'')};
+  return Object.freeze({version,provider,endpoint,links,format,parts,valid,normalize,where,query,relation,label,detail});
+})();
+// Both applications provide their own map and storage callbacks.
+function parcelPanel(host,{get,choose,clear,review=()=>''}){
+  const P=ParcelEngine,root=host.attachShadow({mode:'open'});
+  root.innerHTML=`<style>
+    :host{display:block;color:#153e38;font:14px/1.45 system-ui;text-align:left}
+    input,button{box-sizing:border-box;background:#fff;color:inherit;border:1px solid #afc4bb;border-radius:9px;padding:9px;font:600 14px system-ui;min-height:42px;cursor:pointer}
+    input[type=search]{font:16px system-ui;flex:1;min-width:110px;cursor:text}
+    .row,nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}small{display:block;margin:6px 0}
+    a{color:#086659;font-size:13px;font-weight:650}nav{gap:12px}
+    #search{background:#136453;color:white}#matches{max-height:31vh;overflow:auto}
+    #matches button{display:block;text-align:left;width:100%;margin:4px 0}#msg{color:#82430e}
+    #active{background:#e5f1eb;border-radius:12px;padding:12px;margin:12px 0;overflow-wrap:anywhere}
+    #title{font-weight:700}#audit{margin-top:6px}
+  </style>
+  <label for="q">Kent County, MI · street or parcel ID</label>
+  <div class="row"><input type="search" id="q" maxlength="180" autocomplete="off" placeholder="4055 Maple St SW"><button id="search">Search</button></div>
+  <small>Search sends the street or ID to Kent County GIS. Check the city and parcel number before choosing.</small>
+  <div id="msg" role="status"></div><div id="matches"></div>
+  <div id="active" hidden><div id="title"></div><div id="detail"></div><small id="source"></small><div id="audit"></div>
+  <div class="row"><button id="view">View lot</button><button id="save">GeoJSON ↓</button><button id="remove">Remove</button></div></div>
+  <div class="row"><button id="open">Import parcel GeoJSON</button><input hidden id="file" type="file" accept=".json,.geojson"></div>
+  <nav></nav>
+  <small>Use the parcel number to check the legal description and records. Tax maps support planning only. Verify boundaries and building locations against a survey or as-built plan.</small>`;
+  const $=id=>root.getElementById(id),msg=t=>$('msg').textContent=t;
+  let request,sequence=0;
+  function reset(){sequence++;request?.abort();$('matches').replaceChildren();msg('')}
+  function update(q){
+    reset();const f=get();$('active').hidden=!f;
+    if(q!==undefined)$('q').value=q;
+    const nav=root.querySelector('nav');nav.replaceChildren();
+    for(const [title,url] of Object.entries(P.links(f?.properties.parcelId))){
+      const a=document.createElement('a');a.href=url;a.textContent=title+' ↗';a.target='_blank';a.rel='noopener noreferrer';nav.append(a);
+    }
+    if(!f)return;
+    $('title').textContent=P.label(f);$('detail').textContent=P.detail(f);
+    $('source').textContent='Kent County tax map · retrieved '+f.properties.retrieved.slice(0,10)+' · verify imported files independently';
+    $('audit').textContent=review(f);
+  }
+  function select(f){
+    try{choose(f);update(P.label(f))}catch(e){msg(e.message)}
+  }
+  function show(list){
+    msg(list.length?'Select the correct lot. Up to 12 candidates shown.':'No match. Try the house number and street name only.');
+    for(const f of list){
+      const b=document.createElement('button'),d=document.createElement('small');b.textContent=P.label(f);d.textContent=P.detail(f);
+      b.append(d);b.onclick=()=>select(f);$('matches').append(b);
+    }
+  }
+  async function search(){
+    reset();const token=sequence,ctrl=request=new AbortController(),timer=setTimeout(()=>ctrl.abort(),18000);
+    msg('Checking county parcels…');
+    try{const list=await P.query($('q').value.trim(),ctrl.signal);if(token===sequence)show(list)}
+    catch(e){if(token===sequence)msg(ctrl.signal.aborted?'Search timed out. Try Parcel Mapper.':e.message)}
+    finally{clearTimeout(timer)}
+  }
+  $('q').oninput=reset;$('q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();search()}};
+  $('search').onclick=search;$('view').onclick=()=>select(get());$('remove').onclick=()=>{clear();update('')};
+  $('save').onclick=()=>{
+    const f=get(),url=URL.createObjectURL(new Blob([JSON.stringify(f)],{type:'application/geo+json'})),a=document.createElement('a');
+    a.href=url;a.download=f.id+'.geojson';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
+  };
+  $('open').onclick=()=>$('file').click();
+  $('file').onchange=async()=>{
+    reset();const token=sequence,file=$('file').files[0];$('file').value='';if(!file)return;
+    try{
+      if(file.size>2e6)throw Error();
+      const f=JSON.parse(await file.text());if(token!==sequence)return;
+      if(!P.valid(f))throw Error();show([f]);msg('Imported file · check against the county record before selecting.');
+    }catch{if(token===sequence)msg('Choose a valid parcel-1 GeoJSON file under 2 MB.')}
+  };
+  update();return {update,reset,search};
+}
+// END shared parcel-1
+// Private map review only. Never promote listing attributes or jurisdiction.
+let reviewLot=null,reviewLayer=null;
+function displayReview(){
+ if(!map||!reviewLot)return;
+ reviewLayer?.remove();
+ reviewLayer=L.geoJSON(reviewLot.geometry,{interactive:false,smoothFactor:0,style:{color:'#bd6114',weight:4,fillOpacity:.08}}).addTo(map);
+ map.fitBounds(reviewLayer.getBounds(),{padding:[20,20],maxZoom:18,animate:false});
+}
+parcelPanel($('parcelHost'),{
+ get:()=>reviewLot,
+ choose(f){reviewLot=f;displayReview()},
+ clear(){reviewLot=null;reviewLayer?.remove();reviewLayer=null},
+ review(){return 'Load the map to view the lot. This separate review leaves listings and zoning status unchanged.'}
+});
