@@ -111,3 +111,9 @@ Expand land discovery into Earth Care, People Care and Fair Share feasibility an
 Proposed pilot: Kent, Ottawa and Muskegon counties, followed by statewide expansion. Core resources: [ArcGIS parcel queries](https://developers.arcgis.com/python/latest/guide/part4-query-parcels/), [Michigan parcel directory](https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf/tax-parcels), [USGS 3DEP](https://apps.nationalmap.gov/downloader/), [NRCS soils](https://sdmdataaccess.nrcs.usda.gov/), [FEMA](https://msc.fema.gov/), [National Wetlands Inventory](https://www.fws.gov/program/national-wetlands-inventory), [Michigan EGLE](https://www.michigan.gov/egle/maps-data), [Overture Maps](https://overturemaps.org/), and the full catalog in the roadmap. These are candidate sources, not verified integrations.
 
 Preserve existing research gates, explicit unknowns and independent verification dates. GIS screening is not a survey, permit or guarantee of development feasibility.
+
+### Parcel exchange pilot
+
+Under **Map → Parcel search**, search a numbered Kent County, Michigan street or parcel number, or import parcel-1 GeoJSON from Living Geometry. Select the correct lot and load the map to inspect it. Search sends the street prefix or parcel ID directly to the county on request. Local review and GeoJSON export do not modify the listing inventory, zoning evidence or saved shortlist. Tax maps are planning references. Check the linked county records and survey evidence before relying on boundaries.
+
+The module is embedded in assets/atlas.js for static deployment. Its canonical source is in the [Garden parcel modules](https://github.com/Aggredicus/Sacred-Geometry-Garden-Templates/tree/feature/rainfall-exports/shared). Run the sync script there against this checkout to update or verify both copies. Coverage is limited to Kent County and a single selected parcel. This implements part of P01 and P02.
