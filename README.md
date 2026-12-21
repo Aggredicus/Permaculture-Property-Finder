@@ -6,6 +6,16 @@ For local development, run `python -m http.server 8000` from the repository root
 
 An open, agent-driven land research tool for permaculture, regenerative farms, homesteads, ecological restoration and intentional communities. The current inventory is Michigan-focused and listing evidence is not independently verified.
 
+## Request new properties
+
+Select **Request New Properties** at the top of the finder. Enter a search area and optionally a price ceiling, minimum acreage and priorities. Only these fields go into the GitHub draft. Leave private information out of the URL and public issue. Sign in to GitHub, review the draft and choose **Create**. Follow the issue for replies.
+
+[Open request queue](https://github.com/Aggredicus/Permaculture-Property-Finder/issues?q=is%3Aissue+is%3Aopen+%22Property+request%22+in%3Atitle) · [GitHub notification settings](https://github.com/settings/notifications)
+
+On issue creation, the property request workflow assigns @Aggredicus if the title starts with `[Property request]` or the draft marker survives a title edit. Enable assignment notifications in GitHub Mobile for prompt alerts. The workflow checks the assignment and fails visibly if GitHub declines it. It runs only in this repository. Fork maintainers should configure their own destination and assignee.
+
+Requests are public suggestions for human review. They cannot start an agent, edit the inventory or change the research query. Check for duplicates, confirm the scope and apply the usual evidence checks before adding listings.
+
 ## Find land for a community
 
 Choose **Explore village sites** or select a teaching farm, appropriate technology site or housing cooperative under **Community model**. Adjust households, target gross acres and an optional purchase budget per household. Each starting model is editable. The village example starts with three households on at least eight gross acres. These are example preferences.

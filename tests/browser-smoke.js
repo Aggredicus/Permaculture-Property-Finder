@@ -102,6 +102,26 @@ frame.addEventListener('load',async()=>{
  assert((await blob.text()).includes('COMMUNITY SCREEN'),'PDF includes screening');
  at('reset').click();
  assert(at('cm-column').hidden && countCards()===total,'Legacy browsing restored');
+ // Capture the draft URL via the existing click stub. No GitHub requests.
+ const dialog=at('request-dialog'),form=at('request-form');
+ at('new-request').click();
+ assert(dialog.open && !form.checkValidity(),'Request needs a search area');
+ at('rq-area').value='   ';
+ assert(!form.checkValidity(),'Reject blank area');
+ at('rq-area').value='Kent & Ottawa, MI';
+ at('rq-price').value='-1';
+ assert(!form.checkValidity(),'Reject negative price');
+ at('rq-price').value='450000';
+ at('rq-acres').value='12.5';
+ at('rq-needs').value='Barn + creek &labels=bug#1';
+ form.requestSubmit();
+ const issue=new URL(downloadUrl),params=issue.searchParams,body=params.get('body');
+ assert(!dialog.open && issue.origin+issue.pathname==='https://github.com/Aggredicus/Permaculture-Property-Finder/issues/new','Correct issue destination');
+ assert(params.size===2 && params.get('title')==='[Property request] Kent & Ottawa, MI','No query injection');
+ assert(body.startsWith('<!-- finder-property-request-v1 -->') && body.includes('$450,000') && body.includes('12.5') && body.includes(at('rq-needs').value),'Routing marker and criteria');
+ at('new-request').click();
+ at('request-cancel').click();
+ assert(!dialog.open && downloadUrl===issue.href,'Cancel leaves draft untouched');
  result.textContent='ATLAS_BROWSER_PASS';
  }catch(e){result.textContent='ATLAS_BROWSER_FAIL: '+e.message}
 },{once:true});
