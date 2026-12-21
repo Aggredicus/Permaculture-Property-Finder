@@ -42,7 +42,37 @@ html{scroll-padding-top:12px}body{font-size:14px;background:var(--paper)}.compac
 .cm-sheet label{margin:7px 0}
 .cm-sheet .cm-links{display:flex;flex-wrap:wrap;gap:9px}
 @media(max-width:760px){.cm-bar,#cm-groups{grid-template-columns:1fr;gap:6px}.cm-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#community-panel{padding:10px}.cm-fields label:nth-child(n+3){grid-column:1/-1}#community-panel :is(select,input),.cm-sheet select{font-size:16px;height:44px}}
-</style></head><body><a class="skip" href="#candidates">Skip to properties</a><header class="compact-header"><div><div class="eyebrow">Land discovery · Michigan inventory</div><h1>Permaculture Property Finder</h1><p id="snapshot-status" class="snapshot">Partial listing research · 2026-12-14 · full verification outstanding</p></div><div class="headline-stats"><span><strong id="total"></strong> leads</span><span><strong id="active"></strong> advertised</span><span hidden id="strict-count"></span><span hidden id="lowest-price"></span></div></header><main><section id="candidates" aria-label="Property browser"><div class="inventory-pdf" role="group" aria-label="Export inventory PDF"><label for="pdf-scope" class="pdf-scope-label">PDF scope</label><select id="pdf-scope"><option value="all">All properties</option><option value="filtered">Filtered results</option></select><button id="export-inventory-pdf" type="button"><span aria-hidden="true">↓</span> Export PDF</button></div><div class="filter-panel panel"><div id="vision-buttons" class="vision-shortcuts" aria-label="Browse by project"></div><div id="community-panel">
+
+#new-request{background:#f3da8f;color:#163a2d;border:0;font-weight:700;min-height:44px;white-space:nowrap}
+#new-request:hover{background:#ffebba}
+#request-dialog{width:min(470px,94vw);max-height:90dvh;border:0;border-radius:16px;padding:clamp(16px,4vw,26px);color:var(--ink)}
+#request-dialog::backdrop{background:rgba(12,35,28,.62)}
+#request-dialog h2{margin:0;font:500 26px Georgia,serif}
+#request-dialog p{font-size:14px;line-height:1.45;margin:0}
+#request-form{display:grid;gap:14px}
+#request-form :is(input,textarea){font:400 16px system-ui;min-width:0}
+.rq-row{display:flex;gap:10px;flex-wrap:wrap}
+#request-form .rq-row label{flex:1 1 105px;min-width:0}
+.rq-row button{min-height:44px}
+#request-cancel{color:var(--green);background:white}
+#request-privacy{padding:12px;background:#f2f5ed;border-radius:8px}
+@media(max-width:740px){.compact-header{flex-wrap:wrap;gap:10px}#new-request{width:100%}}
+@media print{#new-request,#request-dialog{display:none}}
+</style></head><body><a class="skip" href="#candidates">Skip to properties</a><header class="compact-header"><div><div class="eyebrow">Land discovery · Michigan inventory</div><h1>Permaculture Property Finder</h1><p id="snapshot-status" class="snapshot">Partial listing research · 2026-12-14 · full verification outstanding</p></div><div class="headline-stats"><span><strong id="total"></strong> leads</span><span><strong id="active"></strong> advertised</span><span hidden id="strict-count"></span><span hidden id="lowest-price"></span></div><button type="button" id="new-request" aria-haspopup="dialog" aria-controls="request-dialog">Request New Properties</button></header>
+<dialog id="request-dialog" aria-labelledby="request-title" aria-describedby="request-privacy">
+<form id="request-form" autocomplete="off">
+<h2 id="request-title">Request new properties</h2>
+<p>Where should we look next? Only the search area is required.</p>
+<label>Search area<input id="rq-area" required pattern=".*\S.*" maxlength="80" placeholder="Within 30 miles of Montague, MI" autofocus></label>
+<div class="rq-row">
+<label>Max price ($)<input id="rq-price" type="number" min="1" max="999999999" inputmode="numeric" placeholder="Any"></label>
+<label>Min acres<input id="rq-acres" type="number" min="0" max="999999" step="0.01" inputmode="decimal" placeholder="Any"></label>
+</div>
+<label>What should we look for?<textarea id="rq-needs" rows="3" maxlength="300" placeholder="Creek, existing barn, zoning for four homes…"></textarea></label>
+<p id="request-privacy">GitHub will open a <strong>public issue draft</strong> in a new tab. Leave out personal details and private addresses. Sign in and select <strong>Create</strong> to send it. Follow the issue for updates.</p>
+<div class="rq-row"><button type="submit">Review on GitHub</button><button type="button" id="request-cancel">Cancel</button></div>
+</form></dialog>
+<main><section id="candidates" aria-label="Property browser"><div class="inventory-pdf" role="group" aria-label="Export inventory PDF"><label for="pdf-scope" class="pdf-scope-label">PDF scope</label><select id="pdf-scope"><option value="all">All properties</option><option value="filtered">Filtered results</option></select><button id="export-inventory-pdf" type="button"><span aria-hidden="true">↓</span> Export PDF</button></div><div class="filter-panel panel"><div id="vision-buttons" class="vision-shortcuts" aria-label="Browse by project"></div><div id="community-panel">
   <div class="cm-bar">
     <label>Community model<select id="cm-model"><option value="off">Off · Choose a model</option></select></label>
     <div id="cm-intro">Compare land for shared homes, food production and learning.</div>

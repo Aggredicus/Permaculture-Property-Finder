@@ -442,3 +442,32 @@ parcelPanel($('parcelHost'),{
  clear(){reviewLot=null;reviewLayer?.remove();reviewLayer=null},
  review(){return 'Load the map to view the lot. This separate review leaves listings and zoning status unchanged.'}
 });
+
+// Open a draft only on explicit submission. Never include saved notes or map state.
+$('new-request').onclick=()=>$('request-dialog').showModal();
+$('request-cancel').onclick=()=>$('request-dialog').close();
+$('request-form').onsubmit=event=>{
+  event.preventDefault();
+  const area=$('rq-area').value.trim();
+  const price=$('rq-price').valueAsNumber,acres=$('rq-acres').valueAsNumber;
+  const needs=$('rq-needs').value.trim().replace(/\s+/g,' ');
+  const issue=new URL('https://github.com/Aggredicus/Permaculture-Property-Finder/issues/new');
+  issue.searchParams.set('title','[Property request] '+area);
+  issue.searchParams.set('body',[
+    '<!-- finder-property-request-v1 -->',
+    'Please research new property listings matching these criteria.',
+    '',
+    '    Search area: '+area,
+    '    Maximum price: '+(Number.isFinite(price)?money(price):'Any'),
+    '    Minimum acres: '+(Number.isFinite(acres)?acres:'Any'),
+    '    Priorities: '+(needs||'Open'),
+    '',
+    'Please include listing links, dates checked and any unresolved questions.'
+  ].join('\n'));
+  const link=document.createElement('a');
+  link.href=issue.href;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  link.click();
+  $('request-dialog').close();
+};

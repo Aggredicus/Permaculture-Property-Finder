@@ -1,0 +1,25 @@
+name: Route property requests
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  assign:
+    if: >-
+      github.repository == 'Aggredicus/Permaculture-Property-Finder' &&
+      (startsWith(github.event.issue.title, '[Property request]') ||
+       contains(github.event.issue.body, '<!-- finder-property-request-v1 -->'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Assign the request and verify delivery to the queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          gh api --method POST "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/assignees" \
+            -f 'assignees[]=Aggredicus' --jq '.assignees[].login' | grep -Fxi Aggredicus
